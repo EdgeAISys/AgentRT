@@ -1,0 +1,17 @@
+{
+  "type": "linear_logistic_tool_gate",
+  "threshold": 0.1,
+  "bias": -2.5946707164924003,
+  "weights": {
+    "char_len": -0.0018361505624248662,
+    "digit_count": 0.00786348249955043,
+    "operator_count": 0.02085382371030119,
+    "latex_marker_count": 0.0317184842042945,
+    "keyword_hit_count": -0.36353903757994616,
+    "high_utility_hit_count": 0.2186765512196881
+  },
+  "label_column": "tool_utility_label",
+  "training_rows": 200,
+  "positive_rows": 15,
+  "trainer": "python_gd"
+}

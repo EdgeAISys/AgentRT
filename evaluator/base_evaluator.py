@@ -21,6 +21,25 @@ from tools.base_tool import BaseTool
 from utils.format_time import format_time_now
 from utils.class_loader import load_class_from_string
 from utils.tool_loader import load_tool_from_config
+from edgepte.baselines.observation import (
+    ObservationBaselineConfig,
+    apply_observation_baselines,
+)
+from edgepte.runtime.budget import BudgetConfig, BudgetWatchdog
+from edgepte.baselines.confidence_gate import ConfidenceGateConfig, decide as confidence_decide
+from edgepte.baselines.formats import (
+    SMART_MAX_STEPS,
+    extract_smart_code,
+    format_smart_steps,
+    parse_smart_steps,
+    parse_toolrl_tool_calls,
+    smart_observation_from_python,
+    split_smart_final,
+    strip_toolrl_tags,
+    toolrl_observation_message,
+)
+from edgepte.baselines.prunetir import PruneTIRConfig, PruneTIRController
+from edgepte.baselines.self_debug import SelfDebugConfig, SelfDebugState, apply_self_debug
 
 
 def load_interaction_from_config(config: dict) -> BaseInteraction:
@@ -100,17 +119,47 @@ class BaseEvaluator:
         max_connections = 3000
         limits = httpx.Limits(max_keepalive_connections=max_connections, max_connections=max_connections)
         self._httpx_client = httpx.AsyncClient(limits=limits, verify=False)
+        # Per-request timeout. The OpenAI default of 600 s is kept unless PTE_API_TIMEOUT_S
+        # is set; a 27B model at a 2048-token cap on a GB10 needs more than 600 s per request.
         self.client = openai.AsyncOpenAI(
             base_url=api_url, 
             api_key=api_key, 
             default_headers=api_extra_headers, 
-            http_client=self._httpx_client
+            http_client=self._httpx_client,
+            timeout=float(os.environ.get("PTE_API_TIMEOUT_S", "600")),
         )
         self.bootcamp_registry: Dict[str, dict] = {}
         self.reward_calculator = reward_calculator
         self.tokenizer_path = tokenizer_path
         self.tokenizer = self._get_tokenizer()
+        self.edgepte_budget_config = BudgetConfig.from_env(os.environ)
+        # Baseline-only observation handling; disabled unless a baseline
+        # variant asks for it, so AgentRT runs are unaffected.
+        self.baseline_observation_config = ObservationBaselineConfig.from_env(os.environ)
+        # Published inference-time baselines (see edgepte/baselines/*). Each is
+        # off unless its variant sets the environment, so AgentRT runs are unaffected.
+        self.self_debug_config = SelfDebugConfig.from_env(os.environ)
+        self.confidence_gate_config = ConfidenceGateConfig.from_env(os.environ)
+        self.prunetir_config = PruneTIRConfig.from_env(os.environ)
+        self.baseline_output_format = os.environ.get("AGENTRT_BASELINE_OUTPUT_FORMAT", "").lower().strip()
+        self.baseline_first_turn_tool_choice = os.environ.get("AGENTRT_BASELINE_TOOL_CHOICE", "").strip()
         atexit.register(self.on_exit)
+
+    def _first_turn_tool_choice(self, default: str = "auto"):
+        """tool_choice for the first assistant turn of a baseline variant.
+
+        ``required`` makes vLLM emit a schema-valid call (guided decoding);
+        ``function:<name>`` forces that function. Later turns fall back to
+        ``auto`` so the model can finish.
+        """
+        spec = self.baseline_first_turn_tool_choice
+        if not spec:
+            return default
+        if spec == "required":
+            return "required"
+        if spec.startswith("function:"):
+            return {"type": "function", "function": {"name": spec.split(":", 1)[1]}}
+        return default
 
     def on_exit(self):
         """Clean up the OpenAI client during program shutdown."""
@@ -161,12 +210,22 @@ class BaseEvaluator:
             "messages": messages,
             "extra_body": {"chat_template_kwargs": {"thinking": True}}
         }
-        if tools:
+        # ToolRL carries its tool list inside the system prompt and emits
+        # <tool_call> text, so the OpenAI tools field must not be sent.
+        if tools and self.baseline_output_format != "toolrl":
             payload["tools"] = tools
             payload["tool_choice"] = tool_choice
 
         if self.api_extra_params:
             payload.update(self.api_extra_params)
+
+        # Per-call overrides used by the inference-time baselines.
+        if input_data.get("logprobs"):
+            payload["logprobs"] = True
+        if input_data.get("max_tokens_override"):
+            payload["max_tokens"] = int(input_data["max_tokens_override"])
+        if input_data.get("temperature_override") is not None:
+            payload["temperature"] = float(input_data["temperature_override"])
 
         return payload
     
@@ -303,6 +362,7 @@ class BaseEvaluator:
         for idx, tool_call in enumerate(tool_calls, 1):
             tool_start_ts = time.time()
             tool_start_str = datetime.now().strftime("%Y-%m-%d %H:%M:%S.%f")
+            current_tool_metrics = {}
 
             tool_name = tool_call["function"]["name"]
             arguments = tool_call["function"]["arguments"]
@@ -328,14 +388,26 @@ class BaseEvaluator:
                     tool_result = await tool_instance.execute(current_instance_id, args)
                     tool_cumulative_reward = await tool_instance.calc_reward(current_instance_id)
                     tool_response, tool_reward, tool_metrics = tool_result
+                    current_tool_metrics = tool_metrics
                     content = str(tool_response)
                     response_preview = content[:200] + "..." if len(content) > 200 else content
                     print(f"[✅ Tool {idx}] {tool_name} completed")
                     print(f"    Response preview: {response_preview}")
                 except Exception as e:
                     content = f"Error calling {tool_name}: {str(e)}"
+                    current_tool_metrics = {"error": str(e)}
                     print(f"[❌ Tool {idx}] {tool_name} failed: {str(e)}")
             
+            # A framework-level baseline may rewrite the observation before it
+            # is materialized into the prompt. AgentRT's own in-flight stage
+            # runs earlier, inside the tool wrapper, and is independent of this.
+            if self.baseline_observation_config.enabled:
+                content, baseline_record = apply_observation_baselines(
+                    content, self.baseline_observation_config
+                )
+                current_tool_metrics = dict(current_tool_metrics or {})
+                current_tool_metrics["baseline_observation"] = baseline_record
+
             tool_messages.append({
                 "role": "tool",
                 "content": content,
@@ -351,7 +423,8 @@ class BaseEvaluator:
                 "tool_call_id": tool_call.get("id"),
                 "start_time": tool_start_str,
                 "end_time": tool_end_str,
-                "latency_seconds": tool_elapsed
+                "latency_seconds": tool_elapsed,
+                "metrics": current_tool_metrics,
             })
             print(f"    Execution time: {tool_elapsed:.3f}s")
 
@@ -387,6 +460,56 @@ class BaseEvaluator:
         else:
             raise ValueError("Input data must contain 'messages' or 'prompt' field")
 
+        if self.baseline_output_format == "smart":
+            return await self._evaluate_one_smart(input_data, messages, tool_instances, reward_calculator)
+
+        direct_answer = input_data.get("agentrt_direct_final_answer")
+        if direct_answer:
+            messages.append({
+                "role": "assistant",
+                "content": str(direct_answer),
+            })
+            response_context = self._messages_to_context(messages[-1:])
+            score = reward_calculator.verify_score(
+                model_output=response_context,
+                identity=input_data["reward_model"]["ground_truth"],
+                **self.verify_correction_kwargs,
+            ) if reward_calculator else None
+            extracted_output = reward_calculator.extract_output(response_context)
+            return {
+                "input": input_data,
+                "tools": [],
+                "messages": messages,
+                "extracted_output": extracted_output,
+                "ground_truth": input_data["reward_model"]["ground_truth"],
+                "score": score,
+                "reached_max_turns": False,
+                "turn_record": {"interaction_turn_0": {"assistant_turns": 0, "tool_calls": 0}},
+                "success": True,
+                "response_context": response_context,
+                "time_stats": {
+                    "summary": {
+                        "total_llm_inference_seconds": 0.0,
+                        "total_tool_execution_seconds": 0.0,
+                        "total_wall_time_seconds": 0.0,
+                    },
+                    "timeline": [{
+                        "type": "agentrt_direct_final_answer",
+                        "detail": {
+                            "source": input_data.get("agentrt_direct_final_answer_source", "runtime"),
+                            "answer": str(direct_answer),
+                        },
+                    }],
+                },
+                "evaluation_config": {
+                    "model": self.api_model,
+                    "api_extra_params": self.api_extra_params,
+                    "api_extra_headers": self.api_extra_headers,
+                    "max_assistant_turns": self.max_assistant_turns,
+                    "max_user_turns": self.max_user_turns,
+                },
+            }
+
         needed_tools = []
         extra_info = input_data.get("extra_info", {})
         if extra_info.get("need_tools_kwargs") and "tools_kwargs" in extra_info and tool_schemas:
@@ -396,7 +519,7 @@ class BaseEvaluator:
         payload = self._build_payload({
             "messages": messages,
             "tools": needed_tools,
-            "tool_choice": "auto"
+            "tool_choice": self._first_turn_tool_choice("auto"),
         })
         
         all_payloads = [payload]
@@ -406,6 +529,8 @@ class BaseEvaluator:
             total_inference_seconds = 0.0
             total_tool_seconds = 0.0
             timeline_record = []
+            budget_watchdog = BudgetWatchdog(self.edgepte_budget_config)
+            hard_budget_stop = False
 
             if tool_instances:
                 for tool_name in tool_instances:
@@ -424,8 +549,45 @@ class BaseEvaluator:
             assistant_turn_count = 0
             user_turn_count = 0
             interaction_turn = 0
+
+            # Inference-time baseline state (all no-ops unless enabled).
+            skip_main_loop = False
+            self_debug_state = SelfDebugState()
+            prunetir = PruneTIRController(self.prunetir_config)
+            shadow_messages: List[Dict[str, Any]] = []
+            resample_temperature = None
+
+            if self.confidence_gate_config.enabled:
+                # FLARE/DRAGIN: tentative direct answer first; keep it only if
+                # the model's own token confidence clears the threshold.
+                direct_messages = [dict(m) for m in messages]
+                direct_prompt = input_data.get("baseline_direct_system_prompt")
+                if direct_prompt and direct_messages and direct_messages[0].get("role") == "system":
+                    direct_messages[0]["content"] = direct_prompt
+                direct_payload = self._build_payload({
+                    "messages": direct_messages,
+                    "tools": [],
+                    "logprobs": True,
+                    "max_tokens_override": self.confidence_gate_config.max_tokens,
+                })
+                raw_direct, direct_timing = await self._call_api(direct_payload)
+                total_inference_seconds += direct_timing["latency_seconds"]
+                choice = raw_direct["choices"][0]
+                decision = confidence_decide(self.confidence_gate_config, choice)
+                print(f"[🎯 Confidence gate] {decision.to_record()}")
+                timeline_record.append({
+                    "type": "baseline_confidence_gate",
+                    "turn_idx": 0,
+                    "detail": {**decision.to_record(), "timing": direct_timing},
+                })
+                if decision.accept_direct:
+                    direct_msg = dict(choice["message"])
+                    direct_msg.pop("tool_calls", None)
+                    messages.append(direct_msg)
+                    assistant_turn_count = 1
+                    skip_main_loop = True
             
-            while assistant_turn_count < self.max_assistant_turns and user_turn_count < self.max_user_turns:
+            while not skip_main_loop and assistant_turn_count < self.max_assistant_turns and user_turn_count < self.max_user_turns:
                 tool_turns_executed = 0
                 tool_calls_executed = 0
                 while assistant_turn_count < self.max_assistant_turns and user_turn_count < self.max_user_turns:
@@ -434,6 +596,7 @@ class BaseEvaluator:
                     
                     inference_elapsed = inference_timing["latency_seconds"]
                     total_inference_seconds += inference_elapsed
+                    budget_watchdog.observe_llm(inference_elapsed, assistant_turn_count + 1)
                     print(f"[🤖 LLM Inference] Completed in {inference_elapsed:.3f}s")
                     
                     timeline_record.append({
@@ -445,6 +608,16 @@ class BaseEvaluator:
                     message = raw_response["choices"][0]["message"]
                     messages.append(message)
                     tool_calls = message.get("tool_calls", [])
+                    if self.baseline_output_format == "toolrl" and not tool_calls:
+                        tool_calls = parse_toolrl_tool_calls(message.get("content") or "")
+                        if tool_calls:
+                            shadow_messages.append({
+                                "role": "assistant",
+                                "content": "",
+                                "tool_calls": tool_calls,
+                                "baseline_shadow": True,
+                            })
+                    tool_calls = tool_calls or []
                     assistant_turn_count += 1
                     
                     if not tool_calls:
@@ -468,6 +641,11 @@ class BaseEvaluator:
                     
                     current_batch_tool_time = sum(t["latency_seconds"] for t in batch_tool_timings)
                     total_tool_seconds += current_batch_tool_time
+                    budget_decision = budget_watchdog.observe_tools(
+                        tool_turns=1,
+                        tool_calls=len(tool_calls),
+                        latency_s=current_batch_tool_time,
+                    )
                     print(f"\n[📊 Tool Batch] Total execution time: {current_batch_tool_time:.3f}s")
                     
                     timeline_record.append({
@@ -477,12 +655,63 @@ class BaseEvaluator:
                         "batch_total_seconds": current_batch_tool_time
                     })
 
-                    messages.extend(tool_messages)
+                    assistant_index = len(messages) - 1
+                    if self.baseline_output_format == "toolrl":
+                        shadow_messages.extend(tool_messages)
+                        messages.append(toolrl_observation_message(tool_calls, tool_messages))
+                    else:
+                        messages.extend(tool_messages)
+
+                    prune_action = prunetir.observe(
+                        messages, assistant_index, tool_messages, segment_end=len(messages)
+                    )
+                    resample_temperature = None
+                    if prune_action.kind != "none":
+                        print(f"[✂️ PruneTIR] {prune_action.to_record()}")
+                        timeline_record.append({
+                            "type": "baseline_prunetir",
+                            "turn_idx": assistant_turn_count,
+                            "detail": prune_action.to_record(),
+                        })
+                    if prune_action.kind == "resample":
+                        resample_temperature = self.prunetir_config.resample_temperature
+                    elif prune_action.kind == "suspend":
+                        needed_tools = []
+                        messages.append(prunetir.suspension_message())
+                        user_turn_count += 1
+                    if prune_action.kind != "resample":
+                        debug_turn = apply_self_debug(
+                            self.self_debug_config, self_debug_state, tool_messages, tool_calls
+                        )
+                        if debug_turn is not None:
+                            print(f"[🐞 Self-Debug] round {self_debug_state.rounds_used}")
+                            messages.append(debug_turn)
+                            user_turn_count += 1
+                            timeline_record.append({
+                                "type": "baseline_self_debug",
+                                "turn_idx": assistant_turn_count,
+                                "detail": self_debug_state.records[-1],
+                            })
+                    if budget_decision.stop_tools:
+                        print(f"[🛑 EdgePTE] Budget guard tripped: {budget_decision.reasons}")
+                        timeline_record.append({
+                            "type": "edgepte_budget_intervention",
+                            "turn_idx": assistant_turn_count,
+                            "detail": budget_decision.to_record(),
+                        })
+                        if budget_decision.hard_stop:
+                            hard_budget_stop = True
+                            break
+                        needed_tools = []
+                        messages.append(budget_watchdog.intervention_message())
+                        user_turn_count += 1
+
                     user_turn_count += len(tool_messages)
                     payload = self._build_payload({
                         "messages": messages,
                         "tools": needed_tools,
                         "tool_choice": "auto",
+                        "temperature_override": resample_temperature,
                     })
                     all_payloads.append(payload)
                 
@@ -492,6 +721,9 @@ class BaseEvaluator:
                 }
                 user_turn_count += 1
                 interaction_turn += 1
+
+                if hard_budget_stop:
+                    break
                 
                 if interaction_instance:
                     should_terminate_sequence, response_content, current_turn_score, additional_data = await interaction_instance.generate_response(
@@ -522,11 +754,21 @@ class BaseEvaluator:
                 "timeline": timeline_record
             }
 
+            baseline_extras = {
+                "baseline_shadow_messages": shadow_messages,
+                "baseline_records": {
+                    "self_debug": self_debug_state.records,
+                    "prunetir": prunetir.records,
+                    "output_format": self.baseline_output_format,
+                },
+            }
+
             if messages[-1]['role'] != 'assistant':
                 return {
                     "input": input_data,
                     "tools": needed_tools,
                     "messages": messages,
+                    **baseline_extras,
                     "extracted_output": None,
                     "ground_truth": input_data["reward_model"]["ground_truth"],
                     "score": 0,
@@ -553,6 +795,8 @@ class BaseEvaluator:
                 response_context = self._messages_to_context(messages[len(input_data["prompt"]):])
             elif "messages" in input_data:
                 response_context = self._messages_to_context(messages[len(input_data["messages"]):])
+            if self.baseline_output_format == "toolrl":
+                response_context = strip_toolrl_tags(response_context)
             
             score = reward_calculator.verify_score(
                 model_output=response_context, 
@@ -565,6 +809,7 @@ class BaseEvaluator:
                 "input": input_data,
                 "tools": needed_tools,
                 "messages": messages,
+                **baseline_extras,
                 "extracted_output": extracted_output,
                 "ground_truth": input_data["reward_model"]["ground_truth"],
                 "score": score,
@@ -608,6 +853,152 @@ class BaseEvaluator:
                     "max_assistant_turns": self.max_assistant_turns,
                     "max_user_turns": self.max_user_turns,
                 }
+            }
+
+    async def _evaluate_one_smart(self, input_data: dict, messages: list, tool_instances: dict, reward_calculator) -> dict:
+        """SMARTAgent inference loop (Qian et al., ACL 2025 Findings).
+
+        Port of Open-SMARTAgent/inference/inference_smart.py to the chat API:
+        one user message carries instruction + task + accumulated steps; a
+        step tagged ``(tool: Code)`` is executed through the evaluator's
+        Python tool and its output is written back as ``- Output:``; the loop
+        ends at ``### Final Response`` or after SMART_MAX_STEPS rounds.
+        """
+        task = str(input_data.get("baseline_smart_task") or "")
+        if not task:
+            for m in reversed(messages):
+                if m.get("role") == "user":
+                    task = str(m.get("content") or "")
+                    break
+        python_tool = (tool_instances or {}).get("python_tool", {}).get("instance")
+        python_instance_id = None
+        steps: list = []
+        raw_outputs: list = []
+        timeline_record: list = []
+        total_inference_seconds = 0.0
+        total_tool_seconds = 0.0
+        tool_calls_executed = 0
+        final_output = None
+        shadow_messages: list = []
+        try:
+            for step_time in range(1, SMART_MAX_STEPS + 1):
+                payload = self._build_payload({"messages": messages, "tools": []})
+                raw_response, inference_timing = await self._call_api(payload)
+                total_inference_seconds += inference_timing["latency_seconds"]
+                timeline_record.append({"type": "llm_inference", "turn_idx": step_time, "detail": inference_timing})
+                assistant_output = str(raw_response["choices"][0]["message"].get("content") or "").strip()
+                raw_outputs.append(assistant_output)
+                steps_text, final = split_smart_final(assistant_output)
+                if final is not None:
+                    steps.extend(parse_smart_steps(steps_text))
+                    steps.append({"name": "Final Response", "type": "normal", "tool_name": None, "reasoning": final})
+                    final_output = final
+                    break
+                new_steps = parse_smart_steps(assistant_output)
+                if not new_steps:
+                    # Unparseable turn: treat the raw text as a reasoning step so
+                    # the loop still makes progress, exactly as the upstream
+                    # parser would (it drops malformed steps).
+                    new_steps = [{"name": "Reasoning", "type": "normal", "tool_name": None, "reasoning": assistant_output}]
+                steps.extend(new_steps)
+                last_step = steps[-1]
+                if last_step.get("type") == "tool" and last_step.get("tool_name") == "Code":
+                    code = extract_smart_code(last_step.get("reasoning") or "")
+                    tool_start = time.time()
+                    if code is None:
+                        response = "Error: No valid Python code block found."
+                        metrics = {"error": "no_code_block"}
+                    elif python_tool is None:
+                        response = "Error: Code tool is not available."
+                        metrics = {"error": "no_python_tool"}
+                    else:
+                        try:
+                            python_instance_id = await python_tool.create(python_instance_id)
+                            tool_response, _, metrics = await python_tool.execute(python_instance_id, {"code": code})
+                            response = smart_observation_from_python(str(tool_response))
+                            call_id = f"call_smart_{step_time}"
+                            shadow_messages.append({
+                                "role": "assistant", "content": "", "baseline_shadow": True,
+                                "tool_calls": [{"id": call_id, "type": "function", "function": {"name": "python_tool", "arguments": json.dumps({"code": code})}}],
+                            })
+                            shadow_messages.append({"role": "tool", "tool_call_id": call_id, "content": str(tool_response)})
+                        except Exception as exc:
+                            response = f"Error: {exc}"
+                            metrics = {"error": str(exc)}
+                    tool_elapsed = time.time() - tool_start
+                    total_tool_seconds += tool_elapsed
+                    tool_calls_executed += 1
+                    steps[-1]["output"] = response
+                    timeline_record.append({
+                        "type": "tool_execution",
+                        "turn_idx": step_time,
+                        "tools_detail": [{"tool_name": "python_tool", "tool_call_id": f"call_smart_{step_time}", "latency_seconds": tool_elapsed, "metrics": metrics}],
+                        "batch_total_seconds": tool_elapsed,
+                    })
+                elif last_step.get("type") == "tool":
+                    steps[-1]["output"] = f"Error: tool {last_step.get('tool_name')} is not available in this environment."
+                prefix = messages[-1]["content"].split("### Task")[0]
+                messages[-1] = dict(messages[-1])
+                messages[-1]["content"] = prefix + "### Task\n" + task + "\n### Reasoning Steps\n" + format_smart_steps(steps)
+            if python_tool is not None and python_instance_id:
+                await python_tool.release(python_instance_id)
+            if final_output is None:
+                final_output = "Still do not get an answer after exceeding maximum step time!"
+                reached_max = True
+            else:
+                reached_max = False
+            messages.append({"role": "assistant", "content": final_output})
+            response_context = final_output
+            score = reward_calculator.verify_score(
+                model_output=response_context,
+                identity=input_data["reward_model"]["ground_truth"],
+                **self.verify_correction_kwargs,
+            ) if reward_calculator else None
+            extracted_output = reward_calculator.extract_output(response_context) if reward_calculator else None
+            return {
+                "input": input_data,
+                "tools": [],
+                "messages": messages,
+                "baseline_shadow_messages": shadow_messages,
+                "baseline_records": {"smart_steps": steps, "smart_raw": raw_outputs, "output_format": "smart"},
+                "extracted_output": extracted_output,
+                "ground_truth": input_data["reward_model"]["ground_truth"],
+                "score": score,
+                "reached_max_turns": reached_max,
+                "turn_record": {"interaction_turn_0": {"assistant_turns": len(raw_outputs), "tool_calls": tool_calls_executed}},
+                "success": True,
+                "response_context": response_context,
+                "time_stats": {
+                    "summary": {
+                        "total_llm_inference_seconds": round(total_inference_seconds, 4),
+                        "total_tool_execution_seconds": round(total_tool_seconds, 4),
+                        "total_wall_time_seconds": round(total_inference_seconds + total_tool_seconds, 4),
+                    },
+                    "timeline": timeline_record,
+                },
+                "evaluation_config": {
+                    "model": self.api_model,
+                    "api_extra_params": self.api_extra_params,
+                    "api_extra_headers": self.api_extra_headers,
+                    "max_assistant_turns": SMART_MAX_STEPS,
+                    "max_user_turns": self.max_user_turns,
+                },
+            }
+        except Exception as e:
+            import traceback
+            traceback.print_exc()
+            return {
+                "input": input_data,
+                "tools": [],
+                "messages": messages,
+                "output": None,
+                "score": 0,
+                "error": str(e),
+                "reached_max_turns": False,
+                "turn_record": {},
+                "success": False,
+                "time_stats": {"error": "Evaluation Failed", "partial_summary": {"llm": total_inference_seconds, "tool": total_tool_seconds}},
+                "evaluation_config": {"model": self.api_model},
             }
 
     async def _evaluate_batch(
@@ -772,4 +1163,3 @@ class BaseEvaluator:
             results = await self._evaluate_batch(dataset, max_concurrent=max_concurrent, output_path=output_path)
         
         return results
-

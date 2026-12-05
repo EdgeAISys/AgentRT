@@ -1,0 +1,33 @@
+{
+  "primary_dataset": "mixed_math500_pythonheavy",
+  "primary_variant": "edgepte-learned-runtime-soft-truncate",
+  "baselines": {
+    "static_fast_path": "no-tool",
+    "always_tool": "tool-forced",
+    "schema_only": "strict-json"
+  },
+  "targets": {
+    "accuracy_gain_vs_no_tool_pp": 3.0,
+    "pte_over_no_tool_max_ratio": 1.30,
+    "energy_over_no_tool_max_ratio": 1.35,
+    "pte_reduction_vs_tool_forced_pct": 30.0,
+    "energy_reduction_vs_tool_forced_pct": 30.0,
+    "empty_stdout_max": 0,
+    "no_print_code_max": 1,
+    "tool_failure_reduction_vs_tool_forced_pct": 90.0
+  },
+  "optimization_priority": [
+    "mixed_workload_accuracy",
+    "accuracy_pte_pareto",
+    "tool_failure_rate",
+    "energy_joules",
+    "latency_seconds",
+    "output_truncation_safety"
+  ],
+  "notes": [
+    "Accuracy alone is not sufficient; AgentRT must improve the Pareto frontier.",
+    "If no-tool remains best on Math500-only, evaluate on mixed/tool-positive workload.",
+    "Hard stop is an ablation; production policy is soft fallback.",
+    "PTE is an internal proxy; physical energy and latency validate system benefits."
+  ]
+}

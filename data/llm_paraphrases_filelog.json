@@ -1,0 +1,2622 @@
+[
+ {
+  "source": "fileqa",
+  "id": 0,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "7",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The given application log snippet is from a deployment window. Employ python_tool to precisely tally the number of ERROR lines associated with the service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log excerpt is from one deployment window. Utilize python_tool to determine the precise number of ERROR lines associated with service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from a deployment session. Employ python_tool to precisely tally the number of ERROR entries associated with the service search.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 1,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "16784",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below contains invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 2,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "beta",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The CSV below records CI test shards. Use the python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below logs CI test shards. Utilize python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Utilize python_tool to group the data by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 3,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service worker?",
+  "answer": "3209",
+  "params": {
+   "service": "worker"
+  },
+  "paraphrases": [
+   {
+    "text": "Below is TOML-like text. Use `python_tool` for parsing. What is the value of `timeout_ms` for the service worker?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided configuration is similar to TOML. Extract the `timeout_ms` value for the service worker using python_tool or exact parsing.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided text is in a TOML-like format. Extract the value of `timeout_ms` for the `service worker`.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 4,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "2635",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The Python code snippet provided is deterministic. Use python_tool to execute or emulate it precisely. What integer is printed?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer does it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet provided is deterministic. Use python_tool to execute or simulate it precisely. What integer does it output?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 5,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "5",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The provided application log excerpt originates from a deployment window. Count the number of ERROR lines that pertain specifically to the service search using python_tool.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided application log excerpt is from a deployment window. Count the number of ERROR lines related to the service search using python_tool.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided application log snippet is from a deployment window. Employ python_tool to precisely count the number of ERROR lines associated with the service search.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 6,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "17816",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. What is the total non-refunded cost for the APAC region?",
+    "valid": false,
+    "reason": "region 'apac' missing"
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below contains invoice line items. Use python_tool to parse it exactly. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 7,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "alpha",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Below is a CSV that records CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 8,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service auth?",
+  "answer": "3752",
+  "params": {
+   "service": "auth"
+  },
+  "paraphrases": [
+   {
+    "text": "Below is TOML-like configuration text. Extract the `timeout_ms` value for the `service auth` entry using python_tool or exact parsing.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided configuration is in a TOML-like format. Use python_tool or precise parsing to determine the value of timeout_ms for the service auth.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided configuration is in a TOML-like format. Use python_tool or exact parsing to determine the value of `timeout_ms` for the `service auth` entry.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 9,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "5883",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer value does it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer does it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer does it output?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 10,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "4",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The given application log snippet is from a deployment window. Employ python_tool to precisely count the number of ERROR lines associated with service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from a deployment window. Count the number of ERROR lines related to the service search using python_tool.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from a deployment period. Employ python_tool to precisely count the number of ERROR lines pertaining to service search.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 11,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "11049",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 12,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "alpha",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below logs CI test shards. Use python_tool to group them by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 13,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service search?",
+  "answer": "3713",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The provided text is in a TOML-like format. Use `python_tool` or exact parsing to determine the value of `timeout_ms` for the `service search` configuration.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is TOML-like text. Use `python_tool` or exact parsing to determine the value of `timeout_ms` for the `service search` configuration.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided configuration is in a TOML-like format. Extract the value of `timeout_ms` for the `service search` using python_tool or exact parsing. What is the value?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 14,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "7982",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer will it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet given is deterministic. Use python_tool to execute or simulate it precisely. What integer is printed?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet provided is deterministic. Use python_tool to execute or simulate it precisely. What integer is printed?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 15,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "6",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The given application log snippet pertains to a single deployment window. Utilize the python_tool to precisely count the number of ERROR lines associated with service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from a deployment window. Employ python_tool to precisely count the number of ERROR lines associated with service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided log snippet is from a deployment window. Utilize the python_tool to precisely count the number of ERROR lines associated with the service search.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 16,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "12518",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use the python_tool to parse it precisely. What is the total non-refunded cost for the APAC region?",
+    "valid": false,
+    "reason": "region 'apac' missing"
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 17,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "delta",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group them by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is a CSV that records CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 18,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service worker?",
+  "answer": "3674",
+  "params": {
+   "service": "worker"
+  },
+  "paraphrases": [
+   {
+    "text": "Below is TOML-like text. Parse it using `python_tool` or exact parsing. What is the value of `timeout_ms` for the `service worker`?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided configuration is in a TOML-like format. Extract the value of `timeout_ms` for the `service worker` using either python_tool or exact parsing.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is TOML-like configuration text. Parse it using python_tool or exact methods. What is the value of timeout_ms for the service worker?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 19,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "4020",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "What integer does the following Python snippet print, given that it is deterministic? Use python_tool to execute it precisely.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer is printed?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet provided is deterministic. Use python_tool to execute or simulate it precisely. What integer will it print?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 20,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "5",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The given application log excerpt is from one deployment window. Use `python_tool` to count the number of lines that are marked as ERROR and belong to the service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log excerpt is from a deployment window. Count precisely the number of ERROR lines related to the service search using python_tool.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log excerpt is from a deployment window. Use python_tool to count the exact number of ERROR lines that pertain to the service search.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 21,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "15100",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "The JSON below contains invoice line items. Use python_tool to parse it precisely. What is the total non-refunded cost for the APAC region?",
+    "valid": false,
+    "reason": "region 'apac' missing"
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 22,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "alpha",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group them by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below logs CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below logs CI test shards. Utilize python_tool to group by team. Which team has the highest cumulative number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 23,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service auth?",
+  "answer": "717",
+  "params": {
+   "service": "auth"
+  },
+  "paraphrases": [
+   {
+    "text": "Below is TOML-like configuration text. Extract the `timeout_ms` value for the `service = \"auth\"` entry using either `python_tool` or exact parsing.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided text is in a TOML-like format. Extract the value of `timeout_ms` for the `service = \"auth\"` section using python_tool or exact parsing.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is TOML-like text. Use `python_tool` or exact parsing to determine the value of `timeout_ms` for the `service auth`.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 24,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "750",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer will it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer will it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "What integer does the following Python code snippet print, given that it is deterministic? Use python_tool to execute it precisely.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 25,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "6",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The given application log snippet is from a deployment window. Utilize python_tool to precisely count the number of ERROR lines that pertain to service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from a deployment window. Use python_tool to count precisely the number of ERROR lines associated with service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log excerpt is from one deployment window. Count the number of ERROR lines associated with the service search using python_tool.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 26,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "15788",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "The JSON below includes invoice line items. Use the python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 27,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "alpha",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The CSV below logs CI test shards. Use the python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below logs CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 28,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service search?",
+  "answer": "678",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "Below is TOML-like configuration text. Use `python_tool` for parsing. What is the value of `timeout_ms` for the `service search` entry?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided configuration is in a TOML-like format. Extract the value of `timeout_ms` for the `service search` entry using either python_tool or exact parsing. What is the value?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided configuration is in a TOML-like format. Determine the value of timeout_ms for the service search using either python_tool or exact parsing.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 29,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "2665",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The Python code snippet provided is deterministic. Use python_tool to execute or simulate it precisely. What integer is printed?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer will it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or emulate it precisely. What integer will it output?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 30,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "5",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The given application log snippet is from one deployment period. Employ python_tool to determine the precise number of lines classified as ERROR for the service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided application log excerpt is from a single deployment window. Utilize the python_tool to precisely count the number of ERROR lines that pertain to the service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log excerpt is from a deployment window. Count the number of ERROR lines related to the service search using python_tool.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 31,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "17265",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "The JSON below includes invoice line items. Use the python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the APAC region.",
+    "valid": false,
+    "reason": "region 'apac' missing"
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 32,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "alpha",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The CSV below records CI test shards. Use `python_tool` to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shard results. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below tracks CI test shards. Use the python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 33,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service worker?",
+  "answer": "639",
+  "params": {
+   "service": "worker"
+  },
+  "paraphrases": [
+   {
+    "text": "The provided text is in a TOML-like format. Extract the value of `timeout_ms` for the `service worker`.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided text is in a TOML-like format. Extract the value of `timeout_ms` for the `service worker` using either `python_tool` or exact parsing. What is the value?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "What is the value of `timeout_ms` for the service worker in the following TOML-like configuration?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 34,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "-1940",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer is printed?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer does it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet provided is deterministic. Use python_tool to execute or simulate it precisely. What integer is printed?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 35,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "5",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The given application log excerpt is from one deployment window. Use python_tool to count precisely the number of ERROR lines that pertain to service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided application log snippet is from a deployment window. Utilize python_tool to precisely count the number of ERROR lines associated with service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log excerpt is from a deployment window. Use python_tool to count the number of lines that are tagged as ERROR and pertain to service search.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 36,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "16689",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 37,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "delta",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The CSV below records CI test shards. Use `python_tool` to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below logs CI test shards. Utilize python_tool to group by team. Which team has the highest cumulative number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 38,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service auth?",
+  "answer": "1182",
+  "params": {
+   "service": "auth"
+  },
+  "paraphrases": [
+   {
+    "text": "The provided text is in a TOML-like format. Using python_tool or exact parsing, determine the value of timeout_ms for the service named auth.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is TOML-like text. Use `python_tool` or exact parsing to extract the information. What is the value of `timeout_ms` for the `service auth`?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is TOML-like configuration text. Use python_tool for parsing. What is the value of timeout_ms for the service auth?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 39,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "1788",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer will it print?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer will it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer is printed?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 40,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "7",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The provided log excerpt from a deployment window needs to be analyzed. Use python_tool to determine the precise number of ERROR lines associated with service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from a deployment window. Count the number of ERROR lines related to the service search using python_tool.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from a deployment window. Employ python_tool to precisely count the number of ERROR lines that pertain to service search.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 41,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "17201",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "The JSON below includes invoice line items. Utilize the python_tool to parse it precisely. What is the total non-refunded cost for the region apac?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below contains invoice line items. Use python_tool to parse it precisely. What is the total non-refunded cost for the APAC region?",
+    "valid": false,
+    "reason": "region 'apac' missing"
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 42,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "beta",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The CSV below records CI test shards. Use the python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below logs CI test shards. Employ python_tool to group by team. Which team has the highest cumulative number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 43,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service search?",
+  "answer": "1143",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "Below is TOML-like text. Use `python_tool` or exact parsing to find it. What is the value of `timeout_ms` for the `service search`?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided configuration is similar to TOML format. Parse it using python_tool or exact parsing methods. What is the value of timeout_ms for the service search?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided configuration is in a TOML-like format. Use `python_tool` or exact parsing to determine the value of `timeout_ms` for the `service search` entry.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 44,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "4927",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute it precisely. What integer will it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer does it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer will it print?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 45,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "7",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The given application log snippet is from one deployment window. Utilize python_tool to determine the precise number of ERROR lines associated with service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from a deployment window. Count the number of ERROR lines related to the service search using python_tool.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided application log snippet is from a deployment window. Employ python_tool to precisely tally the number of ERROR lines associated with service search.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 46,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "23295",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. What is the total non-refunded cost for the APAC region?",
+    "valid": false,
+    "reason": "region 'apac' missing"
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 47,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "alpha",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The CSV below records CI test shards. Use the python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below logs CI test shards. Utilize python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use `python_tool` to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 48,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service worker?",
+  "answer": "1104",
+  "params": {
+   "service": "worker"
+  },
+  "paraphrases": [
+   {
+    "text": "The provided configuration is in a TOML-like format. Use `python_tool` or exact parsing to determine the value of `timeout_ms` for the service worker.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided text is in a TOML-like format. Extract the value of `timeout_ms` for the `service worker`.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is TOML-like configuration text. Extract the `timeout_ms` value for the service worker using python_tool or exact parsing.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 49,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "3940",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The Python code snippet provided is deterministic. Use python_tool to execute or simulate it precisely. What integer does it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer will it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet provided is deterministic. Use python_tool to execute or simulate it precisely. What integer does it output?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 50,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "6",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The given application log snippet pertains to a single deployment window. Employ python_tool to precisely count the number of ERROR lines associated with service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log excerpt corresponds to one deployment window. Use python_tool to count the number of lines that contain exactly \"ERROR\" and are associated with the service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log excerpt is from a deployment window. Utilize python_tool to determine the precise number of ERROR lines associated with service search.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 51,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "23033",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the apac region.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 52,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "alpha",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The CSV below records CI test shards. Use the python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use the python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group them by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 53,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service auth?",
+  "answer": "1647",
+  "params": {
+   "service": "auth"
+  },
+  "paraphrases": [
+   {
+    "text": "The provided configuration is in a TOML-like format. Use python_tool or exact parsing to determine the value of `timeout_ms` for the `service auth` entry.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is TOML-like configuration text. Extract the `timeout_ms` value for the `service auth` entry using python_tool or exact parsing.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is TOML-like text. Use `python_tool` for parsing. What is the value of `timeout_ms` for the `service auth`?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 54,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "3200",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer will it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer will it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet provided is deterministic. Use python_tool to execute or simulate it precisely. What integer does it output?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 55,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "7",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The given application log excerpt is from one deployment window. Utilize python_tool to determine the precise number of ERROR lines associated with service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from a deployment window. Employ python_tool to precisely count the number of ERROR lines that pertain to service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log excerpt is from one deployment window. Utilize python_tool to determine the precise number of ERROR lines associated with service search.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 56,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "17532",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. What is the total non-refunded cost for the region apac?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 57,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "alpha",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Below is a CSV that records CI test shards. Use `python_tool` to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the highest cumulative number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 58,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service search?",
+  "answer": "1608",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The provided text is in a TOML-like format. Use `python_tool` or exact parsing to extract it. What is the value of `timeout_ms` for the `service search` entry?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided configuration is in a TOML-like format. Extract the value for `timeout_ms` of the `service search` section using python_tool or exact parsing. What is the value?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is TOML-like configuration text. Use python_tool for parsing. What is the value of timeout_ms for the service search?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 59,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "7475",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer does it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet provided is deterministic. Use python_tool to execute or simulate it precisely. What integer is printed?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute it precisely. What integer will it output?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 60,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "6",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The given application log excerpt is from one deployment window. Count the number of ERROR lines related to service search using python_tool.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log excerpt is from one deployment window. Count the number of ERROR lines related to service search using python_tool.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from a single deployment window. Employ python_tool to precisely tally the number of ERROR lines associated with service search.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 61,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "17169",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "Below is a JSON containing invoice line items. Use the python_tool to parse it precisely. What is the total non-refunded cost for the region apac?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 62,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "beta",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use the `python_tool` to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is a CSV that records CI test shards. Use the python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 63,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service worker?",
+  "answer": "1569",
+  "params": {
+   "service": "worker"
+  },
+  "paraphrases": [
+   {
+    "text": "Below is TOML-like text. Use `python_tool` or exact parsing to extract the information. What is the value of `timeout_ms` for the service worker?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is TOML-like text. Use `python_tool` or exact parsing to extract it. What is the value of `timeout_ms` for the service worker?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided text below resembles TOML format. Employ python_tool or precise parsing. What is the value of timeout_ms for the service worker?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 64,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "6245",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The Python code snippet provided is deterministic. Use python_tool to execute or emulate it precisely. What integer is printed?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer will it print?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. Which integer does it output?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 65,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "6",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The given application log snippet pertains to a deployment window. Utilize the python_tool to precisely count the number of ERROR lines that are associated with service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from a deployment session. Employ python_tool to precisely tally the number of ERROR lines associated with service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log excerpt is from a deployment window. Count the number of ERROR lines related to the service search using python_tool.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 66,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "13595",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. What is the total non-refunded cost for the APAC region?",
+    "valid": false,
+    "reason": "region 'apac' missing"
+   },
+   {
+    "text": "The JSON below contains invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below contains invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 67,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "alpha",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group them by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below logs CI test shards. Utilize python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 68,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service auth?",
+  "answer": "2112",
+  "params": {
+   "service": "auth"
+  },
+  "paraphrases": [
+   {
+    "text": "The provided configuration is in a TOML-like format. Extract the value of `timeout_ms` for the `service = \"auth\"` section using python_tool or exact parsing.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is TOML-like configuration text. Use `python_tool` or exact parsing to extract the information. What is the value of `timeout_ms` for the `service auth`?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is TOML-like configuration text. Extract the `timeout_ms` value for the `service = \"auth\"` entry using python_tool or exact parsing.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 69,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "1720",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer will it print?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer will it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer is printed?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 70,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "6",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The given log excerpt from one deployment window needs to be analyzed. Utilize python_tool to precisely count the number of ERROR lines that pertain to service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from a deployment window. Employ python_tool to accurately count the number of ERROR lines associated with service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from a deployment period. Utilize python_tool to precisely count the number of lines labeled as ERROR that pertain to service search.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 71,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "15859",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. What is the total non-refunded cost for the APAC region?",
+    "valid": false,
+    "reason": "region 'apac' missing"
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 72,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "alpha",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The CSV below logs CI test shards. Use python_tool to group them by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Utilize python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 73,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service search?",
+  "answer": "2073",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "Below is TOML-like configuration text. Use `python_tool` or exact parsing to extract it. What is the value of `timeout_ms` for the `service search`?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided configuration is in a TOML-like format. Extract the value of `timeout_ms` for the `service search` entry using python_tool or exact parsing.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided configuration is in a TOML-like format. Extract the value of `timeout_ms` for the `service search` entry using python_tool or exact parsing.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 74,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "-78",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer does it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer will it print?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer does it output?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 75,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "4",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The given application log snippet pertains to one deployment window. Employ python_tool to precisely count the number of ERROR lines that pertain to the service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from a deployment window. Employ python_tool to precisely count the number of lines tagged as ERROR that pertain to service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided log excerpt from one deployment window needs to be analyzed. Count the number of ERROR lines that pertain to service search using the python_tool.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 76,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "17207",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below contains invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 77,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "delta",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use the python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 78,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service worker?",
+  "answer": "2034",
+  "params": {
+   "service": "worker"
+  },
+  "paraphrases": [
+   {
+    "text": "Below is TOML-like text. Use `python_tool` or exact parsing to extract the information. What is the value of `timeout_ms` for the service worker?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided configuration is in a TOML-like format. Extract the value of `timeout_ms` for the `service worker`.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is TOML-like text. Use `python_tool` or exact parsing to find the `timeout_ms` for the service worker.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 79,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "865",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer does it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer is printed?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet provided is deterministic. Use python_tool to execute or simulate it precisely. What integer is printed?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 80,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "5",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The given application log excerpt is from a deployment window. Count the number of ERROR lines that pertain to the service search using python_tool.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from a deployment window. Count precisely the number of ERROR lines related to the service search using python_tool.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided log excerpt from a deployment window needs to be analyzed. Use python_tool to determine the precise number of ERROR lines associated with the service search.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 81,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "15751",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. What is the total non-refunded cost for the APAC region?",
+    "valid": false,
+    "reason": "region 'apac' missing"
+   },
+   {
+    "text": "Below is a JSON containing invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 82,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "beta",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The CSV below records CI test shard failures. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use `python_tool` to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use `python_tool` to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 83,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service auth?",
+  "answer": "2577",
+  "params": {
+   "service": "auth"
+  },
+  "paraphrases": [
+   {
+    "text": "Below is TOML-like text. Use `python_tool` or exact parsing to extract the information. What is the value of `timeout_ms` for the `service auth`?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is TOML-like configuration text. Extract the `timeout_ms` value for the `service auth` entry using python_tool or exact parsing.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is TOML-like text. Use `python_tool` or exact parsing to determine the value of `timeout_ms` for the `service auth` configuration.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 84,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "3739",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute it precisely. What integer is printed?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet provided is deterministic. Use python_tool to execute or simulate it precisely. Which integer does it print?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet provided is deterministic. Use python_tool to execute or simulate it precisely. What integer does it output?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 85,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "6",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The following application log snippet is from a deployment window. Use python_tool to count the number of lines with \"ERROR\" that pertain to the service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from a deployment window. Employ python_tool to precisely count the number of ERROR lines related to the service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from one deployment period. Employ python_tool to precisely count the number of ERROR lines associated with service search.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 86,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "9782",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 87,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "alpha",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Below is a CSV that records CI test shards. Use python_tool to group them by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is a CSV记录了CI测试分片。使用python_tool按照团队进行分组。哪个团队的失败总数最多？",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use `python_tool` to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 88,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service search?",
+  "answer": "2538",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The provided configuration is similar to TOML. Extract the value of `timeout_ms` for the `service search` using python_tool or exact parsing.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided text is in a TOML-like format. Use `python_tool` or exact parsing to determine the value of `timeout_ms` for the `service search` configuration.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided configuration is in a TOML-like format. Use python_tool or exact parsing to determine the value of timeout_ms for the service search.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 89,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "5772",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The Python code snippet provided is deterministic. Use python_tool to execute or emulate it precisely. What integer is printed?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer will it print?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer will it output?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 90,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "5",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The provided application log snippet is from a deployment window. Utilize python_tool to determine the precise number of ERROR lines associated with service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from a deployment window. Count the number of ERROR lines related to the service search using python_tool.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from a deployment window. Employ python_tool to tally the precise number of lines categorized as ERROR for the service search.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 91,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "10498",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is a JSON containing invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 92,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "alpha",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The CSV below logs CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group them by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below logs CI test shards. Utilize python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 93,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service worker?",
+  "answer": "2499",
+  "params": {
+   "service": "worker"
+  },
+  "paraphrases": [
+   {
+    "text": "The provided configuration is in a TOML-like format. Extract the `timeout_ms` value for the service worker using python_tool or exact parsing.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided configuration is in a TOML-like format. Extract the `timeout_ms` value for the service worker using python_tool or exact parsing.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided text is in a TOML-like format. Extract the value of `timeout_ms` for the `service worker`.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 94,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "1570",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer does it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer value will it output?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute it precisely. What integer does it output?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 95,
+  "kind": "log_error_count",
+  "original": "The following application log excerpt is from one deployment window. Use python_tool to count exactly how many ERROR lines belong to service search.",
+  "answer": "6",
+  "params": {
+   "service": "search"
+  },
+  "paraphrases": [
+   {
+    "text": "The given application log snippet is from a deployment period. Employ python_tool to determine the precise number of ERROR lines associated with the service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided application log excerpt is from a deployment window. Utilize the python_tool to precisely count the number of ERROR lines associated with service search.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The given application log snippet is from a deployment session. Count precisely the number of ERROR lines associated with the service search using python_tool.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 96,
+  "kind": "json_filtered_sum",
+  "original": "The JSON below contains invoice line items. Use python_tool to parse it exactly. What is the total non-refunded cost for region apac?",
+  "answer": "13141",
+  "params": {
+   "region": "apac"
+  },
+  "paraphrases": [
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use python_tool to parse it precisely. Calculate the total non-refunded cost for the region apac.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The JSON below includes invoice line items. Use the python_tool to parse it precisely. What is the total non-refunded cost for the APAC region?",
+    "valid": false,
+    "reason": "region 'apac' missing"
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 97,
+  "kind": "csv_group_top",
+  "original": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the largest total number of failures?",
+  "answer": "delta",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The CSV below records CI test shards. Use python_tool to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is a CSV that records CI test shards. Use `python_tool` to group by team. Which team has the highest total number of failures?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 98,
+  "kind": "config_lookup",
+  "original": "The configuration below is TOML-like text. Use python_tool or exact parsing. What is timeout_ms for service auth?",
+  "answer": "3042",
+  "params": {
+   "service": "auth"
+  },
+  "paraphrases": [
+   {
+    "text": "Below is TOML-like text. Use `python_tool` or exact parsing to determine the value of `timeout_ms` for the `service auth`.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The provided text is in a TOML-like format. Extract the value of `timeout_ms` for the `service = \"auth\"` configuration.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Below is TOML-like text. Use `python_tool` or exact parsing to extract the information. What is the value of `timeout_ms` for the `service auth`?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "fileqa",
+  "id": 99,
+  "kind": "code_output",
+  "original": "The Python snippet below is deterministic. Use python_tool to run or simulate it exactly. What integer does it print?",
+  "answer": "6132",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute it exactly. What integer will it print?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer will it print?",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "The Python code snippet below is deterministic. Use python_tool to execute or simulate it precisely. What integer will it output?",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ }
+]

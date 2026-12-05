@@ -1,0 +1,54 @@
+# Base framework: https://github.com/sqs-ustc/tool-reasoning-framework-PTE at commit 355ebc9 (47 files, no licence file).
+# Status of each of its paths in this repository, compared byte for byte with that commit.
+#   unmodified = the file is byte-identical to the upstream commit
+#   modified   = the file differs from the upstream commit
+# README.md is 'modified' because the README of this repository replaced it; none of the upstream README text is kept.
+# The four files changed for AgentRT are evaluator/base_evaluator.py, reward/reward_calculator.py, tools/__init__.py, tools/python_tool.py.
+
+modified     README.md
+unmodified   STRUCTURE.md
+unmodified   configs/example_tool_config.yaml
+unmodified   configs/python_tool_config.yaml
+unmodified   configs/search_visit_python_tool_config.yaml
+unmodified   configs/search_visit_tool_config.yaml
+unmodified   configs/search_visit_tool_config_nosummary.yaml
+unmodified   core/__init__.py
+unmodified   core/rollout_trace.py
+unmodified   data/aime24.json
+unmodified   data/aime25.json
+unmodified   data/math500.json
+unmodified   data/simpleqa.json
+unmodified   data/webinstruct.json
+unmodified   evaluator/__init__.py
+modified     evaluator/base_evaluator.py
+unmodified   evaluator/base_interaction.py
+unmodified   examples/example_usage.py
+unmodified   requirements.txt
+unmodified   result_analysis/README.md
+unmodified   result_analysis/__init__.py
+unmodified   result_analysis/analyze_timing.py
+unmodified   result_analysis/calculate_pte.py
+unmodified   result_analysis/example_timing_data.jsonl
+unmodified   reward/__init__.py
+unmodified   reward/base_reward_calculator.py
+modified     reward/reward_calculator.py
+unmodified   schemas/__init__.py
+unmodified   schemas/tool_schemas.py
+unmodified   scripts/run_python_evaluation.sh
+unmodified   scripts/run_search_visit_evaluation.sh
+unmodified   scripts/run_search_visit_python_evaluation.sh
+unmodified   scripts/run_stress_test_nosummary.sh
+unmodified   services/__init__.py
+unmodified   services/fastapi_serper_jina.py
+modified     tools/__init__.py
+unmodified   tools/base_tool.py
+modified     tools/python_tool.py
+unmodified   tools/search_tool.py
+unmodified   tools/search_tool_nosummary.py
+unmodified   tools/visit_tool.py
+unmodified   tools/visit_tool_nosummary.py
+unmodified   utils/__init__.py
+unmodified   utils/class_loader.py
+unmodified   utils/format_time.py
+unmodified   utils/run_evaluation.py
+unmodified   utils/tool_loader.py

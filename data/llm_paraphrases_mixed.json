@@ -1,0 +1,4502 @@
+[
+ {
+  "source": "e2_s1",
+  "id": 1028,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_1108.",
+  "answer": "402221506289194293267561817588885541982173108810019135356041714124364841842977912987134177020623891565821713526735930490960214443286506811060313205010733111508469621043454605576270548957705966042101654466061379304897724938651211855793645331702675487183615875929189733591247612966767286768842529024442794183530710328546268929269320330186072072279959351590129075819967264472764825688931887715890058262980675571320719406039447538542268484068289714400155525210376282389168183145290617652799575190304883795257637626327844355970026062322362668541986015715633465321357356243826548175342069547270428468792281294004449592",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{1108} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{1108} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{1108} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1049,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^11 C(1094, k).",
+  "answer": "64648164426794908410895344",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{11} \\binom{1094}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact integer value of \\(\\sum_{k=0}^{11} \\binom{1094}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{11} \\binom{1094}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1014,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 7/36 + 8/50 + 9/66 + 10/84 + 11/104 + 12/126 + 13/150 + 14/176 + 15/204 + 16/234 + 17/266.",
+  "answer": "57368351/48498450",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the exact simplified fraction of the sum \\( \\frac{7}{36} + \\frac{8}{50} + \\frac{9}{66} + \\frac{10}{84} + \\frac{11}{104} + \\frac{12}{126} + \\frac{13}{150} + \\frac{14}{176} + \\frac{15}{204} + \\frac{16}{234} + \\frac{17}{266} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction \\(\\frac{7}{36} + \\frac{8}{50} + \\frac{9}{66} + \\frac{10}{84} + \\frac{11}{104} + \\frac{12}{126} + \\frac{13}{150} + \\frac{14}{176} + \\frac{15}{204} + \\frac{16}{234} + \\frac{17}{266}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction for the sum:\n\n\\(\\frac{7}{36} + \\frac{8}{50} + \\frac{9}{66} + \\frac{10}{84} + \\frac{11}{104} + \\frac{12}{126} + \\frac{13}{150} + \\frac{14}{176} + \\frac{15}{204} + \\frac{16}{234} + \\frac{17}{266}\\)",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1017,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^9 C(1062, k).",
+  "answer": "4616544837502436911532",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the precise integer value of \\( \\sum_{k=0}^{9} \\binom{1062}{k} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact integer value of \\(\\sum_{k=0}^9 \\binom{1062}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{9} \\binom{1062}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1059,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[-3, 2, 7, -5, 0], [4, -8, -3, 2, 7], [-6, -1, 4, -8, -3], [1, 6, -6, -1, 4], [8, -4, 1, 6, -6]] and B=[[5, -6, 2, -9, -1], [8, -3, 5, -6, 2], [-8, 0, 8, -3, 5], [-5, 3, -8, 0, 8], [-2, 6, -5, 3, -8]]. Compute the (5,5) entry of the matrix product AB.",
+  "answer": "85",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the entry in the 5th row and 5th column of the matrix product \\( AB \\), where \\( A = \\begin{bmatrix} -3 & 2 & 7 & -5 & 0 \\\\ 4 & -8 & -3 & 2 & 7 \\\\ -6 & -1 & 4 & -8 & -3 \\\\ 1 & 6 & -6 & -1 & 4 \\\\ 8 & -4 & 1 & 6 & -6 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 5 & -6 & 2 & -9 & -1 \\\\ 8 & -3 & 5 & -6 & 2 \\\\ -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\end{bmatrix} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -3 & 2 & 7 & -5 & 0 \\\\ 4 & -8 & -3 & 2 & 7 \\\\ -6 & -1 & 4 & -8 & -3 \\\\ 1 & 6 & -6 & -1 & 4 \\\\ 8 & -4 & 1 & 6 & -6 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 5 & -6 & 2 & -9 & -1 \\\\ 8 & -3 & 5 & -6 & 2 \\\\ -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\end{bmatrix} \\). Compute the (5,5) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -3 & 2 & 7 & -5 & 0 \\\\ 4 & -8 & -3 & 2 & 7 \\\\ -6 & -1 & 4 & -8 & -3 \\\\ 1 & 6 & -6 & -1 & 4 \\\\ 8 & -4 & 1 & 6 & -6 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 5 & -6 & 2 & -9 & -1 \\\\ 8 & -3 & 5 & -6 & 2 \\\\ -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\end{bmatrix} \\). Compute the entry in the 5th row and 5th column of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1054,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 12/28 + 13/40 + 14/54 + 15/70 + 16/88 + 17/108 + 18/130 + 19/154 + 20/180 + 21/208 + 22/238.",
+  "answer": "26130227/12252240",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact reduced fraction for the sum: \\(\\frac{12}{28} + \\frac{13}{40} + \\frac{14}{54} + \\frac{15}{70} + \\frac{16}{88} + \\frac{17}{108} + \\frac{18}{130} + \\frac{19}{154} + \\frac{20}{180} + \\frac{21}{208} + \\frac{22}{238}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact simplified fraction for the sum \\( \\frac{12}{28} + \\frac{13}{40} + \\frac{14}{54} + \\frac{15}{70} + \\frac{16}{88} + \\frac{17}{108} + \\frac{18}{130} + \\frac{19}{154} + \\frac{20}{180} + \\frac{21}{208} + \\frac{22}{238} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact simplified fraction for the sum \\( \\frac{12}{28} + \\frac{13}{40} + \\frac{14}{54} + \\frac{15}{70} + \\frac{16}{88} + \\frac{17}{108} + \\frac{18}{130} + \\frac{19}{154} + \\frac{20}{180} + \\frac{21}{208} + \\frac{22}{238} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1052,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_1132.",
+  "answer": "6979279918492032621530610409238765450756406816432895484133072898265820563750047212276926588014694411201406516477538443238838601619592373279912094129796627440004990845781044883972601960550142064680597489804942445652569359780110654486403913237331084826765978529948015146749976985093155978006934516863571308589236508259620879461924171011453528287405142555037684420934541953691636593824092131261040560383731969656731817797356538825610294976292989890217410825094051630235898936204988369897649667115290820850519064170256698745096764595597250784736034239005912322457881094833030653350217184663507179821725651424450217914938699580592",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{1132} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Calculate \\(a_{1132}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{1132} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1057,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^9 C(1102, k).",
+  "answer": "6445126812601534590009",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact integer value of \\(\\sum_{k=0}^9 \\binom{1102}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise integer value of \\(\\sum_{k=0}^{9} \\binom{1102}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^9 \\binom{1102}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1033,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^10 C(1078, k).",
+  "answer": "565353072626823191017308",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{10} \\binom{1078}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise integer value of \\(\\sum_{k=0}^{10} \\binom{1078}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact integer value of \\(\\sum_{k=0}^{10} \\binom{1078}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1037,
+  "kind": "gcd",
+  "original": "Compute gcd(7267686146, 10895541700, 14525822762).",
+  "answer": "7262",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the gcd of 7267686146, 10895541700, and 14525822762.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate \\(\\gcd(7267686146, 10895541700, 14525822762)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate \\(\\gcd(7267686146, 10895541700, 14525822762)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1025,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^7 C(1070, k).",
+  "answer": "314469817443357540",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact integer value of \\(\\sum_{k=0}^7 \\binom{1070}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\( \\sum_{k=0}^{7} \\binom{1070}{k} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the precise integer value of \\(\\sum_{k=0}^7 \\binom{1070}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1003,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[-8, -3, 2, 7, -5], [-1, 4, -8, -3, 2], [6, -6, -1, 4, -8], [-4, 1, 6, -6, -1], [3, 8, -4, 1, 6]] and B=[[6, -5, 3, -8, 0], [9, -2, 6, -5, 3], [-7, 1, 9, -2, 6], [-4, 4, -7, 1, 9], [-1, 7, -4, 4, -7]]. Compute the (4,3) entry of the matrix product AB.",
+  "answer": "94",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the (4,3) entry of the matrix product \\( AB \\), where \\( A = \\begin{bmatrix} -8 & -3 & 2 & 7 & -5 \\\\ -1 & 4 & -8 & -3 & 2 \\\\ 6 & -6 & -1 & 4 & -8 \\\\ -4 & 1 & 6 & -6 & -1 \\\\ 3 & 8 & -4 & 1 & 6 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 6 & -5 & 3 & -8 & 0 \\\\ 9 & -2 & 6 & -5 & 3 \\\\ -7 & 1 & 9 & -2 & 6 \\\\ -4 & 4 & -7 & 1 & 9 \\\\ -1 & 7 & -4 & 4 & -7 \\end{bmatrix} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -8 & -3 & 2 & 7 & -5 \\\\ -1 & 4 & -8 & -3 & 2 \\\\ 6 & -6 & -1 & 4 & -8 \\\\ -4 & 1 & 6 & -6 & -1 \\\\ 3 & 8 & -4 & 1 & 6 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 6 & -5 & 3 & -8 & 0 \\\\ 9 & -2 & 6 & -5 & 3 \\\\ -7 & 1 & 9 & -2 & 6 \\\\ -4 & 4 & -7 & 1 & 9 \\\\ -1 & 7 & -4 & 4 & -7 \\end{bmatrix} \\). Compute the (4,3) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -8 & -3 & 2 & 7 & -5 \\\\ -1 & 4 & -8 & -3 & 2 \\\\ 6 & -6 & -1 & 4 & -8 \\\\ -4 & 1 & 6 & -6 & -1 \\\\ 3 & 8 & -4 & 1 & 6 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 6 & -5 & 3 & -8 & 0 \\\\ 9 & -2 & 6 & -5 & 3 \\\\ -7 & 1 & 9 & -2 & 6 \\\\ -4 & 4 & -7 & 1 & 9 \\\\ -1 & 7 & -4 & 4 & -7 \\end{bmatrix} \\). Compute the (4,3) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1038,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 10/20 + 11/30 + 12/42 + 13/56 + 14/72 + 15/90 + 16/110 + 17/132 + 18/156 + 19/182 + 20/210.",
+  "answer": "841403/360360",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Find the exact simplified fraction of the sum \\( \\frac{10}{20} + \\frac{11}{30} + \\frac{12}{42} + \\frac{13}{56} + \\frac{14}{72} + \\frac{15}{90} + \\frac{16}{110} + \\frac{17}{132} + \\frac{18}{156} + \\frac{19}{182} + \\frac{20}{210} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction for the sum \\( \\frac{10}{20} + \\frac{11}{30} + \\frac{12}{42} + \\frac{13}{56} + \\frac{14}{72} + \\frac{15}{90} + \\frac{16}{110} + \\frac{17}{132} + \\frac{18}{156} + \\frac{19}{182} + \\frac{20}{210} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact simplified fraction of \\( \\frac{10}{20} + \\frac{11}{30} + \\frac{12}{42} + \\frac{13}{56} + \\frac{14}{72} + \\frac{15}{90} + \\frac{16}{110} + \\frac{17}{132} + \\frac{18}{156} + \\frac{19}{182} + \\frac{20}{210} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1021,
+  "kind": "gcd",
+  "original": "Compute gcd(7154111250, 10731270550, 14304132700).",
+  "answer": "7150",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute \\(\\gcd(7154111250, 10731270550, 14304132700)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(7154111250, 10731270550, 14304132700)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate \\(\\gcd(7154111250, 10731270550, 14304132700)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1002,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[5, 7, -9, 2], [2, -9, 0, -7], [6, 6, -9, 5], [3, 6, -2, 3]].",
+  "answer": "937",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the determinant of the 4×4 matrix\n\\[\n\\begin{pmatrix}\n5 & 7 & -9 & 2 \\\\\n2 & -9 & 0 & -7 \\\\\n6 & 6 & -9 & 5 \\\\\n3 & 6 & -2 & 3\n\\end{pmatrix}.\n\\]",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{pmatrix} 5 & 7 & -9 & 2 \\\\ 2 & -9 & 0 & -7 \\\\ 6 & 6 & -9 & 5 \\\\ 3 & 6 & -2 & 3 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4×4 matrix \\(\\begin{bmatrix} 5 & 7 & -9 & 2 \\\\ 2 & -9 & 0 & -7 \\\\ 6 & 6 & -9 & 5 \\\\ 3 & 6 & -2 & 3 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1012,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_1092.",
+  "answer": "600115810622124614129085959070201722323049320423272414683472437247581628395646075599992657788621295529896300179809970800985253656484802339240232648970249400337940388230481502117336579312326897861935229614862739243612504194664574944420504628555703946744851950168169427467342866231698528167091893875134107569329643836206755575225116094609749942333390990600319155700625870829632482637735051651490071326564042923546290478898759470249091254230878947969082768837113098787813874320594246982042436906486041531387850159653487712305887374395641985353911825368764092186054240771804645192518998950717414472114440168",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{1092} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\(a_0=2\\), \\(a_1=7\\), and \\(a_n=3a_{n-1}+2a_{n-2}+5\\). Compute \\(a_{1092}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{1092} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1029,
+  "kind": "gcd",
+  "original": "Compute gcd(7210892874, 10809850308, 14418528636).",
+  "answer": "7206",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute \\(\\gcd(7210892874, 10809850308, 14418528636)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(7210892874, 10809850308, 14418528636)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(7210892874, 10809850308, 14418528636)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1050,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[-8, 1, 5, -8], [-9, -1, 7, -1], [1, 4, -1, 9], [-2, -5, 0, 6]].",
+  "answer": "1400",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the determinant of the 4x4 matrix\n\\[\n\\begin{bmatrix}\n-8 & 1 & 5 & -8 \\\\\n-9 & -1 & 7 & -1 \\\\\n1 & 4 & -1 & 9 \\\\\n-2 & -5 & 0 & 6\n\\end{bmatrix}.\n\\]",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the determinant of the 4×4 matrix\n\\[\n\\begin{pmatrix}\n-8 & 1 & 5 & -8 \\\\\n-9 & -1 & 7 & -1 \\\\\n1 & 4 & -1 & 9 \\\\\n-2 & -5 & 0 & 6\n\\end{pmatrix}\n\\]",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{pmatrix} -8 & 1 & 5 & -8 \\\\ -9 & -1 & 7 & -1 \\\\ 1 & 4 & -1 & 9 \\\\ -2 & -5 & 0 & 6 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1056,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123559221)^(26073) when divided by 1000003.",
+  "answer": "269748",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise remainder of \\( (123559221)^{26073} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\( (123559221)^{26073} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\( (123559221)^{26073} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1007,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^1207 ((i^2 + 3i + 7) mod 97).",
+  "answer": "56860",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{1207} (i^2 + 3i + 7 \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{1207} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact value of \\(\\sum_{i=1}^{1207} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1035,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[7, -5, 0, 5, -7], [-3, 2, 7, -5, 0], [4, -8, -3, 2, 7], [-6, -1, 4, -8, -3], [1, 6, -6, -1, 4]] and B=[[0, 8, -3, 5, -6], [3, -8, 0, 8, -3], [6, -5, 3, -8, 0], [9, -2, 6, -5, 3], [-7, 1, 9, -2, 6]]. Compute the (1,2) entry of the matrix product AB.",
+  "answer": "79",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 7 & -5 & 0 & 5 & -7 \\\\ -3 & 2 & 7 & -5 & 0 \\\\ 4 & -8 & -3 & 2 & 7 \\\\ -6 & -1 & 4 & -8 & -3 \\\\ 1 & 6 & -6 & -1 & 4 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 0 & 8 & -3 & 5 & -6 \\\\ 3 & -8 & 0 & 8 & -3 \\\\ 6 & -5 & 3 & -8 & 0 \\\\ 9 & -2 & 6 & -5 & 3 \\\\ -7 & 1 & 9 & -2 & 6 \\end{bmatrix} \\). Compute the (1,2) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 7 & -5 & 0 & 5 & -7 \\\\ -3 & 2 & 7 & -5 & 0 \\\\ 4 & -8 & -3 & 2 & 7 \\\\ -6 & -1 & 4 & -8 & -3 \\\\ 1 & 6 & -6 & -1 & 4 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 0 & 8 & -3 & 5 & -6 \\\\ 3 & -8 & 0 & 8 & -3 \\\\ 6 & -5 & 3 & -8 & 0 \\\\ 9 & -2 & 6 & -5 & 3 \\\\ -7 & 1 & 9 & -2 & 6 \\end{bmatrix} \\). Calculate the (1,2) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the entry in the first row and second column of the matrix product \\( AB \\). Given matrices are:\n\\[ A = \\begin{bmatrix} 7 & -5 & 0 & 5 & -7 \\\\ -3 & 2 & 7 & -5 & 0 \\\\ 4 & -8 & -3 & 2 & 7 \\\\ -6 & -1 & 4 & -8 & -3 \\\\ 1 & 6 & -6 & -1 & 4 \\end{bmatrix} \\]\n\\[ B = \\begin{bmatrix} 0 & 8 & -3 & 5 & -6 \\\\ 3 & -8 & 0 & 8 & -3 \\\\ 6 & -5 & 3 & -8 & 0 \\\\ 9 & -2 & 6 & -5 & 3 \\\\ -7 & 1 & 9 & -2 & 6 \\end{bmatrix} \\]",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1043,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[-2, 3, 8, -4, 1], [5, -7, -2, 3, 8], [-5, 0, 5, -7, -2], [2, 7, -5, 0, 5], [-8, -3, 2, 7, -5]] and B=[[8, -3, 5, -6, 2], [-8, 0, 8, -3, 5], [-5, 3, -8, 0, 8], [-2, 6, -5, 3, -8], [1, 9, -2, 6, -5]]. Compute the (4,3) entry of the matrix product AB.",
+  "answer": "96",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -2 & 3 & 8 & -4 & 1 \\\\ 5 & -7 & -2 & 3 & 8 \\\\ -5 & 0 & 5 & -7 & -2 \\\\ 2 & 7 & -5 & 0 & 5 \\\\ -8 & -3 & 2 & 7 & -5 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 8 & -3 & 5 & -6 & 2 \\\\ -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\\\ 1 & 9 & -2 & 6 & -5 \\end{bmatrix} \\). Compute the \\((4,3)\\) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -2 & 3 & 8 & -4 & 1 \\\\ 5 & -7 & -2 & 3 & 8 \\\\ -5 & 0 & 5 & -7 & -2 \\\\ 2 & 7 & -5 & 0 & 5 \\\\ -8 & -3 & 2 & 7 & -5 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 8 & -3 & 5 & -6 & 2 \\\\ -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\\\ 1 & 9 & -2 & 6 & -5 \\end{bmatrix} \\). Find the (4,3) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the (4,3) entry of the matrix product \\( AB \\), where \\( A = \\begin{bmatrix} -2 & 3 & 8 & -4 & 1 \\\\ 5 & -7 & -2 & 3 & 8 \\\\ -5 & 0 & 5 & -7 & -2 \\\\ 2 & 7 & -5 & 0 & 5 \\\\ -8 & -3 & 2 & 7 & -5 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 8 & -3 & 5 & -6 & 2 \\\\ -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\\\ 1 & 9 & -2 & 6 & -5 \\end{bmatrix} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1020,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_1100.",
+  "answer": "15536392287026992642877787270071886281965855131934225490122440924458603160565289592974990560421193767734302954157703137329087237649636636068203177044702045188779640293413959310113758391435369075583742404939555823313336602551364892036186453835677716305914722183602648871822822225908341074729257205761814910497209165164165900505958035760971543604463076555225102147694817251843939822891863068332623162132138559686187486341295922462230787895849619433163359160089810525324325884570375206648646243314486146845543267859611619887322044599232512411693548082856068589940320440098581859373913199897028075725226395585040",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{1100} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{1100} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Calculate \\( a_{1100} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1058,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[8, 8, -6, 7], [7, 1, -7, 9], [4, -9, -4, 0], [-3, -2, 6, 8]].",
+  "answer": "-3103",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the determinant of the 4×4 matrix \\(\\begin{pmatrix} 8 & 8 & -6 & 7 \\\\ 7 & 1 & -7 & 9 \\\\ 4 & -9 & -4 & 0 \\\\ -3 & -2 & 6 & 8 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{bmatrix} 8 & 8 & -6 & 7 \\\\ 7 & 1 & -7 & 9 \\\\ 4 & -9 & -4 & 0 \\\\ -3 & -2 & 6 & 8 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4×4 matrix \\(\\begin{pmatrix} 8 & 8 & -6 & 7 \\\\ 7 & 1 & -7 & 9 \\\\ 4 & -9 & -4 & 0 \\\\ -3 & -2 & 6 & 8 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1040,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123557669)^(25865) when divided by 1000003.",
+  "answer": "763313",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise remainder when \\( (123557669)^{25865} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder of \\( (123557669)^{25865} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\(123557669^{25865}\\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1013,
+  "kind": "gcd",
+  "original": "Compute gcd(7097341274, 10645575630, 14189773500).",
+  "answer": "7094",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute \\(\\gcd(7097341274, 10645575630, 14189773500)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(7097341274, 10645575630, 14189773500)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate \\(\\gcd(7097341274, 10645575630, 14189773500)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1005,
+  "kind": "gcd",
+  "original": "Compute gcd(7040582946, 10559906694, 14082369390).",
+  "answer": "7038",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate \\(\\gcd(7040582946, 10559906694, 14082369390)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate \\(\\gcd(7040582946, 10559906694, 14082369390)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the greatest common divisor of 7040582946, 10559906694, and 14082369390.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1018,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[5, 9, -2, -6], [0, 4, 8, 3], [6, 3, -7, 6], [3, -8, 8, 7]].",
+  "answer": "-9173",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{pmatrix} 5 & 9 & -2 & -6 \\\\ 0 & 4 & 8 & 3 \\\\ 6 & 3 & -7 & 6 \\\\ 3 & -8 & 8 & 7 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Find the determinant of the 4x4 matrix \\(\\begin{pmatrix} 5 & 9 & -2 & -6 \\\\ 0 & 4 & 8 & 3 \\\\ 6 & 3 & -7 & 6 \\\\ 3 & -8 & 8 & 7 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the determinant of the 4×4 matrix\n\\[\n\\begin{pmatrix}\n5 & 9 & -2 & -6 \\\\\n0 & 4 & 8 & 3 \\\\\n6 & 3 & -7 & 6 \\\\\n3 & -8 & 8 & 7\n\\end{pmatrix}\n\\]",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1047,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^1247 ((i^2 + 3i + 7) mod 97).",
+  "answer": "58817",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{1247} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{1247} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{1247} (i^2 + 3i + 7 \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1016,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123555341)^(25553) when divided by 1000003.",
+  "answer": "312438",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise remainder of \\( (123555341)^{25553} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder of \\( (123555341)^{25553} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder of \\( (123555341)^{25553} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1053,
+  "kind": "gcd",
+  "original": "Compute gcd(7374103236, 11067002436, 14754688218).",
+  "answer": "7374",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute \\(\\gcd(7374103236, 11067002436, 14754688218)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(7374103236, 11067002436, 14754688218)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate \\(\\gcd(7374103236, 11067002436, 14754688218)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1009,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^11 C(1054, k).",
+  "answer": "42849781482798734418312626",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the exact integer value of \\(\\sum_{k=0}^{11} \\binom{1054}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{11} \\binom{1054}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{11} \\binom{1054}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1041,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^8 C(1086, k).",
+  "answer": "47111167260917518861",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise integer result of \\(\\sum_{k=0}^{8} \\binom{1086}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact integer value of \\( \\sum_{k=0}^{8} \\binom{1086}{k} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact integer value of \\(\\sum_{k=0}^{8} \\binom{1086}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1022,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 8/12 + 9/20 + 10/30 + 11/42 + 12/56 + 13/72 + 14/90 + 15/110 + 16/132 + 17/156 + 18/182.",
+  "answer": "982973/360360",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the exact simplified fraction of \\(\\frac{8}{12} + \\frac{9}{20} + \\frac{10}{30} + \\frac{11}{42} + \\frac{12}{56} + \\frac{13}{72} + \\frac{14}{90} + \\frac{15}{110} + \\frac{16}{132} + \\frac{17}{156} + \\frac{18}{182}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction for the sum \\( \\frac{8}{12} + \\frac{9}{20} + \\frac{10}{30} + \\frac{11}{42} + \\frac{12}{56} + \\frac{13}{72} + \\frac{14}{90} + \\frac{15}{110} + \\frac{16}{132} + \\frac{17}{156} + \\frac{18}{182} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact simplified fraction \\(\\frac{8}{12} + \\frac{9}{20} + \\frac{10}{30} + \\frac{11}{42} + \\frac{12}{56} + \\frac{13}{72} + \\frac{14}{90} + \\frac{15}{110} + \\frac{16}{132} + \\frac{17}{156} + \\frac{18}{182}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1010,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[-5, -1, -5, 2], [-5, -7, 3, 1], [-7, 1, -5, 1], [7, 0, 0, 2]].",
+  "answer": "200",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{bmatrix} -5 & -1 & -5 & 2 \\\\ -5 & -7 & 3 & 1 \\\\ -7 & 1 & -5 & 1 \\\\ 7 & 0 & 0 & 2 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{bmatrix} -5 & -1 & -5 & 2 \\\\ -5 & -7 & 3 & 1 \\\\ -7 & 1 & -5 & 1 \\\\ 7 & 0 & 0 & 2 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the determinant of the 4x4 matrix \\(\\begin{pmatrix} -5 & -1 & -5 & 2 \\\\ -5 & -7 & 3 & 1 \\\\ -7 & 1 & -5 & 1 \\\\ 7 & 0 & 0 & 2 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1026,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[4, 4, 8, -6], [-7, 5, 6, 2], [-6, -9, 6, -4], [-8, 2, -5, 9]].",
+  "answer": "394",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{pmatrix} 4 & 4 & 8 & -6 \\\\ -7 & 5 & 6 & 2 \\\\ -6 & -9 & 6 & -4 \\\\ -8 & 2 & -5 & 9 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4×4 matrix \\(\\begin{pmatrix} 4 & 4 & 8 & -6 \\\\ -7 & 5 & 6 & 2 \\\\ -6 & -9 & 6 & -4 \\\\ -8 & 2 & -5 & 9 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the determinant of the 4×4 matrix \\(\\begin{pmatrix} 4 & 4 & 8 & -6 \\\\ -7 & 5 & 6 & 2 \\\\ -6 & -9 & 6 & -4 \\\\ -8 & 2 & -5 & 9 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1055,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^1255 ((i^2 + 3i + 7) mod 97).",
+  "answer": "59215",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{1255} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{1255} (i^2 + 3i + 7 \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact value of \\(\\sum_{i=1}^{1255} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1031,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^1231 ((i^2 + 3i + 7) mod 97).",
+  "answer": "57918",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{1231} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{1231} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{1231} (i^2 + 3i + 7 \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1048,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123558445)^(25969) when divided by 1000003.",
+  "answer": "41973",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the exact remainder when \\( (123558445)^{25969} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\(123558445^{25969}\\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder of \\( (123558445)^{25969} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1023,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^1223 ((i^2 + 3i + 7) mod 97).",
+  "answer": "57600",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the exact value of \\(\\sum_{i=1}^{1223} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{1223} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{1223} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1004,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_1084.",
+  "answer": "23180348404266836402829283461356467065330093258021945222669703271941287467414973513113548527157184306098427332799756328102590228170673387523455034146627223821943300688664851438712427585871733979509998537628767763744313696440234046837863284778013135742008988630608903192335797273910111659510826296876426429625435120291332207010985860440049242510939166251852494866867439123125454920640128137868911241982662118858855133052590030998378646897073469627509118009723411669952013629896365040647490355399845924941108037201158457318892563527137241699859827597627595460153291674218809418609133183857591188851392",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Compute \\(a_{1084}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Compute \\(a_{1084}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{1084} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1027,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[-1, 4, -8, -3, 2], [6, -6, -1, 4, -8], [-4, 1, 6, -6, -1], [3, 8, -4, 1, 6], [-7, -2, 3, 8, -4]] and B=[[-8, 0, 8, -3, 5], [-5, 3, -8, 0, 8], [-2, 6, -5, 3, -8], [1, 9, -2, 6, -5], [4, -7, 1, 9, -2]]. Compute the (3,1) entry of the matrix product AB.",
+  "answer": "5",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -1 & 4 & -8 & -3 & 2 \\\\ 6 & -6 & -1 & 4 & -8 \\\\ -4 & 1 & 6 & -6 & -1 \\\\ 3 & 8 & -4 & 1 & 6 \\\\ -7 & -2 & 3 & 8 & -4 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\\\ 1 & 9 & -2 & 6 & -5 \\\\ 4 & -7 & 1 & 9 & -2 \\end{bmatrix} \\). Compute the entry \\( (3,1) \\) of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -1 & 4 & -8 & -3 & 2 \\\\ 6 & -6 & -1 & 4 & -8 \\\\ -4 & 1 & 6 & -6 & -1 \\\\ 3 & 8 & -4 & 1 & 6 \\\\ -7 & -2 & 3 & 8 & -4 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\\\ 1 & 9 & -2 & 6 & -5 \\\\ 4 & -7 & 1 & 9 & -2 \\end{bmatrix} \\). Compute the \\((3,1)\\) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the entry in the 3rd row and 1st column of the matrix product AB, where \\( A = \\begin{bmatrix} -1 & 4 & -8 & -3 & 2 \\\\ 6 & -6 & -1 & 4 & -8 \\\\ -4 & 1 & 6 & -6 & -1 \\\\ 3 & 8 & -4 & 1 & 6 \\\\ -7 & -2 & 3 & 8 & -4 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\\\ 1 & 9 & -2 & 6 & -5 \\\\ 4 & -7 & 1 & 9 & -2 \\end{bmatrix} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1024,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123556117)^(25657) when divided by 1000003.",
+  "answer": "419935",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise remainder when \\(123556117^{25657}\\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\( (123556117)^{25657} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the precise remainder of \\( (123556117)^{25657} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1015,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^1215 ((i^2 + 3i + 7) mod 97).",
+  "answer": "57136",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{1215} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{1215} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{1215} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1011,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[0, 5, -7, -2, 3], [7, -5, 0, 5, -7], [-3, 2, 7, -5, 0], [4, -8, -3, 2, 7], [-6, -1, 4, -8, -3]] and B=[[-5, 3, -8, 0, 8], [-2, 6, -5, 3, -8], [1, 9, -2, 6, -5], [4, -7, 1, 9, -2], [7, -4, 4, -7, 1]]. Compute the (2,4) entry of the matrix product AB.",
+  "answer": "79",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the (2,4) entry of the matrix product \\( AB \\), where \\( A = \\begin{bmatrix} 0 & 5 & -7 & -2 & 3 \\\\ 7 & -5 & 0 & 5 & -7 \\\\ -3 & 2 & 7 & -5 & 0 \\\\ 4 & -8 & -3 & 2 & 7 \\\\ -6 & -1 & 4 & -8 & -3 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\\\ 1 & 9 & -2 & 6 & -5 \\\\ 4 & -7 & 1 & 9 & -2 \\\\ 7 & -4 & 4 & -7 & 1 \\end{bmatrix} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 0 & 5 & -7 & -2 & 3 \\\\ 7 & -5 & 0 & 5 & -7 \\\\ -3 & 2 & 7 & -5 & 0 \\\\ 4 & -8 & -3 & 2 & 7 \\\\ -6 & -1 & 4 & -8 & -3 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\\\ 1 & 9 & -2 & 6 & -5 \\\\ 4 & -7 & 1 & 9 & -2 \\\\ 7 & -4 & 4 & -7 & 1 \\end{bmatrix} \\). Compute the (2,4) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 0 & 5 & -7 & -2 & 3 \\\\ 7 & -5 & 0 & 5 & -7 \\\\ -3 & 2 & 7 & -5 & 0 \\\\ 4 & -8 & -3 & 2 & 7 \\\\ -6 & -1 & 4 & -8 & -3 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\\\ 1 & 9 & -2 & 6 & -5 \\\\ 4 & -7 & 1 & 9 & -2 \\\\ 7 & -4 & 4 & -7 & 1 \\end{bmatrix} \\). Compute the entry in the second row and fourth column of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1008,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123554565)^(25449) when divided by 1000003.",
+  "answer": "876358",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the exact remainder when \\( (123554565)^{25449} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder of \\( (123554565)^{25449} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\(123554565^{25449}\\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1006,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 6/32 + 7/45 + 8/60 + 9/77 + 10/96 + 11/117 + 12/140 + 13/165 + 14/192 + 15/221 + 16/252.",
+  "answer": "28431077/24504480",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the exact simplified fraction of the sum \\( \\frac{6}{32} + \\frac{7}{45} + \\frac{8}{60} + \\frac{9}{77} + \\frac{10}{96} + \\frac{11}{117} + \\frac{12}{140} + \\frac{13}{165} + \\frac{14}{192} + \\frac{15}{221} + \\frac{16}{252} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact simplified fraction for the sum \\( \\frac{6}{32} + \\frac{7}{45} + \\frac{8}{60} + \\frac{9}{77} + \\frac{10}{96} + \\frac{11}{117} + \\frac{12}{140} + \\frac{13}{165} + \\frac{14}{192} + \\frac{15}{221} + \\frac{16}{252} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction:\n\n\\(\\frac{6}{32} + \\frac{7}{45} + \\frac{8}{60} + \\frac{9}{77} + \\frac{10}{96} + \\frac{11}{117} + \\frac{12}{140} + \\frac{13}{165} + \\frac{14}{192} + \\frac{15}{221} + \\frac{16}{252}\\)",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1045,
+  "kind": "gcd",
+  "original": "Compute gcd(7324491066, 10981259076, 14640237122).",
+  "answer": "7318",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute \\(\\gcd(7324491066, 10981259076, 14640237122)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(7324491066, 10981259076, 14640237122)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(7324491066, 10981259076, 14640237122)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1039,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^1239 ((i^2 + 3i + 7) mod 97).",
+  "answer": "58338",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{1239} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{1239} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact value of \\(\\sum_{i=1}^{1239} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1000,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123553789)^(25345) when divided by 1000003.",
+  "answer": "916325",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise remainder of \\( (123553789)^{25345} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact remainder when \\( (123553789)^{25345} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder of \\( (123553789)^{25345} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1046,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 11/24 + 12/35 + 13/48 + 14/63 + 15/80 + 16/99 + 17/120 + 18/143 + 19/168 + 20/195 + 21/224.",
+  "answer": "3200447/1441440",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact reduced fraction:\n\n\\(\\frac{11}{24} + \\frac{12}{35} + \\frac{13}{48} + \\frac{14}{63} + \\frac{15}{80} + \\frac{16}{99} + \\frac{17}{120} + \\frac{18}{143} + \\frac{19}{168} + \\frac{20}{195} + \\frac{21}{224}\\)",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction:\n\n\\[\n\\frac{11}{24} + \\frac{12}{35} + \\frac{13}{48} + \\frac{14}{63} + \\frac{15}{80} + \\frac{16}{99} + \\frac{17}{120} + \\frac{18}{143} + \\frac{19}{168} + \\frac{20}{195} + \\frac{21}{224}\n\\]",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction for the sum \\( \\frac{11}{24} + \\frac{12}{35} + \\frac{13}{48} + \\frac{14}{63} + \\frac{15}{80} + \\frac{16}{99} + \\frac{17}{120} + \\frac{18}{143} + \\frac{19}{168} + \\frac{20}{195} + \\frac{21}{224} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1034,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[3, -8, -1, 3], [-8, -8, -5, 0], [-8, 9, 6, 9], [9, 7, 2, 2]].",
+  "answer": "-4562",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{bmatrix} 3 & -8 & -1 & 3 \\\\ -8 & -8 & -5 & 0 \\\\ -8 & 9 & 6 & 9 \\\\ 9 & 7 & 2 & 2 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{bmatrix} 3 & -8 & -1 & 3 \\\\ -8 & -8 & -5 & 0 \\\\ -8 & 9 & 6 & 9 \\\\ 9 & 7 & 2 & 2 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the determinant of the 4×4 matrix \\(\\begin{pmatrix} 3 & -8 & -1 & 3 \\\\ -8 & -8 & -5 & 0 \\\\ -8 & 9 & 6 & 9 \\\\ 9 & 7 & 2 & 2 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1030,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 9/16 + 10/25 + 11/36 + 12/49 + 13/64 + 14/81 + 15/100 + 16/121 + 17/144 + 18/169 + 19/196.",
+  "answer": "64738839961/25971865920",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact reduced fraction for the sum \\( \\frac{9}{16} + \\frac{10}{25} + \\frac{11}{36} + \\frac{12}{49} + \\frac{13}{64} + \\frac{14}{81} + \\frac{15}{100} + \\frac{16}{121} + \\frac{17}{144} + \\frac{18}{169} + \\frac{19}{196} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction for the sum \\(\\frac{9}{16} + \\frac{10}{25} + \\frac{11}{36} + \\frac{12}{49} + \\frac{13}{64} + \\frac{14}{81} + \\frac{15}{100} + \\frac{16}{121} + \\frac{17}{144} + \\frac{18}{169} + \\frac{19}{196}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact simplified fraction for the sum \\( \\frac{9}{16} + \\frac{10}{25} + \\frac{11}{36} + \\frac{12}{49} + \\frac{13}{64} + \\frac{14}{81} + \\frac{15}{100} + \\frac{16}{121} + \\frac{17}{144} + \\frac{18}{169} + \\frac{19}{196} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1042,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[2, 2, -5, -1], [6, 0, 9, -5], [-6, -7, -7, 4], [-1, 7, 5, -1]].",
+  "answer": "-748",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the determinant of the 4x4 matrix \\(\\begin{bmatrix} 2 & 2 & -5 & -1 \\\\ 6 & 0 & 9 & -5 \\\\ -6 & -7 & -7 & 4 \\\\ -1 & 7 & 5 & -1 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4×4 matrix\n\\[\n\\begin{pmatrix}\n2 & 2 & -5 & -1 \\\\\n6 & 0 & 9 & -5 \\\\\n-6 & -7 & -7 & 4 \\\\\n-1 & 7 & 5 & -1\n\\end{pmatrix}\n\\]",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{pmatrix} 2 & 2 & -5 & -1 \\\\ 6 & 0 & 9 & -5 \\\\ -6 & -7 & -7 & 4 \\\\ -1 & 7 & 5 & -1 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1036,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_1116.",
+  "answer": "10413108599004525579493791318845116657973591430723671620070838465620804729070446084609780907289348460921953801512110240108465835475911536524561615104509546080119201691606081169790484852843901547409486383033807384298206432722570970585229322728718383754201257097761914010665698265454148454623249103223954823592809472410188074283382904502930065070540704910769253506276982700062192100212162980759732225218777204038450825038958753953564638452962251078603051502351486591781680610421002350397275300048364848066971388048924990471133313573020229722360298567313725572551061571074392840474474838787504948989375984762523925749088",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Compute \\(a_{1116}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Calculate \\(a_{1116}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Compute \\(a_{1116}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1051,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[6, -6, -1, 4, -8], [-4, 1, 6, -6, -1], [3, 8, -4, 1, 6], [-7, -2, 3, 8, -4], [0, 5, -7, -2, 3]] and B=[[-3, 5, -6, 2, -9], [0, 8, -3, 5, -6], [3, -8, 0, 8, -3], [6, -5, 3, -8, 0], [9, -2, 6, -5, 3]]. Compute the (2,4) entry of the matrix product AB.",
+  "answer": "98",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the (2,4) entry of the matrix product \\(AB\\), where\n\\[ A = \\begin{bmatrix} 6 & -6 & -1 & 4 & -8 \\\\ -4 & 1 & 6 & -6 & -1 \\\\ 3 & 8 & -4 & 1 & 6 \\\\ -7 & -2 & 3 & 8 & -4 \\\\ 0 & 5 & -7 & -2 & 3 \\end{bmatrix} \\]\nand\n\\[ B = \\begin{bmatrix} -3 & 5 & -6 & 2 & -9 \\\\ 0 & 8 & -3 & 5 & -6 \\\\ 3 & -8 & 0 & 8 & -3 \\\\ 6 & -5 & 3 & -8 & 0 \\\\ 9 & -2 & 6 & -5 & 3 \\end{bmatrix}. \\]",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 6 & -6 & -1 & 4 & -8 \\\\ -4 & 1 & 6 & -6 & -1 \\\\ 3 & 8 & -4 & 1 & 6 \\\\ -7 & -2 & 3 & 8 & -4 \\\\ 0 & 5 & -7 & -2 & 3 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -3 & 5 & -6 & 2 & -9 \\\\ 0 & 8 & -3 & 5 & -6 \\\\ 3 & -8 & 0 & 8 & -3 \\\\ 6 & -5 & 3 & -8 & 0 \\\\ 9 & -2 & 6 & -5 & 3 \\end{bmatrix} \\). Compute the (2,4) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 6 & -6 & -1 & 4 & -8 \\\\ -4 & 1 & 6 & -6 & -1 \\\\ 3 & 8 & -4 & 1 & 6 \\\\ -7 & -2 & 3 & 8 & -4 \\\\ 0 & 5 & -7 & -2 & 3 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -3 & 5 & -6 & 2 & -9 \\\\ 0 & 8 & -3 & 5 & -6 \\\\ 3 & -8 & 0 & 8 & -3 \\\\ 6 & -5 & 3 & -8 & 0 \\\\ 9 & -2 & 6 & -5 & 3 \\end{bmatrix} \\). Compute the \\((2,4)\\) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1001,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^8 C(1046, k).",
+  "answer": "34868494156841402290",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact integer value of \\(\\sum_{k=0}^{8} \\binom{1046}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\[ \\sum_{k=0}^8 \\binom{1046}{k} \\].",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{8} \\binom{1046}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1032,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123556893)^(25761) when divided by 1000003.",
+  "answer": "742536",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise remainder when \\( (123556893)^{25761} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Find the precise remainder when \\( (123556893)^{25761} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\( (123556893)^{25761} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1019,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[8, -4, 1, 6, -6], [-2, 3, 8, -4, 1], [5, -7, -2, 3, 8], [-5, 0, 5, -7, -2], [2, 7, -5, 0, 5]] and B=[[3, -8, 0, 8, -3], [6, -5, 3, -8, 0], [9, -2, 6, -5, 3], [-7, 1, 9, -2, 6], [-4, 4, -7, 1, 9]]. Compute the (5,5) entry of the matrix product AB.",
+  "answer": "24",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 8 & -4 & 1 & 6 & -6 \\\\ -2 & 3 & 8 & -4 & 1 \\\\ 5 & -7 & -2 & 3 & 8 \\\\ -5 & 0 & 5 & -7 & -2 \\\\ 2 & 7 & -5 & 0 & 5 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 3 & -8 & 0 & 8 & -3 \\\\ 6 & -5 & 3 & -8 & 0 \\\\ 9 & -2 & 6 & -5 & 3 \\\\ -7 & 1 & 9 & -2 & 6 \\\\ -4 & 4 & -7 & 1 & 9 \\end{bmatrix} \\). Compute the (5,5) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the (5,5) entry of the matrix product \\( AB \\), where\n\\[ A = \\begin{bmatrix}\n8 & -4 & 1 & 6 & -6 \\\\\n-2 & 3 & 8 & -4 & 1 \\\\\n5 & -7 & -2 & 3 & 8 \\\\\n-5 & 0 & 5 & -7 & -2 \\\\\n2 & 7 & -5 & 0 & 5\n\\end{bmatrix} \\]\nand\n\\[ B = \\begin{bmatrix}\n3 & -8 & 0 & 8 & -3 \\\\\n6 & -5 & 3 & -8 & 0 \\\\\n9 & -2 & 6 & -5 & 3 \\\\\n-7 & 1 & 9 & -2 & 6 \\\\\n-4 & 4 & -7 & 1 & 9\n\\end{bmatrix}. \\]",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 8 & -4 & 1 & 6 & -6 \\\\ -2 & 3 & 8 & -4 & 1 \\\\ 5 & -7 & -2 & 3 & 8 \\\\ -5 & 0 & 5 & -7 & -2 \\\\ 2 & 7 & -5 & 0 & 5 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 3 & -8 & 0 & 8 & -3 \\\\ 6 & -5 & 3 & -8 & 0 \\\\ 9 & -2 & 6 & -5 & 3 \\\\ -7 & 1 & 9 & -2 & 6 \\\\ -4 & 4 & -7 & 1 & 9 \\end{bmatrix} \\). Compute the entry \\( (5,5) \\) of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s1",
+  "id": 1044,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_1124.",
+  "answer": "269584865550922552693775686957755922403579561113689279207115285889778197793505266882116893202464625025092221116988359161769866328820976287738632022000467155720529466425766848280326834830015233988156886192338696060383164282937055562770766852950585321127591625998293953949552463034953529849315883209677536170638933447365514947277654121730351926976777805765311196950961395210290386254597311042325452310834007712298507151329435235005265058088007796691787513904563182518307637696134444655036941126260868833555570679243386738379015226765248772757342622860765018145607310746061757827447346213799911523156266858692970648579075720",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{1124} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Compute \\(a_{1124}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{1124} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2006,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 16/28 + 17/40 + 18/54 + 19/70 + 20/88 + 21/108 + 22/130 + 23/154 + 24/180 + 25/208 + 26/238.",
+  "answer": "33133223/12252240",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact simplified fraction for the sum \\( \\frac{16}{28} + \\frac{17}{40} + \\frac{18}{54} + \\frac{19}{70} + \\frac{20}{88} + \\frac{21}{108} + \\frac{22}{130} + \\frac{23}{154} + \\frac{24}{180} + \\frac{25}{208} + \\frac{26}{238} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction for the sum:\n\n\\(\\frac{16}{28} + \\frac{17}{40} + \\frac{18}{54} + \\frac{19}{70} + \\frac{20}{88} + \\frac{21}{108} + \\frac{22}{130} + \\frac{23}{154} + \\frac{24}{180} + \\frac{25}{208} + \\frac{26}{238}\\)",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact simplified fraction for the sum \\( \\frac{16}{28} + \\frac{17}{40} + \\frac{18}{54} + \\frac{19}{70} + \\frac{20}{88} + \\frac{21}{108} + \\frac{22}{130} + \\frac{23}{154} + \\frac{24}{180} + \\frac{25}{208} + \\frac{26}{238} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2021,
+  "kind": "gcd",
+  "original": "Compute gcd(4180650698, 6266114019, 8355219684).",
+  "answer": "4177",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute \\(\\gcd(4180650698, 6266114019, 8355219684)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(4180650698, 6266114019, 8355219684)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(4180650698, 6266114019, 8355219684)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2052,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_2132.",
+  "answer": "3042280966783239789663284621207197681778539262107542227950754381205710527800455411427903102975215296911493247350161644907509191819080172266088620432980250636254433272340838306328910260637509296528810960134148136834724891003475816858462057962871661833026078519434556581380388928875033633684694038296559295882008985672453849479785920793350107177235614173680217066997124265428636062407732100663308557220905584810756885543738804723839481773176542136809430587797072508061861239691649852238966491160978147240143817349820364181071844458207131722816283035950012179876432975744216329685556899834882179156854894759127973207086687208816231368693382843227809972531815579036577225045151213551357733629655801009929088545874614367233406756050036116644516231934309243456639600663014889362317054971300155582336340055914100399884073535782017183617373120705746792870710179531442112132164000247461740452276255008470660996216412114734800114990046404363973188339514701991693287966145018857919903262780952554466500627075340231669787971671775324392095449197472346690627607709762214161594923626287971542352820560647642451733295430606990344878635619386978303240748942837678437232889195565965498642285880",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{2132} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Calculate \\( a_{2132} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Calculate \\( a_{2132} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2000,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123650789)^(38345) when divided by 1000003.",
+  "answer": "501367",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Find the exact remainder when \\( (123650789)^{38345} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder of \\( (123650789)^{38345} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\( (123650789)^{38345} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2009,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^11 C(2054, k).",
+  "answer": "67319748913204560737463424576",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{11} \\binom{2054}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{11} \\binom{2054}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{11} \\binom{2054}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2005,
+  "kind": "gcd",
+  "original": "Compute gcd(4067707290, 6100239810, 8132516235).",
+  "answer": "4065",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate \\(\\gcd(4067707290, 6100239810, 8132516235)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(4067707290, 6100239810, 8132516235)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate \\(\\gcd(4067707290, 6100239810, 8132516235)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2015,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^2215 ((i^2 + 3i + 7) mod 97).",
+  "answer": "104253",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the exact value of \\(\\sum_{i=1}^{2215} (i^2 + 3i + 7 \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{2215} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{2215} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2058,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[-6, 0, -6, -1], [7, 8, 7, -6], [9, 1, -4, 0], [-5, -3, -7, 5]].",
+  "answer": "2021",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{bmatrix} -6 & 0 & -6 & -1 \\\\ 7 & 8 & 7 & -6 \\\\ 9 & 1 & -4 & 0 \\\\ -5 & -3 & -7 & 5 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4×4 matrix \\(\\begin{bmatrix} -6 & 0 & -6 & -1 \\\\ 7 & 8 & 7 & -6 \\\\ 9 & 1 & -4 & 0 \\\\ -5 & -3 & -7 & 5 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the determinant of the 4×4 matrix\n\\[\n\\begin{pmatrix}\n-6 & 0 & -6 & -1 \\\\\n7 & 8 & 7 & -6 \\\\\n9 & 1 & -4 & 0 \\\\\n-5 & -3 & -7 & 5\n\\end{pmatrix}.\n\\]",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2016,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123652341)^(38553) when divided by 1000003.",
+  "answer": "517714",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise remainder of \\( (123652341)^{38553} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder of \\( (123652341)^{38553} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\( (123652341)^{38553} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2011,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[-3, 2, 7, -5, 0], [4, -8, -3, 2, 7], [-6, -1, 4, -8, -3], [1, 6, -6, -1, 4], [8, -4, 1, 6, -6]] and B=[[7, -4, 4, -7, 1], [-9, -1, 7, -4, 4], [-6, 2, -9, -1, 7], [-3, 5, -6, 2, -9], [0, 8, -3, 5, -6]]. Compute the (2,4) entry of the matrix product AB.",
+  "answer": "46",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -3 & 2 & 7 & -5 & 0 \\\\ 4 & -8 & -3 & 2 & 7 \\\\ -6 & -1 & 4 & -8 & -3 \\\\ 1 & 6 & -6 & -1 & 4 \\\\ 8 & -4 & 1 & 6 & -6 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 7 & -4 & 4 & -7 & 1 \\\\ -9 & -1 & 7 & -4 & 4 \\\\ -6 & 2 & -9 & -1 & 7 \\\\ -3 & 5 & -6 & 2 & -9 \\\\ 0 & 8 & -3 & 5 & -6 \\end{bmatrix} \\). Compute the entry in the second row and fourth column of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -3 & 2 & 7 & -5 & 0 \\\\ 4 & -8 & -3 & 2 & 7 \\\\ -6 & -1 & 4 & -8 & -3 \\\\ 1 & 6 & -6 & -1 & 4 \\\\ 8 & -4 & 1 & 6 & -6 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 7 & -4 & 4 & -7 & 1 \\\\ -9 & -1 & 7 & -4 & 4 \\\\ -6 & 2 & -9 & -1 & 7 \\\\ -3 & 5 & -6 & 2 & -9 \\\\ 0 & 8 & -3 & 5 & -6 \\end{bmatrix} \\). Compute the entry \\( (2,4) \\) of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -3 & 2 & 7 & -5 & 0 \\\\ 4 & -8 & -3 & 2 & 7 \\\\ -6 & -1 & 4 & -8 & -3 \\\\ 1 & 6 & -6 & -1 & 4 \\\\ 8 & -4 & 1 & 6 & -6 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 7 & -4 & 4 & -7 & 1 \\\\ -9 & -1 & 7 & -4 & 4 \\\\ -6 & 2 & -9 & -1 & 7 \\\\ -3 & 5 & -6 & 2 & -9 \\\\ 0 & 8 & -3 & 5 & -6 \\end{bmatrix} \\). Compute the (2,4) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2020,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_2100.",
+  "answer": "6772342003659400422790726268230362961070619969402047864664355377997504866651900376902139086672166037623702673880867596581296296406491502612931743753730508333579940562362635826711474802397970185373654312532799153180603799981003154309000435030620364505869685296221691818314634888769246807922228342267154793834470944817913546322971058792297409871132759381162388005102102772814902243192023169049965017570824086287981015247699459302590014906712701592292789948154546354611276168554760911034536896765675862036014478912639746736694918748768682863597095208761812381367554589074230425042549042816757790032409964627291508129488184485136210738512820149973910649093864011861913772812202732709452263092606610694989299474125191197567200669852985547877041727316640224404470669079395405748035107971254948116540822953476557531454199938106736319633052603523869466930198318669319137299620588337166516127752560668476603715076946208669797002015576856387076240635102999045386556520208476120072960949557981810817396899715256140637113215555088409069258990996631311055579186956108939675447353833693120968688369244515677597380390764952991234777534355949062243345857247125178781801350808",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Calculate \\( a_{2100} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{2100} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{2100} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2030,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 19/12 + 20/20 + 21/30 + 22/42 + 23/56 + 24/72 + 25/90 + 26/110 + 27/132 + 28/156 + 29/182.",
+  "answer": "2021153/360360",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact reduced fraction for the sum \\( \\frac{19}{12} + \\frac{20}{20} + \\frac{21}{30} + \\frac{22}{42} + \\frac{23}{56} + \\frac{24}{72} + \\frac{25}{90} + \\frac{26}{110} + \\frac{27}{132} + \\frac{28}{156} + \\frac{29}{182} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction for the sum \\( \\frac{19}{12} + \\frac{20}{20} + \\frac{21}{30} + \\frac{22}{42} + \\frac{23}{56} + \\frac{24}{72} + \\frac{25}{90} + \\frac{26}{110} + \\frac{27}{132} + \\frac{28}{156} + \\frac{29}{182} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact simplified fraction for the sum \\( \\frac{19}{12} + \\frac{20}{20} + \\frac{21}{30} + \\frac{22}{42} + \\frac{23}{56} + \\frac{24}{72} + \\frac{25}{90} + \\frac{26}{110} + \\frac{27}{132} + \\frac{28}{156} + \\frac{29}{182} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2040,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123654669)^(38865) when divided by 1000003.",
+  "answer": "58901",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise remainder when \\( (123654669)^{38865} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact residue of \\( (123654669)^{38865} \\) modulo \\( 1000003 \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder of \\( (123654669)^{38865} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2055,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^2255 ((i^2 + 3i + 7) mod 97).",
+  "answer": "106072",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact value of the sum from \\( i = 1 \\) to \\( 2255 \\) of \\( (i^2 + 3i + 7) \\mod 97 \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{2255} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{2255} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2057,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^9 C(2102, k).",
+  "answer": "2179480954058775547271434",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise integer value of \\(\\sum_{k=0}^{9} \\binom{2102}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^9 \\binom{2102}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{9} \\binom{2102}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2041,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^8 C(2086, k).",
+  "answer": "8807061573459486779636",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{8} \\binom{2086}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{8} \\binom{2086}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact integer value of \\(\\sum_{k=0}^{8} \\binom{2086}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2019,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[5, -7, -2, 3, 8], [-5, 0, 5, -7, -2], [2, 7, -5, 0, 5], [-8, -3, 2, 7, -5], [-1, 4, -8, -3, 2]] and B=[[-4, 4, -7, 1, 9], [-1, 7, -4, 4, -7], [2, -9, -1, 7, -4], [5, -6, 2, -9, -1], [8, -3, 5, -6, 2]]. Compute the (5,5) entry of the matrix product AB.",
+  "answer": "2",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 5 & -7 & -2 & 3 & 8 \\\\ -5 & 0 & 5 & -7 & -2 \\\\ 2 & 7 & -5 & 0 & 5 \\\\ -8 & -3 & 2 & 7 & -5 \\\\ -1 & 4 & -8 & -3 & 2 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -4 & 4 & -7 & 1 & 9 \\\\ -1 & 7 & -4 & 4 & -7 \\\\ 2 & -9 & -1 & 7 & -4 \\\\ 5 & -6 & 2 & -9 & -1 \\\\ 8 & -3 & 5 & -6 & 2 \\end{bmatrix} \\). Compute the \\((5,5)\\) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 5 & -7 & -2 & 3 & 8 \\\\ -5 & 0 & 5 & -7 & -2 \\\\ 2 & 7 & -5 & 0 & 5 \\\\ -8 & -3 & 2 & 7 & -5 \\\\ -1 & 4 & -8 & -3 & 2 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -4 & 4 & -7 & 1 & 9 \\\\ -1 & 7 & -4 & 4 & -7 \\\\ 2 & -9 & -1 & 7 & -4 \\\\ 5 & -6 & 2 & -9 & -1 \\\\ 8 & -3 & 5 & -6 & 2 \\end{bmatrix} \\). Compute the (5,5) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 5 & -7 & -2 & 3 & 8 \\\\ -5 & 0 & 5 & -7 & -2 \\\\ 2 & 7 & -5 & 0 & 5 \\\\ -8 & -3 & 2 & 7 & -5 \\\\ -1 & 4 & -8 & -3 & 2 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -4 & 4 & -7 & 1 & 9 \\\\ -1 & 7 & -4 & 4 & -7 \\\\ 2 & -9 & -1 & 7 & -4 \\\\ 5 & -6 & 2 & -9 & -1 \\\\ 8 & -3 & 5 & -6 & 2 \\end{bmatrix} \\). Compute the (5,5) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2023,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^2223 ((i^2 + 3i + 7) mod 97).",
+  "answer": "104745",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact value of \\( \\sum_{i=1}^{2223} ((i^2 + 3i + 7) \\mod 97) \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{2223} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{2223} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2047,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^2247 ((i^2 + 3i + 7) mod 97).",
+  "answer": "105612",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{2247} (i^2 + 3i + 7 \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{2247} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{2247} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2008,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123651565)^(38449) when divided by 1000003.",
+  "answer": "178020",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise remainder when \\(123651565^{38449}\\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder of \\(123651565^{38449}\\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder of \\( (123651565)^{38449} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2054,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 22/24 + 23/35 + 24/48 + 25/63 + 26/80 + 27/99 + 28/120 + 29/143 + 30/168 + 31/195 + 32/224.",
+  "answer": "1435997/360360",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact reduced fraction:\n\n\\(\\frac{22}{24} + \\frac{23}{35} + \\frac{24}{48} + \\frac{25}{63} + \\frac{26}{80} + \\frac{27}{99} + \\frac{28}{120} + \\frac{29}{143} + \\frac{30}{168} + \\frac{31}{195} + \\frac{32}{224}\\)",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact reduced fraction of the sum:\n\n\\(\\frac{22}{24} + \\frac{23}{35} + \\frac{24}{48} + \\frac{25}{63} + \\frac{26}{80} + \\frac{27}{99} + \\frac{28}{120} + \\frac{29}{143} + \\frac{30}{168} + \\frac{31}{195} + \\frac{32}{224}\\)",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact simplified fraction for the sum \\( \\frac{22}{24} + \\frac{23}{35} + \\frac{24}{48} + \\frac{25}{63} + \\frac{26}{80} + \\frac{27}{99} + \\frac{28}{120} + \\frac{29}{143} + \\frac{30}{168} + \\frac{31}{195} + \\frac{32}{224} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2018,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[8, -7, 4, -3], [1, -2, -3, 6], [6, 8, -3, -4], [8, -7, 4, -6]].",
+  "answer": "-1275",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the determinant of the 4×4 matrix \\(\\begin{bmatrix} 8 & -7 & 4 & -3 \\\\ 1 & -2 & -3 & 6 \\\\ 6 & 8 & -3 & -4 \\\\ 8 & -7 & 4 & -6 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{bmatrix} 8 & -7 & 4 & -3 \\\\ 1 & -2 & -3 & 6 \\\\ 6 & 8 & -3 & -4 \\\\ 8 & -7 & 4 & -6 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the determinant of the 4×4 matrix \\(\\begin{bmatrix} 8 & -7 & 4 & -3 \\\\ 1 & -2 & -3 & 6 \\\\ 6 & 8 & -3 & -4 \\\\ 8 & -7 & 4 & -6 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2034,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[8, -5, -4, 4], [3, 2, -3, 3], [2, -7, -5, 5], [0, -6, 2, 5]].",
+  "answer": "-1351",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the determinant of the 4x4 matrix \\(\\begin{pmatrix} 8 & -5 & -4 & 4 \\\\ 3 & 2 & -3 & 3 \\\\ 2 & -7 & -5 & 5 \\\\ 0 & -6 & 2 & 5 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4x4 matrix\n\\[\n\\begin{pmatrix}\n8 & -5 & -4 & 4 \\\\\n3 & 2 & -3 & 3 \\\\\n2 & -7 & -5 & 5 \\\\\n0 & -6 & 2 & 5\n\\end{pmatrix}.\n\\]",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the determinant of the 4x4 matrix \\(\\begin{bmatrix} 8 & -5 & -4 & 4 \\\\ 3 & 2 & -3 & 3 \\\\ 2 & -7 & -5 & 5 \\\\ 0 & -6 & 2 & 5 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2029,
+  "kind": "gcd",
+  "original": "Compute gcd(4237139874, 6351104307, 8468624460).",
+  "answer": "4233",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate \\(\\gcd(4237139874, 6351104307, 8468624460)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate \\(\\gcd(4237139874, 6351104307, 8468624460)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(4237139874, 6351104307, 8468624460)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2017,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^9 C(2062, k).",
+  "answer": "1832940698327405914331457",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^9 \\binom{2062}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact integer value of \\(\\sum_{k=0}^9 \\binom{2062}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise integer value of \\(\\sum_{k=0}^{9} \\binom{2062}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2059,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[-6, -1, 4, -8, -3], [1, 6, -6, -1, 4], [8, -4, 1, 6, -6], [-2, 3, 8, -4, 1], [5, -7, -2, 3, 8]] and B=[[-2, 6, -5, 3, -8], [1, 9, -2, 6, -5], [4, -7, 1, 9, -2], [7, -4, 4, -7, 1], [-9, -1, 7, -4, 4]]. Compute the (5,5) entry of the matrix product AB.",
+  "answer": "34",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -6 & -1 & 4 & -8 & -3 \\\\ 1 & 6 & -6 & -1 & 4 \\\\ 8 & -4 & 1 & 6 & -6 \\\\ -2 & 3 & 8 & -4 & 1 \\\\ 5 & -7 & -2 & 3 & 8 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -2 & 6 & -5 & 3 & -8 \\\\ 1 & 9 & -2 & 6 & -5 \\\\ 4 & -7 & 1 & 9 & -2 \\\\ 7 & -4 & 4 & -7 & 1 \\\\ -9 & -1 & 7 & -4 & 4 \\end{bmatrix} \\). Compute the entry in the 5th row and 5th column of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -6 & -1 & 4 & -8 & -3 \\\\ 1 & 6 & -6 & -1 & 4 \\\\ 8 & -4 & 1 & 6 & -6 \\\\ -2 & 3 & 8 & -4 & 1 \\\\ 5 & -7 & -2 & 3 & 8 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -2 & 6 & -5 & 3 & -8 \\\\ 1 & 9 & -2 & 6 & -5 \\\\ 4 & -7 & 1 & 9 & -2 \\\\ 7 & -4 & 4 & -7 & 1 \\\\ -9 & -1 & 7 & -4 & 4 \\end{bmatrix} \\). Compute the entry \\( (5,5) \\) of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let A = \\begin{bmatrix} -6 & -1 & 4 & -8 & -3 \\\\ 1 & 6 & -6 & -1 & 4 \\\\ 8 & -4 & 1 & 6 & -6 \\\\ -2 & 3 & 8 & -4 & 1 \\\\ 5 & -7 & -2 & 3 & 8 \\end{bmatrix} and B = \\begin{bmatrix} -2 & 6 & -5 & 3 & -8 \\\\ 1 & 9 & -2 & 6 & -5 \\\\ 4 & -7 & 1 & 9 & -2 \\\\ 7 & -4 & 4 & -7 & 1 \\\\ -9 & -1 & 7 & -4 & 4 \\end{bmatrix}. Compute the (5,5) entry of the matrix product AB.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2031,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^2231 ((i^2 + 3i + 7) mod 97).",
+  "answer": "104857",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{2231} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{2231} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{2231} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2035,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[4, -8, -3, 2, 7], [-6, -1, 4, -8, -3], [1, 6, -6, -1, 4], [8, -4, 1, 6, -6], [-2, 3, 8, -4, 1]] and B=[[-7, 1, 9, -2, 6], [-4, 4, -7, 1, 9], [-1, 7, -4, 4, -7], [2, -9, -1, 7, -4], [5, -6, 2, -9, -1]]. Compute the (1,2) entry of the matrix product AB.",
+  "answer": "-109",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 4 & -8 & -3 & 2 & 7 \\\\ -6 & -1 & 4 & -8 & -3 \\\\ 1 & 6 & -6 & -1 & 4 \\\\ 8 & -4 & 1 & 6 & -6 \\\\ -2 & 3 & 8 & -4 & 1 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -7 & 1 & 9 & -2 & 6 \\\\ -4 & 4 & -7 & 1 & 9 \\\\ -1 & 7 & -4 & 4 & -7 \\\\ 2 & -9 & -1 & 7 & -4 \\\\ 5 & -6 & 2 & -9 & -1 \\end{bmatrix} \\). Compute the (1,2) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 4 & -8 & -3 & 2 & 7 \\\\ -6 & -1 & 4 & -8 & -3 \\\\ 1 & 6 & -6 & -1 & 4 \\\\ 8 & -4 & 1 & 6 & -6 \\\\ -2 & 3 & 8 & -4 & 1 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -7 & 1 & 9 & -2 & 6 \\\\ -4 & 4 & -7 & 1 & 9 \\\\ -1 & 7 & -4 & 4 & -7 \\\\ 2 & -9 & -1 & 7 & -4 \\\\ 5 & -6 & 2 & -9 & -1 \\end{bmatrix} \\). Compute the (1,2) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 4 & -8 & -3 & 2 & 7 \\\\ -6 & -1 & 4 & -8 & -3 \\\\ 1 & 6 & -6 & -1 & 4 \\\\ 8 & -4 & 1 & 6 & -6 \\\\ -2 & 3 & 8 & -4 & 1 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -7 & 1 & 9 & -2 & 6 \\\\ -4 & 4 & -7 & 1 & 9 \\\\ -1 & 7 & -4 & 4 & -7 \\\\ 2 & -9 & -1 & 7 & -4 \\\\ 5 & -6 & 2 & -9 & -1 \\end{bmatrix} \\). Calculate the \\((1,2)\\) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2001,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^8 C(2046, k).",
+  "answer": "7541891324209593442565",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^8 \\binom{2046}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact integer value of \\(\\sum_{k=0}^{8} \\binom{2046}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{8} \\binom{2046}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2049,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^11 C(2094, k).",
+  "answer": "83264320991489306548633721294",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{11} \\binom{2094}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{11} \\binom{2094}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{11} \\binom{2094}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2010,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[-8, -3, -9, -2], [4, 7, 9, -2], [-4, -5, -6, 3], [2, 8, 0, 1]].",
+  "answer": "-1020",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the determinant of the 4×4 matrix \\(\\begin{bmatrix} -8 & -3 & -9 & -2 \\\\ 4 & 7 & 9 & -2 \\\\ -4 & -5 & -6 & 3 \\\\ 2 & 8 & 0 & 1 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the determinant of the 4×4 matrix \\(\\begin{pmatrix} -8 & -3 & -9 & -2 \\\\ 4 & 7 & 9 & -2 \\\\ -4 & -5 & -6 & 3 \\\\ 2 & 8 & 0 & 1 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4x4 matrix\n\\[\n\\begin{pmatrix}\n-8 & -3 & -9 & -2 \\\\\n4 & 7 & 9 & -2 \\\\\n-4 & -5 & -6 & 3 \\\\\n2 & 8 & 0 & 1\n\\end{pmatrix}\n\\]",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2039,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^2239 ((i^2 + 3i + 7) mod 97).",
+  "answer": "105225",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the exact value of \\(\\sum_{i=1}^{2239} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{2239} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact value of \\(\\sum_{i=1}^{2239} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2056,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123656221)^(39073) when divided by 1000003.",
+  "answer": "126790",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise remainder of \\(123656221^{39073}\\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\(123656221^{39073}\\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder of \\( (123656221)^{39073} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2043,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[-5, 0, 5, -7, -2], [2, 7, -5, 0, 5], [-8, -3, 2, 7, -5], [-1, 4, -8, -3, 2], [6, -6, -1, 4, -8]] and B=[[1, 9, -2, 6, -5], [4, -7, 1, 9, -2], [7, -4, 4, -7, 1], [-9, -1, 7, -4, 4], [-6, 2, -9, -1, 7]]. Compute the (4,3) entry of the matrix product AB.",
+  "answer": "-65",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the (4,3) entry of the matrix product \\( AB \\), where\n\\[ A = \\begin{bmatrix}\n-5 & 0 & 5 & -7 & -2 \\\\\n2 & 7 & -5 & 0 & 5 \\\\\n-8 & -3 & 2 & 7 & -5 \\\\\n-1 & 4 & -8 & -3 & 2 \\\\\n6 & -6 & -1 & 4 & -8\n\\end{bmatrix} \\]\nand\n\\[ B = \\begin{bmatrix}\n1 & 9 & -2 & 6 & -5 \\\\\n4 & -7 & 1 & 9 & -2 \\\\\n7 & -4 & 4 & -7 & 1 \\\\\n-9 & -1 & 7 & -4 & 4 \\\\\n-6 & 2 & -9 & -1 & 7\n\\end{bmatrix}. \\]",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -5 & 0 & 5 & -7 & -2 \\\\ 2 & 7 & -5 & 0 & 5 \\\\ -8 & -3 & 2 & 7 & -5 \\\\ -1 & 4 & -8 & -3 & 2 \\\\ 6 & -6 & -1 & 4 & -8 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 1 & 9 & -2 & 6 & -5 \\\\ 4 & -7 & 1 & 9 & -2 \\\\ 7 & -4 & 4 & -7 & 1 \\\\ -9 & -1 & 7 & -4 & 4 \\\\ -6 & 2 & -9 & -1 & 7 \\end{bmatrix} \\). Determine the \\((4,3)\\) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -5 & 0 & 5 & -7 & -2 \\\\ 2 & 7 & -5 & 0 & 5 \\\\ -8 & -3 & 2 & 7 & -5 \\\\ -1 & 4 & -8 & -3 & 2 \\\\ 6 & -6 & -1 & 4 & -8 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 1 & 9 & -2 & 6 & -5 \\\\ 4 & -7 & 1 & 9 & -2 \\\\ 7 & -4 & 4 & -7 & 1 \\\\ -9 & -1 & 7 & -4 & 4 \\\\ -6 & 2 & -9 & -1 & 7 \\end{bmatrix} \\). Compute the (4,3) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2032,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123653893)^(38761) when divided by 1000003.",
+  "answer": "315573",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the precise remainder when \\( (123653893)^{38761} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder of \\( (123653893)^{38761} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder of \\( (123653893)^{38761} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2042,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[-1, -5, 0, -3], [-7, -9, -2, 1], [-7, 8, -5, 1], [-5, -3, -3, -8]].",
+  "answer": "-22",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{bmatrix} -1 & -5 & 0 & -3 \\\\ -7 & -9 & -2 & 1 \\\\ -7 & 8 & -5 & 1 \\\\ -5 & -3 & -3 & -8 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{bmatrix} -1 & -5 & 0 & -3 \\\\ -7 & -9 & -2 & 1 \\\\ -7 & 8 & -5 & 1 \\\\ -5 & -3 & -3 & -8 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{pmatrix} -1 & -5 & 0 & -3 \\\\ -7 & -9 & -2 & 1 \\\\ -7 & 8 & -5 & 1 \\\\ -5 & -3 & -3 & -8 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2048,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123655445)^(38969) when divided by 1000003.",
+  "answer": "953303",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the exact remainder when \\( (123655445)^{38969} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\( (123655445)^{38969} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\( (123655445)^{38969} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2044,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_2124.",
+  "answer": "117512539255710989587251141327876503546834442489019233646888876343648056397999885381393884320528923774921852739683651384654532138465575716649394758700916287040141780706514561832878848510321488916831692122412422176575682886019435822102304650324188302754759557119233280082576930462075206226292869196911038252862531183177926896261358235994471749625209206255437326661472688029800212479267699382650354509067179983318095138083132656467275392500834663642785306672591964805323712357130057813037105282635326588867792374640825496824272586238336125072593222502324932404361133022205613209585872955127605966480645995664862011888657355744887996869785779128294413706026561885306808919899861199475381679027921662529732101461755686456949127619838622107377673980897995664970000471359192626883753143650899592692168184579300125816344900149674881276283159237991498297957081364171312024489783638568324360102331248399485874581407831415880164775761752992167419168447558008378165117002205800420558055547754564575902936377364811457862923276347925539058993845338288545650170160162961737098517513509447116155343473272591897232954167538760171711070547688899740242548232613001369268393732278261755059728",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{2124} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{2124} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Compute \\(a_{2124}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2013,
+  "kind": "gcd",
+  "original": "Compute gcd(4124173170, 6185233626, 8245902587).",
+  "answer": "4121",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute \\(\\gcd(4124173170, 6185233626, 8245902587)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(4124173170, 6185233626, 8245902587)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(4124173170, 6185233626, 8245902587)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2046,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 21/20 + 22/30 + 23/42 + 24/56 + 25/72 + 26/90 + 27/110 + 28/132 + 29/156 + 30/182 + 31/210.",
+  "answer": "1568129/360360",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact reduced fraction:\n\n\\[\n\\frac{21}{20} + \\frac{22}{30} + \\frac{23}{42} + \\frac{24}{56} + \\frac{25}{72} + \\frac{26}{90} + \\frac{27}{110} + \\frac{28}{132} + \\frac{29}{156} + \\frac{30}{182} + \\frac{31}{210}\n\\]",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction for the sum \\( \\frac{21}{20} + \\frac{22}{30} + \\frac{23}{42} + \\frac{24}{56} + \\frac{25}{72} + \\frac{26}{90} + \\frac{27}{110} + \\frac{28}{132} + \\frac{29}{156} + \\frac{30}{182} + \\frac{31}{210} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction for the sum:\n\n\\(\\frac{21}{20} + \\frac{22}{30} + \\frac{23}{42} + \\frac{24}{56} + \\frac{25}{72} + \\frac{26}{90} + \\frac{27}{110} + \\frac{28}{132} + \\frac{29}{156} + \\frac{30}{182} + \\frac{31}{210}\\)",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2037,
+  "kind": "gcd",
+  "original": "Compute gcd(4289450345, 6436120579, 8582065972).",
+  "answer": "4289",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the greatest common divisor of 4289450345, 6436120579, and 8582065972.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(4289450345, 6436120579, 8582065972)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(4289450345, 6436120579, 8582065972)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2053,
+  "kind": "gcd",
+  "original": "Compute gcd(4402377513, 6601869684, 8804733021).",
+  "answer": "4401",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute \\(\\gcd(4402377513, 6601869684, 8804733021)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(4402377513, 6601869684, 8804733021)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(4402377513, 6601869684, 8804733021)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2050,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[-9, 2, 6, 5], [0, -7, -3, 1], [0, -5, -8, 8], [1, 9, 4, -6]].",
+  "answer": "1195",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{bmatrix} -9 & 2 & 6 & 5 \\\\ 0 & -7 & -3 & 1 \\\\ 0 & -5 & -8 & 8 \\\\ 1 & 9 & 4 & -6 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the determinant of the 4x4 matrix \\(\\begin{pmatrix} -9 & 2 & 6 & 5 \\\\ 0 & -7 & -3 & 1 \\\\ 0 & -5 & -8 & 8 \\\\ 1 & 9 & 4 & -6 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4×4 matrix \\(\\begin{bmatrix} -9 & 2 & 6 & 5 \\\\ 0 & -7 & -3 & 1 \\\\ 0 & -5 & -8 & 8 \\\\ 1 & 9 & 4 & -6 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2007,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^2207 ((i^2 + 3i + 7) mod 97).",
+  "answer": "103812",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact value of the sum \\(\\sum_{i=1}^{2207} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact value of \\(\\sum_{i=1}^{2207} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact value of \\(\\sum_{i=1}^{2207} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2014,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 17/32 + 18/45 + 19/60 + 20/77 + 21/96 + 22/117 + 23/140 + 24/165 + 25/192 + 26/221 + 27/252.",
+  "answer": "126402911/49008960",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact reduced fraction:\n\n\\(\\frac{17}{32} + \\frac{18}{45} + \\frac{19}{60} + \\frac{20}{77} + \\frac{21}{96} + \\frac{22}{117} + \\frac{23}{140} + \\frac{24}{165} + \\frac{25}{192} + \\frac{26}{221} + \\frac{27}{252}\\)",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction for the sum \\( \\frac{17}{32} + \\frac{18}{45} + \\frac{19}{60} + \\frac{20}{77} + \\frac{21}{96} + \\frac{22}{117} + \\frac{23}{140} + \\frac{24}{165} + \\frac{25}{192} + \\frac{26}{221} + \\frac{27}{252} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact simplified fraction for the sum \\( \\frac{17}{32} + \\frac{18}{45} + \\frac{19}{60} + \\frac{20}{77} + \\frac{21}{96} + \\frac{22}{117} + \\frac{23}{140} + \\frac{24}{165} + \\frac{25}{192} + \\frac{26}{221} + \\frac{27}{252} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2003,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[6, -6, -1, 4, -8], [-4, 1, 6, -6, -1], [3, 8, -4, 1, 6], [-7, -2, 3, 8, -4], [0, 5, -7, -2, 3]] and B=[[-1, 7, -4, 4, -7], [2, -9, -1, 7, -4], [5, -6, 2, -9, -1], [8, -3, 5, -6, 2], [-8, 0, 8, -3, 5]]. Compute the (4,3) entry of the matrix product AB.",
+  "answer": "44",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 6 & -6 & -1 & 4 & -8 \\\\ -4 & 1 & 6 & -6 & -1 \\\\ 3 & 8 & -4 & 1 & 6 \\\\ -7 & -2 & 3 & 8 & -4 \\\\ 0 & 5 & -7 & -2 & 3 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -1 & 7 & -4 & 4 & -7 \\\\ 2 & -9 & -1 & 7 & -4 \\\\ 5 & -6 & 2 & -9 & -1 \\\\ 8 & -3 & 5 & -6 & 2 \\\\ -8 & 0 & 8 & -3 & 5 \\end{bmatrix} \\). Determine the entry in the 4th row and 3rd column of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 6 & -6 & -1 & 4 & -8 \\\\ -4 & 1 & 6 & -6 & -1 \\\\ 3 & 8 & -4 & 1 & 6 \\\\ -7 & -2 & 3 & 8 & -4 \\\\ 0 & 5 & -7 & -2 & 3 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -1 & 7 & -4 & 4 & -7 \\\\ 2 & -9 & -1 & 7 & -4 \\\\ 5 & -6 & 2 & -9 & -1 \\\\ 8 & -3 & 5 & -6 & 2 \\\\ -8 & 0 & 8 & -3 & 5 \\end{bmatrix} \\). Calculate the entry in the 4th row and 3rd column of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 6 & -6 & -1 & 4 & -8 \\\\ -4 & 1 & 6 & -6 & -1 \\\\ 3 & 8 & -4 & 1 & 6 \\\\ -7 & -2 & 3 & 8 & -4 \\\\ 0 & 5 & -7 & -2 & 3 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -1 & 7 & -4 & 4 & -7 \\\\ 2 & -9 & -1 & 7 & -4 \\\\ 5 & -6 & 2 & -9 & -1 \\\\ 8 & -3 & 5 & -6 & 2 \\\\ -8 & 0 & 8 & -3 & 5 \\end{bmatrix} \\). Compute the entry in the 4th row and 3rd column of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2045,
+  "kind": "gcd",
+  "original": "Compute gcd(4345908105, 6521162835, 8691273085).",
+  "answer": "4345",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute \\(\\gcd(4345908105, 6521162835, 8691273085)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(4345908105, 6521162835, 8691273085)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate \\(\\gcd(4345908105, 6521162835, 8691273085)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2012,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_2092.",
+  "answer": "261591586788778131238762361625620351147865698289975262317520668122428509477942887939309544209639346211375437874057924666392030523732348539760964231941809257381718633798158338638104716994079026055726022321253806090739428824240974595752842950843016267998815531754604917147141498379918817301242572749779527370154605182496735176345579805982809053432475076518351481194476429808015162423407914857728785850858205560903824739472143711534308991084988154853429811759914299709222058998042038515109765179597538499031598868234895652790140153217768052423494472464204836786841705623828845050717569453185639988977425901978669471396014211073967654083429338738086392601084358231177356820387089831169448546839730029010185013159930919461263067362308618820540373997589442302028114498375868740556746154620461666041209643319493551335392594220096258623485456778210250562587462839049907283720228978147872501656156139286083635359416747582881498231872569323593033511924304277579991519631319152814016552963970517251586089398650133448804675521505566707143931837588496683540328566928903567384511578533425823360948045437861445652203875798786645084433698430340544827826471432490585076592",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Compute \\(a_{2092}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Compute \\(a_{2092}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{2092} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2028,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_2108.",
+  "answer": "175329095165291999618427515235051290540347386534230854934628343095686364151052622504240166351612388880367408411989685449064465221307844435664963735233485753144881191499036026589198679804473499644907866231299923035718292548414411656216215749779935200880295674937107250305488792967123445351081340434855746514021611530812037081591192596605357312554638328905293474366109152899438973322116707431108340761321886950208916912368557997015962743136783413765900396489741240036470603166867101727011265852266696415280523092480020135133007637210993206907043777445049609904786403325066111773742219185785262410625224396014918947424934930756053324873638955504763855844274539525497378482931770528020012859825664553311690547478263705971501876058478698097982315220164755386710111832599156075188483327740803768950938858892885908141468640337141176234337891240352521407531760249639516348773612779082285530176025619170219136342216408385564993367517721875627269953985602489664117501273848212654865765634869032323799171930689380170520061143508750316968968989065237589262738584782591205458343292965517104201362410968566745226050849549675785587774445326138474250801422347247066764465391492800",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Calculate \\( a_{2108} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{2108} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{2108} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2022,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 18/36 + 19/50 + 20/66 + 21/84 + 22/104 + 23/126 + 24/150 + 25/176 + 26/204 + 27/234 + 28/266.",
+  "answer": "2883429937/1163962800",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact reduced fraction:\n\n\\[\n\\frac{18}{36} + \\frac{19}{50} + \\frac{20}{66} + \\frac{21}{84} + \\frac{22}{104} + \\frac{23}{126} + \\frac{24}{150} + \\frac{25}{176} + \\frac{26}{204} + \\frac{27}{234} + \\frac{28}{266}\n\\]\n\nEnsure all fractions are in their simplest form before adding.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction \\(\\frac{18}{36} + \\frac{19}{50} + \\frac{20}{66} + \\frac{21}{84} + \\frac{22}{104} + \\frac{23}{126} + \\frac{24}{150} + \\frac{25}{176} + \\frac{26}{204} + \\frac{27}{234} + \\frac{28}{266}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact simplified fraction for the sum \\( \\frac{18}{36} + \\frac{19}{50} + \\frac{20}{66} + \\frac{21}{84} + \\frac{22}{104} + \\frac{23}{126} + \\frac{24}{150} + \\frac{25}{176} + \\frac{26}{204} + \\frac{27}{234} + \\frac{28}{266} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2024,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123653117)^(38657) when divided by 1000003.",
+  "answer": "395310",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise remainder of \\( (123653117)^{38657} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\(123653117^{38657}\\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\( (123653117)^{38657} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2027,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[-4, 1, 6, -6, -1], [3, 8, -4, 1, 6], [-7, -2, 3, 8, -4], [0, 5, -7, -2, 3], [7, -5, 0, 5, -7]] and B=[[4, -7, 1, 9, -2], [7, -4, 4, -7, 1], [-9, -1, 7, -4, 4], [-6, 2, -9, -1, 7], [-3, 5, -6, 2, -9]]. Compute the (3,1) entry of the matrix product AB.",
+  "answer": "-105",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -4 & 1 & 6 & -6 & -1 \\\\ 3 & 8 & -4 & 1 & 6 \\\\ -7 & -2 & 3 & 8 & -4 \\\\ 0 & 5 & -7 & -2 & 3 \\\\ 7 & -5 & 0 & 5 & -7 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 4 & -7 & 1 & 9 & -2 \\\\ 7 & -4 & 4 & -7 & 1 \\\\ -9 & -1 & 7 & -4 & 4 \\\\ -6 & 2 & -9 & -1 & 7 \\\\ -3 & 5 & -6 & 2 & -9 \\end{bmatrix} \\). Compute the (3,1) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -4 & 1 & 6 & -6 & -1 \\\\ 3 & 8 & -4 & 1 & 6 \\\\ -7 & -2 & 3 & 8 & -4 \\\\ 0 & 5 & -7 & -2 & 3 \\\\ 7 & -5 & 0 & 5 & -7 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 4 & -7 & 1 & 9 & -2 \\\\ 7 & -4 & 4 & -7 & 1 \\\\ -9 & -1 & 7 & -4 & 4 \\\\ -6 & 2 & -9 & -1 & 7 \\\\ -3 & 5 & -6 & 2 & -9 \\end{bmatrix} \\). Compute the (3,1) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -4 & 1 & 6 & -6 & -1 \\\\ 3 & 8 & -4 & 1 & 6 \\\\ -7 & -2 & 3 & 8 & -4 \\\\ 0 & 5 & -7 & -2 & 3 \\\\ 7 & -5 & 0 & 5 & -7 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 4 & -7 & 1 & 9 & -2 \\\\ 7 & -4 & 4 & -7 & 1 \\\\ -9 & -1 & 7 & -4 & 4 \\\\ -6 & 2 & -9 & -1 & 7 \\\\ -3 & 5 & -6 & 2 & -9 \\end{bmatrix} \\). Compute the (3,1) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2025,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^7 C(2070, k).",
+  "answer": "32094163316082697240",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact integer value of \\(\\sum_{k=0}^{7} \\binom{2070}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^7 \\binom{2070}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise integer result of \\(\\sum_{k=0}^7 \\binom{2070}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2038,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 20/16 + 21/25 + 22/36 + 23/49 + 24/64 + 25/81 + 26/100 + 27/121 + 28/144 + 29/169 + 30/196.",
+  "answer": "15766171339/3246483240",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact reduced fraction of the sum:\n\n\\(\\frac{20}{16} + \\frac{21}{25} + \\frac{22}{36} + \\frac{23}{49} + \\frac{24}{64} + \\frac{25}{81} + \\frac{26}{100} + \\frac{27}{121} + \\frac{28}{144} + \\frac{29}{169} + \\frac{30}{196}\\)",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction for the sum: \\(\\frac{20}{16} + \\frac{21}{25} + \\frac{22}{36} + \\frac{23}{49} + \\frac{24}{64} + \\frac{25}{81} + \\frac{26}{100} + \\frac{27}{121} + \\frac{28}{144} + \\frac{29}{169} + \\frac{30}{196}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact simplified fraction for the sum \\( \\frac{20}{16} + \\frac{21}{25} + \\frac{22}{36} + \\frac{23}{49} + \\frac{24}{64} + \\frac{25}{81} + \\frac{26}{100} + \\frac{27}{121} + \\frac{28}{144} + \\frac{29}{169} + \\frac{30}{196} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2051,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[3, 8, -4, 1, 6], [-7, -2, 3, 8, -4], [0, 5, -7, -2, 3], [7, -5, 0, 5, -7], [-3, 2, 7, -5, 0]] and B=[[9, -2, 6, -5, 3], [-7, 1, 9, -2, 6], [-4, 4, -7, 1, 9], [-1, 7, -4, 4, -7], [2, -9, -1, 7, -4]]. Compute the (2,4) entry of the matrix product AB.",
+  "answer": "46",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 3 & 8 & -4 & 1 & 6 \\\\ -7 & -2 & 3 & 8 & -4 \\\\ 0 & 5 & -7 & -2 & 3 \\\\ 7 & -5 & 0 & 5 & -7 \\\\ -3 & 2 & 7 & -5 & 0 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 9 & -2 & 6 & -5 & 3 \\\\ -7 & 1 & 9 & -2 & 6 \\\\ -4 & 4 & -7 & 1 & 9 \\\\ -1 & 7 & -4 & 4 & -7 \\\\ 2 & -9 & -1 & 7 & -4 \\end{bmatrix} \\). Calculate the (2,4) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 3 & 8 & -4 & 1 & 6 \\\\ -7 & -2 & 3 & 8 & -4 \\\\ 0 & 5 & -7 & -2 & 3 \\\\ 7 & -5 & 0 & 5 & -7 \\\\ -3 & 2 & 7 & -5 & 0 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 9 & -2 & 6 & -5 & 3 \\\\ -7 & 1 & 9 & -2 & 6 \\\\ -4 & 4 & -7 & 1 & 9 \\\\ -1 & 7 & -4 & 4 & -7 \\\\ 2 & -9 & -1 & 7 & -4 \\end{bmatrix} \\). Compute the entry \\( (2,4) \\) of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 3 & 8 & -4 & 1 & 6 \\\\ -7 & -2 & 3 & 8 & -4 \\\\ 0 & 5 & -7 & -2 & 3 \\\\ 7 & -5 & 0 & 5 & -7 \\\\ -3 & 2 & 7 & -5 & 0 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 9 & -2 & 6 & -5 & 3 \\\\ -7 & 1 & 9 & -2 & 6 \\\\ -4 & 4 & -7 & 1 & 9 \\\\ -1 & 7 & -4 & 4 & -7 \\\\ 2 & -9 & -1 & 7 & -4 \\end{bmatrix} \\). Compute the (2,4) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2036,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_2116.",
+  "answer": "4539093211014691641314961707494318193826135455905990436478339820329247514145355481125777179729286947649326204710116453088725215302586904533105577230933311708157695770253759727532992983320465018426652293206619699075127661551327908230974106441941374576776661225807333770405693872579327351766961994427524801109878279296630954619446526452925044636590104687042741180292870553275265739721305181526032557178817833122992560221169694573684677994024369680533787737768684235740320664900323246591801436807886931482176781121508639642683270125856203448833643273418515907801045565588661764707423501608239697458682186091479292043258059273368236332783689859780873070631297385746414594894694767276010539308247277913394018666404103707847265492074583532694363902212163159146640637689668267305330773374894028133104138283427247185875753577413063756206275840260019924609006206972147859407700912534790675776098998550042272090753089536995662693823633785650439156747215660268546582371520187204051933067843121290987493192860011036129021859843314854853376916427608240810807408993164642954222492597061690885230103473342697871143765514611520585116136511999603836919063726608424047419476379211324392",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Compute \\(a_{2116}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Compute \\(a_{2116}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Compute \\(a_{2116}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2026,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[-9, 9, -4, -1], [5, -4, -5, -4], [6, 1, 4, 4], [-6, -5, 9, -5]].",
+  "answer": "3940",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the determinant of the 4x4 matrix \\(\\begin{pmatrix} -9 & 9 & -4 & -1 \\\\ 5 & -4 & -5 & -4 \\\\ 6 & 1 & 4 & 4 \\\\ -6 & -5 & 9 & -5 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the determinant of the 4x4 matrix \\(\\begin{bmatrix} -9 & 9 & -4 & -1 \\\\ 5 & -4 & -5 & -4 \\\\ 6 & 1 & 4 & 4 \\\\ -6 & -5 & 9 & -5 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4x4 matrix\n\\[\n\\begin{pmatrix}\n-9 & 9 & -4 & -1 \\\\\n5 & -4 & -5 & -4 \\\\\n6 & 1 & 4 & 4 \\\\\n-6 & -5 & 9 & -5\n\\end{pmatrix}.\n\\]",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2033,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^10 C(2078, k).",
+  "answer": "406795662476885340994276558",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{10} \\binom{2078}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{10} \\binom{2078}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact integer value of \\( \\sum_{k=0}^{10} \\binom{2078}{k} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2004,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_2084.",
+  "answer": "10104356549284568720749591102772642480834480944146382567183687682871963136909994709778793699204853890770471164121511433522743809643488046325183636685667091301359522989852696946155709928594464987028680236846494333097069419675782987953608415951782623632833489355006670747510892466614022033686140185118169771987311501682255623659393716928567111671386020365201334755931581258971826501323053810622351734365149445716533183082989537931888619362299639275189444824025628022331427927437824764898316112547521150719480833854759332108116742633771854504643999947805496055968051072439357336377956114232977447713082165100841731357130303663508019851564907843628732847415566550069964057171600365587252059218851778829420204142095177495629257118299874718809011534559971621824879130703422806614162946031076562708993835199293233511459598967655743603074246936366736830104573609032689892264367592793232904943833987560627902320193372742600427234729810249234199630134362819702857526349324723099961430667618394200659087488922730433707113942216453086954479286248377329606691849393674102603214682578798059432436816864723084044435944516483645975244976656725397430749181913965806920",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Compute \\(a_{2084}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{2084} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{2084} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s2",
+  "id": 2002,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[5, 3, -3, 1], [-1, 6, 0, -7], [-4, 2, 2, 8], [-4, -8, -6, -6]].",
+  "answer": "3920",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the determinant of the 4x4 matrix\n\\[\n\\begin{pmatrix}\n5 & 3 & -3 & 1 \\\\\n-1 & 6 & 0 & -7 \\\\\n-4 & 2 & 2 & 8 \\\\\n-4 & -8 & -6 & -6\n\\end{pmatrix}.\n\\]",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4×4 matrix\n\\[\n\\begin{pmatrix}\n5 & 3 & -3 & 1 \\\\\n-1 & 6 & 0 & -7 \\\\\n-4 & 2 & 2 & 8 \\\\\n-4 & -8 & -6 & -6\n\\end{pmatrix}.\n\\]",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4×4 matrix \\(\\begin{pmatrix} 5 & 3 & -3 & 1 \\\\ -1 & 6 & 0 & -7 \\\\ -4 & 2 & 2 & 8 \\\\ -4 & -8 & -6 & -6 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3001,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^8 C(3046, k).",
+  "answer": "182586040790001493995340",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise integer value of \\(\\sum_{k=0}^8 \\binom{3046}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{8} \\binom{3046}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{8} \\binom{3046}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3027,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[-7, -2, 3, 8, -4], [0, 5, -7, -2, 3], [7, -5, 0, 5, -7], [-3, 2, 7, -5, 0], [4, -8, -3, 2, 7]] and B=[[-3, 5, -6, 2, -9], [0, 8, -3, 5, -6], [3, -8, 0, 8, -3], [6, -5, 3, -8, 0], [9, -2, 6, -5, 3]]. Compute the (3,1) entry of the matrix product AB.",
+  "answer": "-54",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -7 & -2 & 3 & 8 & -4 \\\\ 0 & 5 & -7 & -2 & 3 \\\\ 7 & -5 & 0 & 5 & -7 \\\\ -3 & 2 & 7 & -5 & 0 \\\\ 4 & -8 & -3 & 2 & 7 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -3 & 5 & -6 & 2 & -9 \\\\ 0 & 8 & -3 & 5 & -6 \\\\ 3 & -8 & 0 & 8 & -3 \\\\ 6 & -5 & 3 & -8 & 0 \\\\ 9 & -2 & 6 & -5 & 3 \\end{bmatrix} \\). Compute the (3,1) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the (3,1) entry of the matrix product \\( AB \\), where\n\\[ A = \\begin{bmatrix} -7 & -2 & 3 & 8 & -4 \\\\ 0 & 5 & -7 & -2 & 3 \\\\ 7 & -5 & 0 & 5 & -7 \\\\ -3 & 2 & 7 & -5 & 0 \\\\ 4 & -8 & -3 & 2 & 7 \\end{bmatrix} \\]\nand\n\\[ B = \\begin{bmatrix} -3 & 5 & -6 & 2 & -9 \\\\ 0 & 8 & -3 & 5 & -6 \\\\ 3 & -8 & 0 & 8 & -3 \\\\ 6 & -5 & 3 & -8 & 0 \\\\ 9 & -2 & 6 & -5 & 3 \\end{bmatrix}. \\]",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -7 & -2 & 3 & 8 & -4 \\\\ 0 & 5 & -7 & -2 & 3 \\\\ 7 & -5 & 0 & 5 & -7 \\\\ -3 & 2 & 7 & -5 & 0 \\\\ 4 & -8 & -3 & 2 & 7 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -3 & 5 & -6 & 2 & -9 \\\\ 0 & 8 & -3 & 5 & -6 \\\\ 3 & -8 & 0 & 8 & -3 \\\\ 6 & -5 & 3 & -8 & 0 \\\\ 9 & -2 & 6 & -5 & 3 \\end{bmatrix} \\). Compute the entry \\( (3,1) \\) of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3039,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^3239 ((i^2 + 3i + 7) mod 97).",
+  "answer": "152264",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{3239} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{3239} (i^2 + 3i + 7 \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\[\\sum_{i=1}^{3239} (i^2 + 3i + 7 \\mod 97).\\]",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3040,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123751669)^(51865) when divided by 1000003.",
+  "answer": "447711",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Find the exact remainder when \\( (123751669)^{51865} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\( (123751669)^{51865} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\( (123751669)^{51865} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3043,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[-8, -3, 2, 7, -5], [-1, 4, -8, -3, 2], [6, -6, -1, 4, -8], [-4, 1, 6, -6, -1], [3, 8, -4, 1, 6]] and B=[[-6, 2, -9, -1, 7], [-3, 5, -6, 2, -9], [0, 8, -3, 5, -6], [3, -8, 0, 8, -3], [6, -5, 3, -8, 0]]. Compute the (4,3) entry of the matrix product AB.",
+  "answer": "9",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -8 & -3 & 2 & 7 & -5 \\\\ -1 & 4 & -8 & -3 & 2 \\\\ 6 & -6 & -1 & 4 & -8 \\\\ -4 & 1 & 6 & -6 & -1 \\\\ 3 & 8 & -4 & 1 & 6 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -6 & 2 & -9 & -1 & 7 \\\\ -3 & 5 & -6 & 2 & -9 \\\\ 0 & 8 & -3 & 5 & -6 \\\\ 3 & -8 & 0 & 8 & -3 \\\\ 6 & -5 & 3 & -8 & 0 \\end{bmatrix} \\). Compute the entry in the 4th row and 3rd column of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -8 & -3 & 2 & 7 & -5 \\\\ -1 & 4 & -8 & -3 & 2 \\\\ 6 & -6 & -1 & 4 & -8 \\\\ -4 & 1 & 6 & -6 & -1 \\\\ 3 & 8 & -4 & 1 & 6 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -6 & 2 & -9 & -1 & 7 \\\\ -3 & 5 & -6 & 2 & -9 \\\\ 0 & 8 & -3 & 5 & -6 \\\\ 3 & -8 & 0 & 8 & -3 \\\\ 6 & -5 & 3 & -8 & 0 \\end{bmatrix} \\). Compute the \\((4,3)\\) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -8 & -3 & 2 & 7 & -5 \\\\ -1 & 4 & -8 & -3 & 2 \\\\ 6 & -6 & -1 & 4 & -8 \\\\ -4 & 1 & 6 & -6 & -1 \\\\ 3 & 8 & -4 & 1 & 6 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -6 & 2 & -9 & -1 & 7 \\\\ -3 & 5 & -6 & 2 & -9 \\\\ 0 & 8 & -3 & 5 & -6 \\\\ 3 & -8 & 0 & 8 & -3 \\\\ 6 & -5 & 3 & -8 & 0 \\end{bmatrix} \\). Determine the (4,3) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3026,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[-8, -8, 7, -3], [-6, 3, -5, 2], [-6, 5, 4, -8], [-7, 6, -5, -1]].",
+  "answer": "765",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the determinant of the 4×4 matrix \\(\\begin{bmatrix} -8 & -8 & 7 & -3 \\\\ -6 & 3 & -5 & 2 \\\\ -6 & 5 & 4 & -8 \\\\ -7 & 6 & -5 & -1 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{bmatrix} -8 & -8 & 7 & -3 \\\\ -6 & 3 & -5 & 2 \\\\ -6 & 5 & 4 & -8 \\\\ -7 & 6 & -5 & -1 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4x4 matrix\n\\[\n\\begin{pmatrix}\n-8 & -8 & 7 & -3 \\\\\n-6 & 3 & -5 & 2 \\\\\n-6 & 5 & 4 & -8 \\\\\n-7 & 6 & -5 & -1\n\\end{pmatrix}.\n\\]",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3055,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^3255 ((i^2 + 3i + 7) mod 97).",
+  "answer": "153072",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the exact value of \\(\\sum_{i=1}^{3255} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{3255} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact value of \\(\\sum_{i=1}^{3255} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3056,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123753221)^(52073) when divided by 1000003.",
+  "answer": "529840",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise remainder of \\( (123753221)^{52073} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact remainder of \\( (123753221)^{52073} \\) when divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact remainder when \\( (123753221)^{52073} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3054,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 9/20 + 10/30 + 11/42 + 12/56 + 13/72 + 14/90 + 15/110 + 16/132 + 17/156 + 18/182 + 19/210.",
+  "answer": "775337/360360",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact reduced fraction for the sum \\( \\frac{9}{20} + \\frac{10}{30} + \\frac{11}{42} + \\frac{12}{56} + \\frac{13}{72} + \\frac{14}{90} + \\frac{15}{110} + \\frac{16}{132} + \\frac{17}{156} + \\frac{18}{182} + \\frac{19}{210} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction for the sum:\n\n\\(\\frac{9}{20} + \\frac{10}{30} + \\frac{11}{42} + \\frac{12}{56} + \\frac{13}{72} + \\frac{14}{90} + \\frac{15}{110} + \\frac{16}{132} + \\frac{17}{156} + \\frac{18}{182} + \\frac{19}{210}\\)",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction for the sum \\( \\frac{9}{20} + \\frac{10}{30} + \\frac{11}{42} + \\frac{12}{56} + \\frac{13}{72} + \\frac{14}{90} + \\frac{15}{110} + \\frac{16}{132} + \\frac{17}{156} + \\frac{18}{182} + \\frac{19}{210} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3004,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_3084.",
+  "answer": "4404507624064729051633919488619115423883525755035079685219130345418046600738963827467692092200407657671525157623360347571253901777431803796335417172562474560866583889353972886859423414133113916659585519252850871629164175740091502287720017585858173181162404309988965090611000775586840067928909156024655812481893178259951981866954652283106733650321069605082734858836164460950502458495331399631727431228612897021465524799830137454740796736963806085460523282760824572476967622259553729154348641398719534191966558778546160333031879990766601795091162337886740275665459855602866729037795487687861020139479707124007657657220299722485177150233739075961032827080089754125173174316119617365845111300285950162513005480339556762009512076293844342298129455496584940467210695524139829392923367736129863786658193406701807620323853791018670530447933756966039659136593630567060714287980646263217228419746752150105116352573793828244211870472674732190906534603210348735848303329869833096978766472687669539954636473910362971334048593847243591677092960535078016462869477421530430976434794427538041658275677788019996420516422002978290426126759120074690158505722087678267016270582606955557768044280432207464495368647592249106284478256894778175130222803390429606976544725904041856174873164266002332456426703684753514591669383076736949066872777806246469696025982103314444336190565478852258603667615756217267768568582825337389217806205312633827300864941565872559822674838374952532479082620691597628220386133872527844515370445505042394589052639564952363792801321124393303553790503567733097082714206672546685899687344222386854001504902388616829175520597741709664202869994680449939602049883901900303237360866998862440647191738936528",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{3084} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{3084} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{3084} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3032,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123750893)^(51761) when divided by 1000003.",
+  "answer": "740778",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise remainder when \\( (123750893)^{51761} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder of \\(123750893^{51761}\\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the exact remainder when \\(123750893^{51761}\\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3020,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_3100.",
+  "answer": "2952076348691757130767265755784966832754489269305024859336375773415835197453865867689839647478443160607703533157327774604500045671604784893516043904050798365870524304436615583163633555504937711640807960338609408346938717912440829951143145972962193470277697760780157992921730431546086214451662958449468125853696769336534073487890480008962307682645993203371743813820350468913195975076427341197145270168778897636430022778297117465150728320579620596724648965563390340190184899642342479025250664896164086866317055447156621818557550040796725438567203890028608970306409368334782821942433720282075581227350589694757661067949842330136873965656566021830209984929002797362827498628076158077037154188715339943189534621767237511588302096811782054304232743681366991508324617513237754006890046533908411327428979303814254582506885796480021417227063391555927053492424621409711249229626502590313136602375365538303446588055698944948376802685612176527321246412463559570378940404587635489099879749584392777925110998380602267229791077590108266929615699456919338842686822142134721634811587566166900973741251681931389320554839543312223255282322797504551715787884712633446120596817270056861898369630361329776054983561837131878424277923770497202709899488476040263178959649888786167634281565575869028055937570230576970582041941699911535431458768356894508880388054435480589929341580429115328775384584081396301986486060636090103816946320790290506458778309512340673974002522031350755406569111575213234077188131715180935281706808166094077705463215717649066048240199188056302413304362730466916947266257572231992322743505356274744328346353258615442444499456570558313249987214118208689799082012321555291497241143327500696552132338500660269608992",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Compute \\(a_{3100}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{3100} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{3100} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3050,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[5, 6, 2, 5], [-6, -9, -4, 9], [7, -6, -5, 3], [-3, 0, -9, 2]].",
+  "answer": "10701",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the determinant of the 4×4 matrix \\(\\begin{pmatrix} 5 & 6 & 2 & 5 \\\\ -6 & -9 & -4 & 9 \\\\ 7 & -6 & -5 & 3 \\\\ -3 & 0 & -9 & 2 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the determinant of the 4x4 matrix\n\\[\n\\begin{pmatrix}\n5 & 6 & 2 & 5 \\\\\n-6 & -9 & -4 & 9 \\\\\n7 & -6 & -5 & 3 \\\\\n-3 & 0 & -9 & 2\n\\end{pmatrix}.\n\\]",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{bmatrix} 5 & 6 & 2 & 5 \\\\ -6 & -9 & -4 & 9 \\\\ 7 & -6 & -5 & 3 \\\\ -3 & 0 & -9 & 2 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3016,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123749341)^(51553) when divided by 1000003.",
+  "answer": "53569",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise remainder when \\( (123749341)^{51553} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder of \\( (123749341)^{51553} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\( (123749341)^{51553} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3059,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[8, -4, 1, 6, -6], [-2, 3, 8, -4, 1], [5, -7, -2, 3, 8], [-5, 0, 5, -7, -2], [2, 7, -5, 0, 5]] and B=[[-9, -1, 7, -4, 4], [-6, 2, -9, -1, 7], [-3, 5, -6, 2, -9], [0, 8, -3, 5, -6], [3, -8, 0, 8, -3]]. Compute the (5,5) entry of the matrix product AB.",
+  "answer": "87",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 8 & -4 & 1 & 6 & -6 \\\\ -2 & 3 & 8 & -4 & 1 \\\\ 5 & -7 & -2 & 3 & 8 \\\\ -5 & 0 & 5 & -7 & -2 \\\\ 2 & 7 & -5 & 0 & 5 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -9 & -1 & 7 & -4 & 4 \\\\ -6 & 2 & -9 & -1 & 7 \\\\ -3 & 5 & -6 & 2 & -9 \\\\ 0 & 8 & -3 & 5 & -6 \\\\ 3 & -8 & 0 & 8 & -3 \\end{bmatrix} \\). Calculate the (5,5) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\(\\mathbf{A} = \\begin{bmatrix} 8 & -4 & 1 & 6 & -6 \\\\ -2 & 3 & 8 & -4 & 1 \\\\ 5 & -7 & -2 & 3 & 8 \\\\ -5 & 0 & 5 & -7 & -2 \\\\ 2 & 7 & -5 & 0 & 5 \\end{bmatrix}\\) and \\(\\mathbf{B} = \\begin{bmatrix} -9 & -1 & 7 & -4 & 4 \\\\ -6 & 2 & -9 & -1 & 7 \\\\ -3 & 5 & -6 & 2 & -9 \\\\ 0 & 8 & -3 & 5 & -6 \\\\ 3 & -8 & 0 & 8 & -3 \\end{bmatrix}\\). Compute the (5,5) entry of the matrix product \\(\\mathbf{AB}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 8 & -4 & 1 & 6 & -6 \\\\ -2 & 3 & 8 & -4 & 1 \\\\ 5 & -7 & -2 & 3 & 8 \\\\ -5 & 0 & 5 & -7 & -2 \\\\ 2 & 7 & -5 & 0 & 5 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -9 & -1 & 7 & -4 & 4 \\\\ -6 & 2 & -9 & -1 & 7 \\\\ -3 & 5 & -6 & 2 & -9 \\\\ 0 & 8 & -3 & 5 & -6 \\\\ 3 & -8 & 0 & 8 & -3 \\end{bmatrix} \\). Compute the entry in the 5th row and 5th column of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3035,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[1, 6, -6, -1, 4], [8, -4, 1, 6, -6], [-2, 3, 8, -4, 1], [5, -7, -2, 3, 8], [-5, 0, 5, -7, -2]] and B=[[5, -6, 2, -9, -1], [8, -3, 5, -6, 2], [-8, 0, 8, -3, 5], [-5, 3, -8, 0, 8], [-2, 6, -5, 3, -8]]. Compute the (1,2) entry of the matrix product AB.",
+  "answer": "-3",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 1 & 6 & -6 & -1 & 4 \\\\ 8 & -4 & 1 & 6 & -6 \\\\ -2 & 3 & 8 & -4 & 1 \\\\ 5 & -7 & -2 & 3 & 8 \\\\ -5 & 0 & 5 & -7 & -2 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 5 & -6 & 2 & -9 & -1 \\\\ 8 & -3 & 5 & -6 & 2 \\\\ -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\end{bmatrix} \\). Calculate the (1,2) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Given matrices \\( A = \\begin{bmatrix} 1 & 6 & -6 & -1 & 4 \\\\ 8 & -4 & 1 & 6 & -6 \\\\ -2 & 3 & 8 & -4 & 1 \\\\ 5 & -7 & -2 & 3 & 8 \\\\ -5 & 0 & 5 & -7 & -2 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 5 & -6 & 2 & -9 & -1 \\\\ 8 & -3 & 5 & -6 & 2 \\\\ -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\end{bmatrix} \\), determine the (1,2) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 1 & 6 & -6 & -1 & 4 \\\\ 8 & -4 & 1 & 6 & -6 \\\\ -2 & 3 & 8 & -4 & 1 \\\\ 5 & -7 & -2 & 3 & 8 \\\\ -5 & 0 & 5 & -7 & -2 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 5 & -6 & 2 & -9 & -1 \\\\ 8 & -3 & 5 & -6 & 2 \\\\ -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\end{bmatrix} \\). Calculate the entry in the first row and second column of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3025,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^7 C(3070, k).",
+  "answer": "507642817165235986940",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact integer value of \\(\\sum_{k=0}^7 \\binom{3070}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^7 \\binom{3070}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{7} \\binom{3070}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3045,
+  "kind": "gcd",
+  "original": "Compute gcd(1372696976, 2058155036, 2744009604).",
+  "answer": "1372",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute \\(\\gcd(1372696976, 2058155036, 2744009604)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(1372696976, 2058155036, 2744009604)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate \\(\\gcd(1372696976, 2058155036, 2744009604)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3053,
+  "kind": "gcd",
+  "original": "Compute gcd(1428873936, 2142492660, 2856478380).",
+  "answer": "1428",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate \\(\\gcd(1428873936, 2142492660, 2856478380)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(1428873936, 2142492660, 2856478380)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the greatest common divisor of the numbers 1428873936, 2142492660, and 2856478380.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3028,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_3108.",
+  "answer": "76426275400047792903473096448161860846715086505943942825305974593704049358586642070365541211793885719632207101388383553033931606462239946913141703970808614552247399940393837707050637641882550137055033266492517643148595697397656042013473921145225415233844216230756185428454969583056456113517619895653444586394247415005670011893392862644538798087010860740891048372693456467822328510906183668841279062681396130925729323653217267353778736779883033472483056502212243129343838159029713366451108199161975218794981771027001952661528824768077729245832645606465473123827692824698048158000827126041791298684813138977436130068546207819478012904162068429779197378747022791235189095837723653495757890054305059477240312572257454220333821986743792400605295319143686564386361601163202575838778060523029228101308677999111526437593626231841352767646911341638594139647133102327014697930519685228574604932459266426263876849378909790928549334627411915922591419526506613848754185097423251342407348505998050833269068004784243936470638195091539262825779438101198671305103077534895301216761068205663558994217493428905594999013705167783223209955905593459227335928006532261555797445655026028636237689945844557767374762289437893357370756984378447628705525633170946836650315855348390008542042004433772772529069642644525063538885041189023846310842864369070734897757992252387119692422397875119520491749854111521216474790333634612832379883689476433321887408753433324660731152136134108058375767386920878413153275285868453023457935587754152965348530190402655317763346422082825845948919027452200652039226045473718566620055467137020004121375209768764082379471368990645990230143727266557636313885700934306444165995453135517766729762331352091130899077448",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Compute \\(a_{3108}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Compute \\(a_{3108}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\(a_0=2\\), \\(a_1=7\\), and \\(a_n=3a_{n-1}+2a_{n-2}+5\\). Compute \\(a_{3108}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3006,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 3/24 + 4/35 + 5/48 + 6/63 + 7/80 + 8/99 + 9/120 + 10/143 + 11/168 + 12/195 + 13/224.",
+  "answer": "1350599/1441440",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact simplified fraction for the sum \\( \\frac{3}{24} + \\frac{4}{35} + \\frac{5}{48} + \\frac{6}{63} + \\frac{7}{80} + \\frac{8}{99} + \\frac{9}{120} + \\frac{10}{143} + \\frac{11}{168} + \\frac{12}{195} + \\frac{13}{224} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction for the sum \\( \\frac{3}{24} + \\frac{4}{35} + \\frac{5}{48} + \\frac{6}{63} + \\frac{7}{80} + \\frac{8}{99} + \\frac{9}{120} + \\frac{10}{143} + \\frac{11}{168} + \\frac{12}{195} + \\frac{13}{224} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact simplified fraction of \\( \\frac{3}{24} + \\frac{4}{35} + \\frac{5}{48} + \\frac{6}{63} + \\frac{7}{80} + \\frac{8}{99} + \\frac{9}{120} + \\frac{10}{143} + \\frac{11}{168} + \\frac{12}{195} + \\frac{13}{224} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3037,
+  "kind": "gcd",
+  "original": "Compute gcd(1316531664, 1975147552, 2632871192).",
+  "answer": "2632",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate \\(\\gcd(1316531664, 1975147552, 2632871192)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the gcd of 1316531664, 1975147552, and 2632871192.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the gcd of 1316531664, 1975147552, and 2632871192.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3024,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123750117)^(51657) when divided by 1000003.",
+  "answer": "520224",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise remainder of \\( (123750117)^{51657} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\( 123750117^{51657} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder of \\( (123750117)^{51657} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3030,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 6/36 + 7/50 + 8/66 + 9/84 + 10/104 + 11/126 + 12/150 + 13/176 + 14/204 + 15/234 + 16/266.",
+  "answer": "1239877741/1163962800",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact reduced fraction for the sum \\( \\frac{6}{36} + \\frac{7}{50} + \\frac{8}{66} + \\frac{9}{84} + \\frac{10}{104} + \\frac{11}{126} + \\frac{12}{150} + \\frac{13}{176} + \\frac{14}{204} + \\frac{15}{234} + \\frac{16}{266} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction of the sum \\( \\frac{6}{36} + \\frac{7}{50} + \\frac{8}{66} + \\frac{9}{84} + \\frac{10}{104} + \\frac{11}{126} + \\frac{12}{150} + \\frac{13}{176} + \\frac{14}{204} + \\frac{15}{234} + \\frac{16}{266} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact simplified fraction for the sum \\( \\frac{6}{36} + \\frac{7}{50} + \\frac{8}{66} + \\frac{9}{84} + \\frac{10}{104} + \\frac{11}{126} + \\frac{12}{150} + \\frac{13}{176} + \\frac{14}{204} + \\frac{15}{234} + \\frac{16}{266} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3018,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[-1, -4, -4, -7], [-4, -2, -5, -7], [4, -8, 3, 6], [5, -7, 8, -9]].",
+  "answer": "2093",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the determinant of the 4x4 matrix \\(\\begin{pmatrix} -1 & -4 & -4 & -7 \\\\ -4 & -2 & -5 & -7 \\\\ 4 & -8 & 3 & 6 \\\\ 5 & -7 & 8 & -9 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the determinant of the 4×4 matrix \\(\\begin{pmatrix} -1 & -4 & -4 & -7 \\\\ -4 & -2 & -5 & -7 \\\\ 4 & -8 & 3 & 6 \\\\ 5 & -7 & 8 & -9 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the determinant of the \\(4 \\times 4\\) matrix \\(\\begin{bmatrix} -1 & -4 & -4 & -7 \\\\ -4 & -2 & -5 & -7 \\\\ 4 & -8 & 3 & 6 \\\\ 5 & -7 & 8 & -9 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3007,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^3207 ((i^2 + 3i + 7) mod 97).",
+  "answer": "150643",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{3207} (i^2 + 3i + 7 \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{3207} (i^2 + 3i + 7 \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{3207} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3011,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[-6, -1, 4, -8, -3], [1, 6, -6, -1, 4], [8, -4, 1, 6, -6], [-2, 3, 8, -4, 1], [5, -7, -2, 3, 8]] and B=[[0, 8, -3, 5, -6], [3, -8, 0, 8, -3], [6, -5, 3, -8, 0], [9, -2, 6, -5, 3], [-7, 1, 9, -2, 6]]. Compute the (2,4) entry of the matrix product AB.",
+  "answer": "98",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -6 & -1 & 4 & -8 & -3 \\\\ 1 & 6 & -6 & -1 & 4 \\\\ 8 & -4 & 1 & 6 & -6 \\\\ -2 & 3 & 8 & -4 & 1 \\\\ 5 & -7 & -2 & 3 & 8 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 0 & 8 & -3 & 5 & -6 \\\\ 3 & -8 & 0 & 8 & -3 \\\\ 6 & -5 & 3 & -8 & 0 \\\\ 9 & -2 & 6 & -5 & 3 \\\\ -7 & 1 & 9 & -2 & 6 \\end{bmatrix} \\). Compute the (2,4) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the (2,4) entry of the matrix product \\( AB \\), where\n\\[ A = \\begin{bmatrix}\n-6 & -1 & 4 & -8 & -3 \\\\\n1 & 6 & -6 & -1 & 4 \\\\\n8 & -4 & 1 & 6 & -6 \\\\\n-2 & 3 & 8 & -4 & 1 \\\\\n5 & -7 & -2 & 3 & 8\n\\end{bmatrix} \\]\nand\n\\[ B = \\begin{bmatrix}\n0 & 8 & -3 & 5 & -6 \\\\\n3 & -8 & 0 & 8 & -3 \\\\\n6 & -5 & 3 & -8 & 0 \\\\\n9 & -2 & 6 & -5 & 3 \\\\\n-7 & 1 & 9 & -2 & 6\n\\end{bmatrix}. \\]",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} -6 & -1 & 4 & -8 & -3 \\\\ 1 & 6 & -6 & -1 & 4 \\\\ 8 & -4 & 1 & 6 & -6 \\\\ -2 & 3 & 8 & -4 & 1 \\\\ 5 & -7 & -2 & 3 & 8 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 0 & 8 & -3 & 5 & -6 \\\\ 3 & -8 & 0 & 8 & -3 \\\\ 6 & -5 & 3 & -8 & 0 \\\\ 9 & -2 & 6 & -5 & 3 \\\\ -7 & 1 & 9 & -2 & 6 \\end{bmatrix} \\). Compute the (2,4) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3041,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^8 C(3086, k).",
+  "answer": "202690177187892061052911",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise integer result of \\(\\sum_{k=0}^{8} \\binom{3086}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^8 \\binom{3086}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact integer value of \\(\\sum_{k=0}^{8} \\binom{3086}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3019,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[2, 7, -5, 0, 5], [-8, -3, 2, 7, -5], [-1, 4, -8, -3, 2], [6, -6, -1, 4, -8], [-4, 1, 6, -6, -1]] and B=[[8, -3, 5, -6, 2], [-8, 0, 8, -3, 5], [-5, 3, -8, 0, 8], [-2, 6, -5, 3, -8], [1, 9, -2, 6, -5]]. Compute the (5,5) entry of the matrix product AB.",
+  "answer": "98",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 2 & 7 & -5 & 0 & 5 \\\\ -8 & -3 & 2 & 7 & -5 \\\\ -1 & 4 & -8 & -3 & 2 \\\\ 6 & -6 & -1 & 4 & -8 \\\\ -4 & 1 & 6 & -6 & -1 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 8 & -3 & 5 & -6 & 2 \\\\ -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\\\ 1 & 9 & -2 & 6 & -5 \\end{bmatrix} \\). Compute the (5,5) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Given matrices \\( A = \\begin{bmatrix} 2 & 7 & -5 & 0 & 5 \\\\ -8 & -3 & 2 & 7 & -5 \\\\ -1 & 4 & -8 & -3 & 2 \\\\ 6 & -6 & -1 & 4 & -8 \\\\ -4 & 1 & 6 & -6 & -1 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 8 & -3 & 5 & -6 & 2 \\\\ -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\\\ 1 & 9 & -2 & 6 & -5 \\end{bmatrix} \\), find the (5,5) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 2 & 7 & -5 & 0 & 5 \\\\ -8 & -3 & 2 & 7 & -5 \\\\ -1 & 4 & -8 & -3 & 2 \\\\ 6 & -6 & -1 & 4 & -8 \\\\ -4 & 1 & 6 & -6 & -1 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 8 & -3 & 5 & -6 & 2 \\\\ -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\\\ 1 & 9 & -2 & 6 & -5 \\end{bmatrix} \\). Find the (5,5) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3048,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123752445)^(51969) when divided by 1000003.",
+  "answer": "428415",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact remainder when \\( (123752445)^{51969} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\( (123752445)^{51969} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\( (123752445)^{51969} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3022,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 5/32 + 6/45 + 7/60 + 8/77 + 9/96 + 10/117 + 11/140 + 12/165 + 13/192 + 14/221 + 15/252.",
+  "answer": "50540267/49008960",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact reduced fraction for the sum \\(\\frac{5}{32} + \\frac{6}{45} + \\frac{7}{60} + \\frac{8}{77} + \\frac{9}{96} + \\frac{10}{117} + \\frac{11}{140} + \\frac{12}{165} + \\frac{13}{192} + \\frac{14}{221} + \\frac{15}{252}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the precise simplified fraction for the sum \\( \\frac{5}{32} + \\frac{6}{45} + \\frac{7}{60} + \\frac{8}{77} + \\frac{9}{96} + \\frac{10}{117} + \\frac{11}{140} + \\frac{12}{165} + \\frac{13}{192} + \\frac{14}{221} + \\frac{15}{252} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction of the sum \\( \\frac{5}{32} + \\frac{6}{45} + \\frac{7}{60} + \\frac{8}{77} + \\frac{9}{96} + \\frac{10}{117} + \\frac{11}{140} + \\frac{12}{165} + \\frac{13}{192} + \\frac{14}{221} + \\frac{15}{252} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3000,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123747789)^(51345) when divided by 1000003.",
+  "answer": "85091",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise remainder when \\( (123747789)^{51345} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\( (123747789)^{51345} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\( (123747789)^{51345} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3003,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[3, 8, -4, 1, 6], [-7, -2, 3, 8, -4], [0, 5, -7, -2, 3], [7, -5, 0, 5, -7], [-3, 2, 7, -5, 0]] and B=[[-8, 0, 8, -3, 5], [-5, 3, -8, 0, 8], [-2, 6, -5, 3, -8], [1, 9, -2, 6, -5], [4, -7, 1, 9, -2]]. Compute the (4,3) entry of the matrix product AB.",
+  "answer": "79",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 3 & 8 & -4 & 1 & 6 \\\\ -7 & -2 & 3 & 8 & -4 \\\\ 0 & 5 & -7 & -2 & 3 \\\\ 7 & -5 & 0 & 5 & -7 \\\\ -3 & 2 & 7 & -5 & 0 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\\\ 1 & 9 & -2 & 6 & -5 \\\\ 4 & -7 & 1 & 9 & -2 \\end{bmatrix} \\). Compute the (4,3) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 3 & 8 & -4 & 1 & 6 \\\\ -7 & -2 & 3 & 8 & -4 \\\\ 0 & 5 & -7 & -2 & 3 \\\\ 7 & -5 & 0 & 5 & -7 \\\\ -3 & 2 & 7 & -5 & 0 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\\\ 1 & 9 & -2 & 6 & -5 \\\\ 4 & -7 & 1 & 9 & -2 \\end{bmatrix} \\). Calculate the \\((4,3)\\) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the \\((4,3)\\) entry of the matrix product \\(AB\\), where\n\n\\[ A = \\begin{bmatrix} 3 & 8 & -4 & 1 & 6 \\\\ -7 & -2 & 3 & 8 & -4 \\\\ 0 & 5 & -7 & -2 & 3 \\\\ 7 & -5 & 0 & 5 & -7 \\\\ -3 & 2 & 7 & -5 & 0 \\end{bmatrix} \\quad \\text{and} \\quad B = \\begin{bmatrix} -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\\\ -2 & 6 & -5 & 3 & -8 \\\\ 1 & 9 & -2 & 6 & -5 \\\\ 4 & -7 & 1 & 9 & -2 \\end{bmatrix}. \\]",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3047,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^3247 ((i^2 + 3i + 7) mod 97).",
+  "answer": "152700",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{3247} (i^2 + 3i + 7 \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{3247} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{3247} (i^2 + 3i + 7 \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3052,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_3132.",
+  "answer": "1326135874895720446069611610087393917988880020521543638734996740245475500599122698587175068747015828700224125367513002788829572771936242330217844693278672171870366819398374434985179621024474895832830157982061560231066144245361527145285598769292092219035923308036477269952938933730738043097211018723835491808758963764439864460998722786058938045442668820079134543428281663475704344567120830878199357766540474136606493660257497383465726567259054943555127750418388523136300058843333059423052710955040481144447978744535532121669036897015282232218614610770082947704984574150078272036955282474652214751426370089587869711374343495936404294113414569512505976841327542118216476885291599252236419537600033203011475825597631653703452767601885900627078743111822891359082091719737666929511748570795507337112846396985956667724037338296245009843162931063514423233952492318229346402601757815953765747630306712323686501230481264012928354179125845827793263076193642777385409693217897482464530468788283830884999136167567794564125540610295537913357245408787407198680101085300291029159847678817710484401569811544177848253779761297364864642120462774380292137318573018844271992272293511754747554821079471824230402287187531842664674101187004923878907166367883063524496945360030762743202364813540667753353887957932234120418610736558894701267524569430000955090160930654784060000389235971044023033645999767468372257393604139295379896811655123825686735695649820534184500849501097866205594299345727806953896718380220303130593385133080269509590462786923674656271291151898129165884314896195394614418865771932750967321573850361894795768481807076985743619613263103690549293916967572736849963315755889582020264382739267661000150652986595518011474514603081998578368",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{3132} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Compute \\(a_{3132}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Calculate \\(a_{3132}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3014,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 4/28 + 5/40 + 6/54 + 7/70 + 8/88 + 9/108 + 10/130 + 11/154 + 12/180 + 13/208 + 14/238.",
+  "answer": "2424847/2450448",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Find the exact simplified fraction of the sum \\( \\frac{4}{28} + \\frac{5}{40} + \\frac{6}{54} + \\frac{7}{70} + \\frac{8}{88} + \\frac{9}{108} + \\frac{10}{130} + \\frac{11}{154} + \\frac{12}{180} + \\frac{13}{208} + \\frac{14}{238} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact simplified fraction for the sum: \\(\\frac{4}{28} + \\frac{5}{40} + \\frac{6}{54} + \\frac{7}{70} + \\frac{8}{88} + \\frac{9}{108} + \\frac{10}{130} + \\frac{11}{154} + \\frac{12}{180} + \\frac{13}{208} + \\frac{14}{238}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction for the sum: \\(\\frac{4}{28} + \\frac{5}{40} + \\frac{6}{54} + \\frac{7}{70} + \\frac{8}{88} + \\frac{9}{108} + \\frac{10}{130} + \\frac{11}{154} + \\frac{12}{180} + \\frac{13}{208} + \\frac{14}{238}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3017,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^9 C(3062, k).",
+  "answer": "64632985469081121185288882",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{9} \\binom{3062}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^9 \\binom{3062}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^9 \\binom{3062}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3058,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[-1, -9, -4, -9], [-9, 8, 6, 5], [9, 4, -4, -4], [4, -1, -9, 1]].",
+  "answer": "7355",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the determinant of the 4x4 matrix\n\\[\n\\begin{pmatrix}\n-1 & -9 & -4 & -9 \\\\\n-9 & 8 & 6 & 5 \\\\\n9 & 4 & -4 & -4 \\\\\n4 & -1 & -9 & 1\n\\end{pmatrix}.\n\\]",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4×4 matrix \\(\\begin{bmatrix} -1 & -9 & -4 & -9 \\\\ -9 & 8 & 6 & 5 \\\\ 9 & 4 & -4 & -4 \\\\ 4 & -1 & -9 & 1 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{bmatrix} -1 & -9 & -4 & -9 \\\\ -9 & 8 & 6 & 5 \\\\ 9 & 4 & -4 & -4 \\\\ 4 & -1 & -9 & 1 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3023,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^3223 ((i^2 + 3i + 7) mod 97).",
+  "answer": "151566",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{3223} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{3223} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{3223} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3033,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^10 C(3078, k).",
+  "answer": "20796209867396826645477375808",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{10} \\binom{3078}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact integer value of \\(\\sum_{k=0}^{10} \\binom{3078}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact integer value of \\(\\sum_{k=0}^{10} \\binom{3078}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3015,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^3215 ((i^2 + 3i + 7) mod 97).",
+  "answer": "151099",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{3215} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{3215} \\left((i^2 + 3i + 7) \\mod 97\\right)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{3215} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3021,
+  "kind": "gcd",
+  "original": "Compute gcd(1204235984, 1806491232, 2408007224).",
+  "answer": "2408",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute \\(\\gcd(1204235984, 1806491232, 2408007224)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(1204235984, 1806491232, 2408007224)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate \\(\\gcd(1204235984, 1806491232, 2408007224)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3002,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[-1, -2, 4, 4], [1, -6, 2, -1], [-6, -2, -5, -4], [7, -6, 4, 5]].",
+  "answer": "-1088",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the determinant of the 4×4 matrix \\(\\begin{bmatrix} -1 & -2 & 4 & 4 \\\\ 1 & -6 & 2 & -1 \\\\ -6 & -2 & -5 & -4 \\\\ 7 & -6 & 4 & 5 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4x4 matrix\n\\[\n\\begin{pmatrix}\n-1 & -2 & 4 & 4 \\\\\n1 & -6 & 2 & -1 \\\\\n-6 & -2 & -5 & -4 \\\\\n7 & -6 & 4 & 5\n\\end{pmatrix}\n\\]\n.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the determinant of the 4×4 matrix \\(\\begin{pmatrix} -1 & -2 & 4 & 4 \\\\ 1 & -6 & 2 & -1 \\\\ -6 & -2 & -5 & -4 \\\\ 7 & -6 & 4 & 5 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3008,
+  "kind": "modular_power",
+  "original": "Compute the exact remainder of (123748565)^(51449) when divided by 1000003.",
+  "answer": "536898",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise remainder of \\( (123748565)^{51449} \\) upon division by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact remainder of \\( (123748565)^{51449} \\) when divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Determine the precise remainder when \\( (123748565)^{51449} \\) is divided by 1000003.",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3013,
+  "kind": "gcd",
+  "original": "Compute gcd(1148105616, 1722202048, 2296758828).",
+  "answer": "1148",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute \\(\\gcd(1148105616, 1722202048, 2296758828)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(1148105616, 1722202048, 2296758828)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate \\(\\gcd(1148105616, 1722202048, 2296758828)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3029,
+  "kind": "gcd",
+  "original": "Compute gcd(1260378000, 1890806400, 2520420840).",
+  "answer": "2520",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate \\(\\gcd(1260378000, 1890806400, 2520420840)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate \\(\\gcd(1260378000, 1890806400, 2520420840)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate \\(\\gcd(1260378000, 1890806400, 2520420840)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3057,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^9 C(3102, k).",
+  "answer": "72649571974286893674490359",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Determine the precise integer value of \\(\\sum_{k=0}^{9} \\binom{3102}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{9} \\binom{3102}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^9 \\binom{3102}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3005,
+  "kind": "gcd",
+  "original": "Compute gcd(1093053780, 1639021020, 2184363636).",
+  "answer": "1092",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate \\(\\gcd(1093053780, 1639021020, 2184363636)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(1093053780, 1639021020, 2184363636)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute \\(\\gcd(1093053780, 1639021020, 2184363636)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3034,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[2, -2, -4, -3], [2, -4, -6, 7], [9, -8, 0, 4], [0, -9, 5, -2]].",
+  "answer": "4456",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the determinant of the 4×4 matrix \\(\\begin{pmatrix} 2 & -2 & -4 & -3 \\\\ 2 & -4 & -6 & 7 \\\\ 9 & -8 & 0 & 4 \\\\ 0 & -9 & 5 & -2 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the determinant of the 4×4 matrix\n\\[\n\\begin{pmatrix}\n2 & -2 & -4 & -3 \\\\\n2 & -4 & -6 & 7 \\\\\n9 & -8 & 0 & 4 \\\\\n0 & -9 & 5 & -2\n\\end{pmatrix}\n\\]",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the determinant of the 4×4 matrix \\(\\begin{pmatrix} 2 & -2 & -4 & -3 \\\\ 2 & -4 & -6 & 7 \\\\ 9 & -8 & 0 & 4 \\\\ 0 & -9 & 5 & -2 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3049,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^11 C(3094, k).",
+  "answer": "6143135177496318402732577047244",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact integer value of \\(\\sum_{k=0}^{11} \\binom{3094}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact integer value of \\(\\sum_{k=0}^{11} \\binom{3094}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact integer value of \\(\\sum_{k=0}^{11} \\binom{3094}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3042,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[5, 2, 0, 6], [-7, 8, -1, -4], [-7, 9, 9, 8], [-7, 6, 7, 0]].",
+  "answer": "-2268",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the determinant of the 4x4 matrix \\(\\begin{bmatrix} 5 & 2 & 0 & 6 \\\\ -7 & 8 & -1 & -4 \\\\ -7 & 9 & 9 & 8 \\\\ -7 & 6 & 7 & 0 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{pmatrix} 5 & 2 & 0 & 6 \\\\ -7 & 8 & -1 & -4 \\\\ -7 & 9 & 9 & 8 \\\\ -7 & 6 & 7 & 0 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the determinant of the 4x4 matrix \\(\\begin{bmatrix} 5 & 2 & 0 & 6 \\\\ -7 & 8 & -1 & -4 \\\\ -7 & 9 & 9 & 8 \\\\ -7 & 6 & 7 & 0 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3046,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 8/16 + 9/25 + 10/36 + 11/49 + 12/64 + 13/81 + 14/100 + 15/121 + 16/144 + 17/169 + 18/196.",
+  "answer": "2957894131/1298593296",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact reduced fraction:\n\n\\(\\frac{8}{16} + \\frac{9}{25} + \\frac{10}{36} + \\frac{11}{49} + \\frac{12}{64} + \\frac{13}{81} + \\frac{14}{100} + \\frac{15}{121} + \\frac{16}{144} + \\frac{17}{169} + \\frac{18}{196}\\)",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction sum: \\(\\frac{8}{16} + \\frac{9}{25} + \\frac{10}{36} + \\frac{11}{49} + \\frac{12}{64} + \\frac{13}{81} + \\frac{14}{100} + \\frac{15}{121} + \\frac{16}{144} + \\frac{17}{169} + \\frac{18}{196}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction \\(\\frac{8}{16} + \\frac{9}{25} + \\frac{10}{36} + \\frac{11}{49} + \\frac{12}{64} + \\frac{13}{81} + \\frac{14}{100} + \\frac{15}{121} + \\frac{16}{144} + \\frac{17}{169} + \\frac{18}{196}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3012,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_3092.",
+  "answer": "114028254325995940026184981037056507367918335334992396319547884797141783169446315302428810661192736834642662793764460820609101313785918340455707666032585057046004553527833877622955409305779741578198100552068536331135302830486686214784956221919992871488664380175196467615465781913642271415764237639546219172837296330533728920993388618693394575223832812606341021862585435164405654077216451620455930159179624248187711393776177767455904698297484849142840853005421249448077386293254037524470057878226902736240017327459371514016555112092317319124619082751986073981687973219997136091634143997748867446396992753739529715860411857489034065505114777769222968479022230671938064609386565066385692759282468724801760447491082717699209439192200300727273528216713955681334519568897053118571067678252947266278114592618941121641223554381652127081259190630266477530942769530599122190782547039799087642859354976765112480782011093662930079694227317298159553759686987446105613070483730075930980438647634508322782387375624380558643120209608261880488824164421848500237901681668698734852714184923105350669393031809065744280347761424398625583246625437633220862473069261010489637806536958785943025702768769190262277201616574825680406702947079105711812442420065585041096181230802116693151405861307855852004120633311951557763593694900289817146963168771510188863389726066360553819743153227242897043639639240833387852238765098972810974466396874312120709108058780397652955998170501347266963475847671371282250413539883008484253351002392063308598873286535779469119909233465738740700300224065658398815678888603997856027467097077324935663060668386977246336580227271479590855624012241775580140853275380492501978399014712142155390982431988313080",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{3092} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{3092} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Compute \\(a_{3092}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3031,
+  "kind": "modular_polynomial_sum",
+  "original": "Compute the exact value of sum_{i=1}^3231 ((i^2 + 3i + 7) mod 97).",
+  "answer": "151904",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{3231} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact value of \\(\\sum_{i=1}^{3231} (i^2 + 3i + 7 \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact value of \\(\\sum_{i=1}^{3231} ((i^2 + 3i + 7) \\mod 97)\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3036,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_3116.",
+  "answer": "1978599088100292045388189517526428934509097689403129793717982386144206139390639028370031367833182152914109094075739373528585156607689238054809392833993024785138751274202634128624244668020507131234163576189386942579465457193616131686834358851883371696667464522907420124836824519572758116524786761852854663833320452780708840785185234921041582649323857416346668288154244556485732221040680569437232527184569501226138411533972310590459906637907941785186241088275637578147655537411785940904378109703934163021377045292951859080359134193687953888483649088901588786378878741097809475058080996203063542720302333153235882113383359379078829761036116581497652052404625531217571685618303178877855208294104431373679248995662310059897419350809473257643064588633728519035448689361412068097025099445028791005761480542900296531493688267753376882916128077595453325363998934825441002628643421346497904826933467740415967702071244053318419306939707579574602778265882648135259147080978446979568898635902567644417951752747443705837107941406208996907580269891382871430067069846474436066711988783010006940074647409620506374493799751049816777753395087634429775334600919415232983877863690183634229000909025344383539142550835465790823210650953425145412273459382893592787732653365444097401886011076705155885533901658406130342253725828605563179788340462206172890773783282080114658686101547144379412486745474639647935862538407034968778416231698597259955973471770388106982456260307730283497496857798302057983537220115686661237983062314424375599824205500751119803414367171811286183358146895793163681112784591107161479836581366372939680363734749037099123168868479937951978139998958477096385105598346493105214858832992492727622688499650495631118817196181360",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{3116} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{3116} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{3116} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3009,
+  "kind": "binomial_prefix_sum",
+  "original": "Compute the exact integer value of sum_{k=0}^11 C(3054, k).",
+  "answer": "5322860662215567921725579986526",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact integer value of \\(\\sum_{k=0}^{11} \\binom{3054}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{11} \\binom{3054}{k}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the exact integer value of \\(\\sum_{k=0}^{11} \\binom{3054}{k}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3044,
+  "kind": "linear_recurrence",
+  "original": "Define a_0=2, a_1=7, and a_n=3a_(n-1)+2a_(n-2)+5. Compute a_3124.",
+  "answer": "51223932226701958350819855130129027956069653321895481707915482716557856754447618007291372068254702537558626110681798685855351542729975429667533961314969202135451806362497610215130617205419672798588425737878522334355264575245029499440507960867084796677317689169430844538317080302746921616257439417097861104699019085112432937636137502162272696206413034377018545643916853913334265708006080470177493672913879770806087819216302293652796080381442089226630026578705516694330413096031157512466823070641452560994774314073897296818917743789008297591054504329415956835401672028391826377078330462489367790787334639691960173809732493417142621897092718712903195961228821418453878812763842463511538192612049769931086851075181526642776009167648024560710444580182995928524970635969027133184023384805166876452676575840124209131289327539898858770429331283259387680868468674029767921337186865026444839549381683622056782715369963855359650959653459862989440850342032478788030913498379628913706873128600356210835339609997160875650439758581966777506294323818475004546146517148988826397909566112512609021721444267986971729437662007420183606752503675055920528075285205171294460655728929076419891273656908514609238073050640227762521401055619435588695754641349170131919220480497123268449584754002066645674757412592647791432190442022198880771435690650282331487134341563726071787621841693886982579272107704983192862113839273402896243532733194759957033266807486936822737696975931882459135033207343790927390921324336538790466169495026622194840689726985216997510833204294338334797542502061918186776961958237305662279536200259829448307815673845767758396113746932443177156692934119219368075243939237620561725030620847808222731234284632524567899728881775434392",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{3124} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\( a_0 = 2 \\), \\( a_1 = 7 \\), and \\( a_n = 3a_{n-1} + 2a_{n-2} + 5 \\). Compute \\( a_{3124} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Define \\(a_0 = 2\\), \\(a_1 = 7\\), and \\(a_n = 3a_{n-1} + 2a_{n-2} + 5\\). Compute \\(a_{3124}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3010,
+  "kind": "determinant",
+  "original": "Compute the determinant of the 4 by 4 matrix [[9, -1, 1, 8], [-4, 9, -4, 1], [3, -8, 5, -5], [1, 2, 9, 4]].",
+  "answer": "2922",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{pmatrix} 9 & -1 & 1 & 8 \\\\ -4 & 9 & -4 & 1 \\\\ 3 & -8 & 5 & -5 \\\\ 1 & 2 & 9 & 4 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the determinant of the 4×4 matrix \\(\\begin{pmatrix} 9 & -1 & 1 & 8 \\\\ -4 & 9 & -4 & 1 \\\\ 3 & -8 & 5 & -5 \\\\ 1 & 2 & 9 & 4 \\end{pmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Calculate the determinant of the 4x4 matrix \\(\\begin{bmatrix} 9 & -1 & 1 & 8 \\\\ -4 & 9 & -4 & 1 \\\\ 3 & -8 & 5 & -5 \\\\ 1 & 2 & 9 & 4 \\end{bmatrix}\\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3038,
+  "kind": "fraction_sum",
+  "original": "Compute the exact reduced fraction 7/12 + 8/20 + 9/30 + 10/42 + 11/56 + 12/72 + 13/90 + 14/110 + 15/132 + 16/156 + 17/182.",
+  "answer": "888593/360360",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Compute the exact reduced fraction for the sum \\( \\frac{7}{12} + \\frac{8}{20} + \\frac{9}{30} + \\frac{10}{42} + \\frac{11}{56} + \\frac{12}{72} + \\frac{13}{90} + \\frac{14}{110} + \\frac{15}{132} + \\frac{16}{156} + \\frac{17}{182} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction for the sum \\( \\frac{7}{12} + \\frac{8}{20} + \\frac{9}{30} + \\frac{10}{42} + \\frac{11}{56} + \\frac{12}{72} + \\frac{13}{90} + \\frac{14}{110} + \\frac{15}{132} + \\frac{16}{156} + \\frac{17}{182} \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Compute the exact reduced fraction for the sum \\( \\frac{7}{12} + \\frac{8}{20} + \\frac{9}{30} + \\frac{10}{42} + \\frac{11}{56} + \\frac{12}{72} + \\frac{13}{90} + \\frac{14}{110} + \\frac{15}{132} + \\frac{16}{156} + \\frac{17}{182} \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "source": "e2_s3",
+  "id": 3051,
+  "kind": "matrix_product_entry",
+  "original": "Let A=[[0, 5, -7, -2, 3], [7, -5, 0, 5, -7], [-3, 2, 7, -5, 0], [4, -8, -3, 2, 7], [-6, -1, 4, -8, -3]] and B=[[2, -9, -1, 7, -4], [5, -6, 2, -9, -1], [8, -3, 5, -6, 2], [-8, 0, 8, -3, 5], [-5, 3, -8, 0, 8]]. Compute the (2,4) entry of the matrix product AB.",
+  "answer": "79",
+  "params": {},
+  "paraphrases": [
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 0 & 5 & -7 & -2 & 3 \\\\ 7 & -5 & 0 & 5 & -7 \\\\ -3 & 2 & 7 & -5 & 0 \\\\ 4 & -8 & -3 & 2 & 7 \\\\ -6 & -1 & 4 & -8 & -3 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 2 & -9 & -1 & 7 & -4 \\\\ 5 & -6 & 2 & -9 & -1 \\\\ 8 & -3 & 5 & -6 & 2 \\\\ -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\end{bmatrix} \\). Compute the (2,4) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 0 & 5 & -7 & -2 & 3 \\\\ 7 & -5 & 0 & 5 & -7 \\\\ -3 & 2 & 7 & -5 & 0 \\\\ 4 & -8 & -3 & 2 & 7 \\\\ -6 & -1 & 4 & -8 & -3 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 2 & -9 & -1 & 7 & -4 \\\\ 5 & -6 & 2 & -9 & -1 \\\\ 8 & -3 & 5 & -6 & 2 \\\\ -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\end{bmatrix} \\). Compute the \\((2,4)\\) entry of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   },
+   {
+    "text": "Let \\( A = \\begin{bmatrix} 0 & 5 & -7 & -2 & 3 \\\\ 7 & -5 & 0 & 5 & -7 \\\\ -3 & 2 & 7 & -5 & 0 \\\\ 4 & -8 & -3 & 2 & 7 \\\\ -6 & -1 & 4 & -8 & -3 \\end{bmatrix} \\) and \\( B = \\begin{bmatrix} 2 & -9 & -1 & 7 & -4 \\\\ 5 & -6 & 2 & -9 & -1 \\\\ 8 & -3 & 5 & -6 & 2 \\\\ -8 & 0 & 8 & -3 & 5 \\\\ -5 & 3 & -8 & 0 & 8 \\end{bmatrix} \\). Compute the entry \\( (2,4) \\) of the matrix product \\( AB \\).",
+    "valid": true,
+    "reason": ""
+   }
+  ]
+ }
+]

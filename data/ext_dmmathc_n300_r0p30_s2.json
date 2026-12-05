@@ -1,0 +1,8102 @@
+[
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is 114003 (base 10) in base 7?"
+}
+],
+"reward_model": {
+"ground_truth": "653241"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__base_conversion",
+"category": "numbers__base_conversion"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let l = 116 + -114. Suppose -2*n - 3*w + 29 = l*n, -3*n + 3 = -4*w. What is the remainder when 19 is divided by n?"
+}
+],
+"reward_model": {
+"ground_truth": "4"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder_composed",
+"category": "numbers__div_remainder_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Is 1622222989 prime?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime",
+"category": "numbers__is_prime"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate the remainder when 23156429 is divided by 47."
+}
+],
+"reward_model": {
+"ground_truth": "46"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder",
+"category": "numbers__div_remainder"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let o = -79 - -89. Suppose -s + 73 = j, -o*j + 7*j - 2*s = -221. What is the highest common factor of 15 and j?"
+}
+],
+"reward_model": {
+"ground_truth": "15"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd_composed",
+"category": "numbers__gcd_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is 1018036 divided by -278?"
+}
+],
+"reward_model": {
+"ground_truth": "-3662"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__div",
+"category": "arithmetic__div"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Evaluate 0/(-164)*1/18 - (-1)/((-10)/14)."
+}
+],
+"reward_model": {
+"ground_truth": "-7/5"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mixed",
+"category": "arithmetic__mixed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate -1 + -1 + (73 - 47 - (5 + 29))."
+}
+],
+"reward_model": {
+"ground_truth": "-10"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_sub_multiple",
+"category": "arithmetic__add_sub_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is 29a45 (base 12) in base 15?"
+}
+],
+"reward_model": {
+"ground_truth": "12512"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__base_conversion",
+"category": "numbers__base_conversion"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let x be (-164)/14 - 36/126. Let p be (548/6)/(x/(-18)). Let y = p + -71. Calculate the remainder when y is divided by 14."
+}
+],
+"reward_model": {
+"ground_truth": "10"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder_composed",
+"category": "numbers__div_remainder_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Work out -30.9736589 - 4.78."
+}
+],
+"reward_model": {
+"ground_truth": "-35.7536589"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub",
+"category": "arithmetic__add_or_sub"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let a = 202 + -202. Suppose -13*k + a*k = -143. What is the remainder when 63 is divided by k?"
+}
+],
+"reward_model": {
+"ground_truth": "8"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder_composed",
+"category": "numbers__div_remainder_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate the highest common factor of 6578 and 8903323."
+}
+],
+"reward_model": {
+"ground_truth": "3289"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd",
+"category": "numbers__gcd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose 37*m + 626 = 1033. Calculate the greatest common factor of 1507 and m."
+}
+],
+"reward_model": {
+"ground_truth": "11"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd_composed",
+"category": "numbers__gcd_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is -0.28400104 rounded to 4 dps?"
+}
+],
+"reward_model": {
+"ground_truth": "-0.284"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number",
+"category": "numbers__round_number"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let m(n) = -2*n + 2. Let u be m(-1). Let k be 2*(((-294)/u)/(-3) + 2). Suppose -2*p - 4*z = -108, 3*z = -4*p + 183 + k. What is the tens digit of p?"
+}
+],
+"reward_model": {
+"ground_truth": "6"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value_composed",
+"category": "numbers__place_value_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate the highest common divisor of 51376152 and 122."
+}
+],
+"reward_model": {
+"ground_truth": "122"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd",
+"category": "numbers__gcd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Evaluate 62 + 0 + (2 - 5) - (-1400 - -1409)."
+}
+],
+"reward_model": {
+"ground_truth": "50"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_sub_multiple",
+"category": "arithmetic__add_sub_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is -11003 (base 14) in base 2?"
+}
+],
+"reward_model": {
+"ground_truth": "-1010000011001011"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__base_conversion",
+"category": "numbers__base_conversion"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose -2*n = 5*x - 47163, 5*x - 4*n = 41970 + 5199. What is the tens digit of x?"
+}
+],
+"reward_model": {
+"ground_truth": "3"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value_composed",
+"category": "numbers__place_value_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate the remainder when 841014 is divided by 136."
+}
+],
+"reward_model": {
+"ground_truth": "126"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder",
+"category": "numbers__div_remainder"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the value of (-28 - (50 + -100)) + -17?"
+}
+],
+"reward_model": {
+"ground_truth": "5"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_sub_multiple",
+"category": "arithmetic__add_sub_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is 66/495*(-9)/1170*-15?"
+}
+],
+"reward_model": {
+"ground_truth": "1/65"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul_div_multiple",
+"category": "arithmetic__mul_div_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the greatest common divisor of 74 and 5485213?"
+}
+],
+"reward_model": {
+"ground_truth": "37"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd",
+"category": "numbers__gcd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let w = 4520 - 4445. Calculate the highest common divisor of w and 100."
+}
+],
+"reward_model": {
+"ground_truth": "25"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd_composed",
+"category": "numbers__gcd_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is 27603270 divided by -4600545?"
+}
+],
+"reward_model": {
+"ground_truth": "-6"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__div",
+"category": "arithmetic__div"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the cube root of 70556625 to the nearest integer?"
+}
+],
+"reward_model": {
+"ground_truth": "413"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__nearest_integer_root",
+"category": "arithmetic__nearest_integer_root"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let l = 3655.9 - 3998. Round l to the nearest ten."
+}
+],
+"reward_model": {
+"ground_truth": "-340"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number_composed",
+"category": "numbers__round_number_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose -4*q - 3*s + s = -18, -3*q = 4*s - 1. Suppose 0 = -q*m + 6 + 22. Suppose -9*g = -m*g - 180. List the prime factors of g."
+}
+],
+"reward_model": {
+"ground_truth": "2, 3"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors_composed",
+"category": "numbers__list_prime_factors_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the units digit of 36454877?"
+}
+],
+"reward_model": {
+"ground_truth": "7"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value",
+"category": "numbers__place_value"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let j(y) = -y**3 + 12*y**2 + 2*y - 13. Let s be j(12). Is (s + 0)*((-1)/(-1) - -6) a multiple of 8?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor_composed",
+"category": "numbers__is_factor_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate -2 - (4 - (23 + -47))."
+}
+],
+"reward_model": {
+"ground_truth": "-30"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_sub_multiple",
+"category": "arithmetic__add_sub_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is 21993802 minus -16.15?"
+}
+],
+"reward_model": {
+"ground_truth": "21993818.15"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub",
+"category": "arithmetic__add_or_sub"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Does 16 divide 33249982?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor",
+"category": "numbers__is_factor"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Add -278031.9 and 23447."
+}
+],
+"reward_model": {
+"ground_truth": "-254584.9"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub",
+"category": "arithmetic__add_or_sub"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the distance between -16957.249 and -11089?"
+}
+],
+"reward_model": {
+"ground_truth": "5868.249"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub",
+"category": "arithmetic__add_or_sub"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the common denominator of 19/337398 and 109/254640?"
+}
+],
+"reward_model": {
+"ground_truth": "13495920"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm",
+"category": "numbers__lcm"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let u(m) = -6*m - 29. Let k(t) = -4*t - 4 + 6 + 4 + 0. Let f be k(5). List the prime factors of u(f)."
+}
+],
+"reward_model": {
+"ground_truth": "5, 11"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors_composed",
+"category": "numbers__list_prime_factors_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is 57108810 to the power of 1/7, to the nearest integer?"
+}
+],
+"reward_model": {
+"ground_truth": "13"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__nearest_integer_root",
+"category": "arithmetic__nearest_integer_root"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is 31270290 to the power of 1/2, to the nearest integer?"
+}
+],
+"reward_model": {
+"ground_truth": "5592"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__nearest_integer_root",
+"category": "arithmetic__nearest_integer_root"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "30007 (base 12) to base 6"
+}
+],
+"reward_model": {
+"ground_truth": "1200011"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__base_conversion",
+"category": "numbers__base_conversion"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Simplify ((6*(sqrt(224) - sqrt(224)*2)/sqrt(4)*-3)/((sqrt(88) - sqrt(88)*1*-6)/(-5*(sqrt(11) - (sqrt(176) + sqrt(11))))))**2."
+}
+],
+"reward_model": {
+"ground_truth": "129600/7"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__simplify_surd",
+"category": "arithmetic__simplify_surd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Evaluate (2 - (4 - (-22 - -19))) + (-2 + 0 - 1)."
+}
+],
+"reward_model": {
+"ground_truth": "-8"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_sub_multiple",
+"category": "arithmetic__add_sub_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "In base 2, what is 10111100000 - 11010111000?"
+}
+],
+"reward_model": {
+"ground_truth": "-11011000"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub_in_base",
+"category": "arithmetic__add_or_sub_in_base"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let y be 306/(-10) - (-36)/60. Let i = 35 + y. Suppose 0 = -i*u + 20, -5*s - 2*u + 7*u = -385. Is s a multiple of 12?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor_composed",
+"category": "numbers__is_factor_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let w(g) = -5*g**2 + 12*g - 4. Let p be w(2). Suppose p = -i - i + 342. Is 13 a factor of i?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor_composed",
+"category": "numbers__is_factor_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let x be (-2 - -5)/21 - 2/14. Suppose -2*l + 3*r + 24 = x, 5*l - 2*r = -5*r + 39. What is the greatest common divisor of l and 243?"
+}
+],
+"reward_model": {
+"ground_truth": "9"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd_composed",
+"category": "numbers__gcd_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate the common denominator of 47/155 and 167/2730."
+}
+],
+"reward_model": {
+"ground_truth": "84630"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm",
+"category": "numbers__lcm"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate the remainder when 6611801 is divided by 34."
+}
+],
+"reward_model": {
+"ground_truth": "25"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder",
+"category": "numbers__div_remainder"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let i = 74 - 43. Suppose -d = -i - 205. Suppose d = 3*b + b. Is b a prime number?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime_composed",
+"category": "numbers__is_prime_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "List the prime factors of 68877728."
+}
+],
+"reward_model": {
+"ground_truth": "2, 2152429"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors",
+"category": "numbers__list_prime_factors"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Simplify (1*sqrt(66)*2)/(6*sqrt(54)) - ((sqrt(11) + sqrt(11) + -2*sqrt(11) + 1 + -5)*4)**2."
+}
+],
+"reward_model": {
+"ground_truth": "-256 + sqrt(11)/9"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__simplify_surd",
+"category": "arithmetic__simplify_surd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Simplify ((-6*sqrt(8)*-3*5)/(sqrt(4)*-1*1 + sqrt(12)/(sqrt(3) - (sqrt(3) - sqrt(12)))) + 1)**2."
+}
+],
+"reward_model": {
+"ground_truth": "-360*sqrt(2) + 64801"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__simplify_surd",
+"category": "arithmetic__simplify_surd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate the remainder when 9728169 is divided by 828."
+}
+],
+"reward_model": {
+"ground_truth": "825"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder",
+"category": "numbers__div_remainder"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "-2da86 (base 14) to base 16"
+}
+],
+"reward_model": {
+"ground_truth": "-1bf96"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__base_conversion",
+"category": "numbers__base_conversion"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let c(v) = 3*v - 15. Let g be c(6). Suppose -5*p = -3*l + 3, 0 = -l - 2*p + 9 + g. What is the tens digit of ((-24)/(-3))/(l/9)?"
+}
+],
+"reward_model": {
+"ground_truth": "1"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value_composed",
+"category": "numbers__place_value_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What are the prime factors of 29377456?"
+}
+],
+"reward_model": {
+"ground_truth": "2, 1836091"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors",
+"category": "numbers__list_prime_factors"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "-1.3905986*-0.5"
+}
+],
+"reward_model": {
+"ground_truth": "0.6952993"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul",
+"category": "arithmetic__mul"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "List the prime factors of 533655."
+}
+],
+"reward_model": {
+"ground_truth": "3, 5, 59, 67"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors",
+"category": "numbers__list_prime_factors"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "55290*33.4"
+}
+],
+"reward_model": {
+"ground_truth": "1846686"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul",
+"category": "arithmetic__mul"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the hundred thousands digit of 4808845?"
+}
+],
+"reward_model": {
+"ground_truth": "8"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value",
+"category": "numbers__place_value"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let t = 3115 - 3106. What is the highest common factor of t and 9?"
+}
+],
+"reward_model": {
+"ground_truth": "9"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd_composed",
+"category": "numbers__gcd_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Evaluate (((7/(-2))/(-7))/((-340)/(-136)))/((-3)/(-10))."
+}
+],
+"reward_model": {
+"ground_truth": "2/3"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul_div_multiple",
+"category": "arithmetic__mul_div_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "List the prime factors of 56998691."
+}
+],
+"reward_model": {
+"ground_truth": "53, 661, 1627"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors",
+"category": "numbers__list_prime_factors"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the fourth root of 97916358 to the nearest integer?"
+}
+],
+"reward_model": {
+"ground_truth": "99"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__nearest_integer_root",
+"category": "arithmetic__nearest_integer_root"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let x(o) be the first derivative of 16*o**3/3 - 7*o**2/2 - 7*o + 1. Suppose w - 13 = 4*f, 27 = 4*f + w + 38. Is x(f) a prime number?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime_composed",
+"category": "numbers__is_prime_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Convert 1487d (base 15) to base 11."
+}
+],
+"reward_model": {
+"ground_truth": "4568a"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__base_conversion",
+"category": "numbers__base_conversion"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Divide -80156704 by 2."
+}
+],
+"reward_model": {
+"ground_truth": "-40078352"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__div",
+"category": "arithmetic__div"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let u(r) be the first derivative of -r**2/2 + 2*r + 16. Let g be u(-2). Suppose 174 = -g*h + 406. Is h composite?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime_composed",
+"category": "numbers__is_prime_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose 0 = 20*i - 9239 - 10296 - 30065. List the prime factors of i."
+}
+],
+"reward_model": {
+"ground_truth": "2, 5, 31"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors_composed",
+"category": "numbers__list_prime_factors_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose k - 6*k = -30. Let w be (15/k)/(-3*5/(-12)). Is (w/(-8))/1 + (-3610)/(-8) a composite number?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime_composed",
+"category": "numbers__is_prime_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose -3*m - 7 = -5*g, -g - 3*g + 4*m = -4. Suppose g*o - 3*o = 43. Let k = 71 + o. List the prime factors of k."
+}
+],
+"reward_model": {
+"ground_truth": "2, 7"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors_composed",
+"category": "numbers__list_prime_factors_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Is 712871153 a composite number?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime",
+"category": "numbers__is_prime"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is -1920395.7 rounded to the nearest 1000000?"
+}
+],
+"reward_model": {
+"ground_truth": "-2000000"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number",
+"category": "numbers__round_number"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Is 38474678 a multiple of 6?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor",
+"category": "numbers__is_factor"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate the common denominator of -87/31974496 and -13/10."
+}
+],
+"reward_model": {
+"ground_truth": "159872480"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm",
+"category": "numbers__lcm"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Is 41 a factor of 10121760?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor",
+"category": "numbers__is_factor"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Evaluate (9 - (-170)/(-10))/((-4)/(-9)*93/124)."
+}
+],
+"reward_model": {
+"ground_truth": "-24"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mixed",
+"category": "arithmetic__mixed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Find the common denominator of -49/114 and -37/1684514."
+}
+],
+"reward_model": {
+"ground_truth": "96017298"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm",
+"category": "numbers__lcm"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is -0.03158266 times 4?"
+}
+],
+"reward_model": {
+"ground_truth": "-0.12633064"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul",
+"category": "arithmetic__mul"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate (-43 - 2) + (1786 - 1730)."
+}
+],
+"reward_model": {
+"ground_truth": "11"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_sub_multiple",
+"category": "arithmetic__add_sub_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "In base 11, what is -10 + -1041424?"
+}
+],
+"reward_model": {
+"ground_truth": "-1041434"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub_in_base",
+"category": "arithmetic__add_or_sub_in_base"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let t(j) = j**2 - 9*j + 12. Let p be t(7). Calculate the common denominator of 4250/(-320)*p/5 and 53/32."
+}
+],
+"reward_model": {
+"ground_truth": "32"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm_composed",
+"category": "numbers__lcm_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let w = -17 + 17. Suppose -9*g + 45 = -w. Suppose g*y - 261 = 174. What are the prime factors of y?"
+}
+],
+"reward_model": {
+"ground_truth": "3, 29"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors_composed",
+"category": "numbers__list_prime_factors_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let s(v) = -v**3 + 3*v**2 + 3. Let t be s(3). Suppose -t*r + 435 = 2*r. Let p = -3962 + 3984. What is the remainder when r is divided by p?"
+}
+],
+"reward_model": {
+"ground_truth": "21"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder_composed",
+"category": "numbers__div_remainder_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose 0*z + 2*z = 10, 3*c - z + 14 = 0. What is the common denominator of -37/15 and (-1)/(-135)*c*89?"
+}
+],
+"reward_model": {
+"ground_truth": "45"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm_composed",
+"category": "numbers__lcm_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is 9616474 to the power of 1/2, to the nearest integer?"
+}
+],
+"reward_model": {
+"ground_truth": "3101"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__nearest_integer_root",
+"category": "arithmetic__nearest_integer_root"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the square root of 1248438 to the nearest integer?"
+}
+],
+"reward_model": {
+"ground_truth": "1117"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__nearest_integer_root",
+"category": "arithmetic__nearest_integer_root"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "In base 5, what is 40422 + 423?"
+}
+],
+"reward_model": {
+"ground_truth": "41400"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub_in_base",
+"category": "arithmetic__add_or_sub_in_base"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Product of -2 and 4.805187."
+}
+],
+"reward_model": {
+"ground_truth": "-9.610374"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul",
+"category": "arithmetic__mul"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "-10159971 divided by -5"
+}
+],
+"reward_model": {
+"ground_truth": "10159971/5"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__div",
+"category": "arithmetic__div"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Evaluate (272/(-56) - -2)/((-170)/1428)."
+}
+],
+"reward_model": {
+"ground_truth": "24"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mixed",
+"category": "arithmetic__mixed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is 0.0033538 times 34?"
+}
+],
+"reward_model": {
+"ground_truth": "0.1140292"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul",
+"category": "arithmetic__mul"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "In base 7, what is -2531 - -1123?"
+}
+],
+"reward_model": {
+"ground_truth": "-1405"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub_in_base",
+"category": "arithmetic__add_or_sub_in_base"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Simplify (-3*sqrt(1008))**2 + 1 + 1*sqrt(7) + -1 + -1*(sqrt(42)/sqrt(6))**2."
+}
+],
+"reward_model": {
+"ground_truth": "sqrt(7) + 9065"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__simplify_surd",
+"category": "arithmetic__simplify_surd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate the greatest common divisor of 11573393 and 897."
+}
+],
+"reward_model": {
+"ground_truth": "299"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd",
+"category": "numbers__gcd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is -17332218 divided by -81?"
+}
+],
+"reward_model": {
+"ground_truth": "213978"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__div",
+"category": "arithmetic__div"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is 2295.33399743 plus -1?"
+}
+],
+"reward_model": {
+"ground_truth": "2294.33399743"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub",
+"category": "arithmetic__add_or_sub"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose 0 = -14*l - 92 + 778. Suppose 53*t - 208 = l*t. Calculate the least common multiple of 48 and t."
+}
+],
+"reward_model": {
+"ground_truth": "624"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm_composed",
+"category": "numbers__lcm_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is 46062 divided by -98?"
+}
+],
+"reward_model": {
+"ground_truth": "-23031/49"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__div",
+"category": "arithmetic__div"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the units digit of 87109855?"
+}
+],
+"reward_model": {
+"ground_truth": "5"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value",
+"category": "numbers__place_value"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate (1855/(-106) - -13)/(10/8 + -2)*-2."
+}
+],
+"reward_model": {
+"ground_truth": "-12"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mixed",
+"category": "arithmetic__mixed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "List the prime factors of 61669320."
+}
+],
+"reward_model": {
+"ground_truth": "2, 3, 5, 653, 787"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors",
+"category": "numbers__list_prime_factors"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the ten millions digit of 18004136?"
+}
+],
+"reward_model": {
+"ground_truth": "1"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value",
+"category": "numbers__place_value"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "1f312 (base 16) to base 6"
+}
+],
+"reward_model": {
+"ground_truth": "2423254"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__base_conversion",
+"category": "numbers__base_conversion"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let w = 8353 + -2626. What is the units digit of w?"
+}
+],
+"reward_model": {
+"ground_truth": "7"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value_composed",
+"category": "numbers__place_value_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is -101010000011101111 (base 2) in base 8?"
+}
+],
+"reward_model": {
+"ground_truth": "-520357"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__base_conversion",
+"category": "numbers__base_conversion"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "In base 7, what is -32340365 + -4?"
+}
+],
+"reward_model": {
+"ground_truth": "-32340402"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub_in_base",
+"category": "arithmetic__add_or_sub_in_base"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Is 547 a factor of 45731134?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor",
+"category": "numbers__is_factor"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let l = 22 + -17. What is the tens digit of 1*63*21/15*l?"
+}
+],
+"reward_model": {
+"ground_truth": "4"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value_composed",
+"category": "numbers__place_value_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose 3*g = -104 - 166. Let u = 93 + g. Suppose 3*i - 36 = -i. What is the smallest common multiple of i and u?"
+}
+],
+"reward_model": {
+"ground_truth": "9"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm_composed",
+"category": "numbers__lcm_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is -14303341 (base 5) in base 7?"
+}
+],
+"reward_model": {
+"ground_truth": "-1164456"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__base_conversion",
+"category": "numbers__base_conversion"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is (24/(-27030)*17)/(8/(-20))?"
+}
+],
+"reward_model": {
+"ground_truth": "2/53"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul_div_multiple",
+"category": "arithmetic__mul_div_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "2022 * -54.93"
+}
+],
+"reward_model": {
+"ground_truth": "-111068.46"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul",
+"category": "arithmetic__mul"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the value of 41 - (160 - 160 - ((2 - 2) + 0))?"
+}
+],
+"reward_model": {
+"ground_truth": "41"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_sub_multiple",
+"category": "arithmetic__add_sub_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "5644 - 36593228"
+}
+],
+"reward_model": {
+"ground_truth": "-36587584"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub",
+"category": "arithmetic__add_or_sub"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose 0 = -52*x + 57*x - 4*c - 7256, -2888 = -2*x - 2*c. Calculate the greatest common divisor of x and 181."
+}
+],
+"reward_model": {
+"ground_truth": "181"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd_composed",
+"category": "numbers__gcd_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "In base 16, what is 2 - 34ba70?"
+}
+],
+"reward_model": {
+"ground_truth": "-34ba6e"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub_in_base",
+"category": "arithmetic__add_or_sub_in_base"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let q be (-2)/4 + (-15)/6 + 4. Calculate the remainder when 311 is divided by 17 + (-9 - -14) + q*2."
+}
+],
+"reward_model": {
+"ground_truth": "23"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder_composed",
+"category": "numbers__div_remainder_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let w(z) = 38*z**2 - 52*z - 659. Is w(-22) composite?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime_composed",
+"category": "numbers__is_prime_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Simplify (-1 + sqrt(1053))*5*5 - (((-1*sqrt(91))/sqrt(7))**2 + 0)*-5."
+}
+],
+"reward_model": {
+"ground_truth": "40 + 225*sqrt(13)"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__simplify_surd",
+"category": "arithmetic__simplify_surd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose -12*l = -8*l + 4*b - 16, -6 = 2*l - 5*b. What is the remainder when 76 is divided by (-21)/((l - -1)/(-3))?"
+}
+],
+"reward_model": {
+"ground_truth": "13"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder_composed",
+"category": "numbers__div_remainder_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Is 11297227 a composite number?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime",
+"category": "numbers__is_prime"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Convert -11222212122 (base 3) to base 16."
+}
+],
+"reward_model": {
+"ground_truth": "-18014"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__base_conversion",
+"category": "numbers__base_conversion"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "-0.0914262 times 3"
+}
+],
+"reward_model": {
+"ground_truth": "-0.2742786"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul",
+"category": "arithmetic__mul"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "(61/122)/(3/39)*187/143"
+}
+],
+"reward_model": {
+"ground_truth": "17/2"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul_div_multiple",
+"category": "arithmetic__mul_div_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the value of 1186570/(-37191) - 64/(-2)?"
+}
+],
+"reward_model": {
+"ground_truth": "2/21"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mixed",
+"category": "arithmetic__mixed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the value of 4/(-14)*7651/13116*(-1)/(-2)?"
+}
+],
+"reward_model": {
+"ground_truth": "-1/12"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mixed",
+"category": "arithmetic__mixed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the value of 54 + -2 + 1 - (-6554 + 6564)?"
+}
+],
+"reward_model": {
+"ground_truth": "43"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_sub_multiple",
+"category": "arithmetic__add_sub_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Simplify (sqrt(176) - (-1 + sqrt(176))**2)*3 + -1 - ((sqrt(44) + 1*sqrt(396))*-6)**2."
+}
+],
+"reward_model": {
+"ground_truth": "-25876 + 36*sqrt(11)"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__simplify_surd",
+"category": "arithmetic__simplify_surd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is -0.014825558 rounded to 4 decimal places?"
+}
+],
+"reward_model": {
+"ground_truth": "-0.0148"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number",
+"category": "numbers__round_number"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Is 1106983963 composite?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime",
+"category": "numbers__is_prime"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose -t - 30 = -5*y, -4*y + 51 = -4*t + 11. Is 18 a factor of 7562/190*1*y?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor_composed",
+"category": "numbers__is_factor_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose -5*f = -4*m - 346, 19*f + 4*m - 182 = 16*f. Calculate the least common multiple of 120 and f."
+}
+],
+"reward_model": {
+"ground_truth": "1320"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm_composed",
+"category": "numbers__lcm_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate 2391475*-0.4."
+}
+],
+"reward_model": {
+"ground_truth": "-956590"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul",
+"category": "arithmetic__mul"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose -17 = -2*f - 69. Let x be 795000/(-36)*(-2 - f). Round x to the nearest 100000."
+}
+],
+"reward_model": {
+"ground_truth": "-500000"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number_composed",
+"category": "numbers__round_number_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Evaluate (((-18655)/(-780))/287)/((16/(-14))/((-6)/35))."
+}
+],
+"reward_model": {
+"ground_truth": "1/80"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul_div_multiple",
+"category": "arithmetic__mul_div_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Is 2039173757 prime?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime",
+"category": "numbers__is_prime"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let b = 17 - 11. Suppose 8 - 92 = -b*k. Let h = k - -30. What is the units digit of h?"
+}
+],
+"reward_model": {
+"ground_truth": "4"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value_composed",
+"category": "numbers__place_value_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose -3*x = -3, -243*n - x - 344 = -246*n. What are the prime factors of n?"
+}
+],
+"reward_model": {
+"ground_truth": "5, 23"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors_composed",
+"category": "numbers__list_prime_factors_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the value of 354/944*(-6)/27*2?"
+}
+],
+"reward_model": {
+"ground_truth": "-1/6"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul_div_multiple",
+"category": "arithmetic__mul_div_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose -883*k + 1340 = -892*k + 18638. Is 62 a factor of k?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor_composed",
+"category": "numbers__is_factor_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "1d94b (base 16) to base 2"
+}
+],
+"reward_model": {
+"ground_truth": "11101100101001011"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__base_conversion",
+"category": "numbers__base_conversion"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let m(j) = -j**3 + j - 817413. Let g be m(0). Let q = 425413 + g. What is q rounded to the nearest 100000?"
+}
+],
+"reward_model": {
+"ground_truth": "-400000"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number_composed",
+"category": "numbers__round_number_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose -5*z = 8*a - 9*a + 72, 5*a - 2*z = 360. Calculate the remainder when a is divided by 37."
+}
+],
+"reward_model": {
+"ground_truth": "35"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder_composed",
+"category": "numbers__div_remainder_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Work out -2 + -108.7954262."
+}
+],
+"reward_model": {
+"ground_truth": "-110.7954262"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub",
+"category": "arithmetic__add_or_sub"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Simplify (sqrt(95)/sqrt(5) + 2 - (3*sqrt(475) - sqrt(475)) - (sqrt(304)*-3*-1 + -3))**2."
+}
+],
+"reward_model": {
+"ground_truth": "-210*sqrt(19) + 8404"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__simplify_surd",
+"category": "arithmetic__simplify_surd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let y = 13 - -88. Suppose 3*q + y = 8. Is 6 a factor of (1 - -1)*-1*q?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor_composed",
+"category": "numbers__is_factor_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the common denominator of 107/42 and 127/2025624?"
+}
+],
+"reward_model": {
+"ground_truth": "14179368"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm",
+"category": "numbers__lcm"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the tens digit of 2708442?"
+}
+],
+"reward_model": {
+"ground_truth": "4"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value",
+"category": "numbers__place_value"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Evaluate 42/(-70)*17/((-1173)/(-2990))."
+}
+],
+"reward_model": {
+"ground_truth": "-26"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul_div_multiple",
+"category": "arithmetic__mul_div_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Is 1038514997 a prime number?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime",
+"category": "numbers__is_prime"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate -17075568 divided by 30934."
+}
+],
+"reward_model": {
+"ground_truth": "-552"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__div",
+"category": "arithmetic__div"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let r = 0.09683 + -0.0975509. Round r to 4 dps."
+}
+],
+"reward_model": {
+"ground_truth": "-0.0007"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number_composed",
+"category": "numbers__round_number_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let x(k) be the third derivative of -k**4/6 + 3*k**3/2 + 15*k**2. Let q be x(-3). What is the common denominator of 6/5 and (-1)/6 - 329/q?"
+}
+],
+"reward_model": {
+"ground_truth": "30"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm_composed",
+"category": "numbers__lcm_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "List the prime factors of 27833427."
+}
+],
+"reward_model": {
+"ground_truth": "3, 23, 43, 53, 59"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors",
+"category": "numbers__list_prime_factors"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is -0.0010864523 rounded to six decimal places?"
+}
+],
+"reward_model": {
+"ground_truth": "-0.001086"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number",
+"category": "numbers__round_number"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate -70031300 divided by -5."
+}
+],
+"reward_model": {
+"ground_truth": "14006260"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__div",
+"category": "arithmetic__div"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "In base 6, what is -2054324225 + 4?"
+}
+],
+"reward_model": {
+"ground_truth": "-2054324221"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub_in_base",
+"category": "arithmetic__add_or_sub_in_base"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let m = -10.15345 + 10.424. Round m to 3 dps."
+}
+],
+"reward_model": {
+"ground_truth": "0.271"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number_composed",
+"category": "numbers__round_number_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let r = 459 - 340. What is the highest common factor of 34 and r?"
+}
+],
+"reward_model": {
+"ground_truth": "17"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd_composed",
+"category": "numbers__gcd_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let z = 255.5 - 210. Let f = 45.50772 - z. What is f rounded to four decimal places?"
+}
+],
+"reward_model": {
+"ground_truth": "0.0077"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number_composed",
+"category": "numbers__round_number_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the smallest common multiple of 2353384 and 3983?"
+}
+],
+"reward_model": {
+"ground_truth": "16473688"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm",
+"category": "numbers__lcm"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Is 621947047 composite?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime",
+"category": "numbers__is_prime"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is -0.173201659 rounded to two dps?"
+}
+],
+"reward_model": {
+"ground_truth": "-0.17"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number",
+"category": "numbers__round_number"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let j = -170 - -175. Suppose -5*i - 5 - 5 = 0, 3*r - 5*i = 16. Suppose -15 = -3*f - r*u + 41, -2*u - 72 = -j*f. What is the highest common divisor of 40 and f?"
+}
+],
+"reward_model": {
+"ground_truth": "8"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd_composed",
+"category": "numbers__gcd_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What are the prime factors of (780/(-18) - -43) + (-1)/(6/(-35306))?"
+}
+],
+"reward_model": {
+"ground_truth": "2, 1471"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors_composed",
+"category": "numbers__list_prime_factors_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "1296119.9871+-0.01"
+}
+],
+"reward_model": {
+"ground_truth": "1296119.9771"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub",
+"category": "arithmetic__add_or_sub"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose -4*u + 19 = -0*u - 201. Is u a multiple of 8?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor_composed",
+"category": "numbers__is_factor_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose 4*z + 7 = -1. Let i be z/(-5) + (-6)/((-30)/(-37)). Let l = i + 19. Calculate the remainder when 23 is divided by l."
+}
+],
+"reward_model": {
+"ground_truth": "11"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder_composed",
+"category": "numbers__div_remainder_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Work out -7 * 753806."
+}
+],
+"reward_model": {
+"ground_truth": "-5276642"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul",
+"category": "arithmetic__mul"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate the remainder when 127015 is divided by 1790."
+}
+],
+"reward_model": {
+"ground_truth": "1715"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder",
+"category": "numbers__div_remainder"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is 66344190 to the power of 1/4, to the nearest integer?"
+}
+],
+"reward_model": {
+"ground_truth": "90"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__nearest_integer_root",
+"category": "arithmetic__nearest_integer_root"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Does 35 divide 24257800?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor",
+"category": "numbers__is_factor"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the units digit of 1179684?"
+}
+],
+"reward_model": {
+"ground_truth": "4"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value",
+"category": "numbers__place_value"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let q(h) = -8 - 65*h**3 + h + h + 66*h**3 + 11*h**2 - 4. Let s be q(-11). Let b be (s/8 - -4) + (-611997)/12. What is b rounded to the nearest 10000?"
+}
+],
+"reward_model": {
+"ground_truth": "-50000"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number_composed",
+"category": "numbers__round_number_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "In base 9, what is 4 + 647651?"
+}
+],
+"reward_model": {
+"ground_truth": "647655"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub_in_base",
+"category": "arithmetic__add_or_sub_in_base"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let q be (0 - 2)/((-3)/((-18)/(-6))). Suppose -2 = d, 0*d - q*d + 281 = 3*o. What are the prime factors of o?"
+}
+],
+"reward_model": {
+"ground_truth": "5, 19"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors_composed",
+"category": "numbers__list_prime_factors_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Is 18 a factor of 39085309?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor",
+"category": "numbers__is_factor"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "List the prime factors of 30345348."
+}
+],
+"reward_model": {
+"ground_truth": "2, 3, 11, 20899"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors",
+"category": "numbers__list_prime_factors"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the remainder when 1110793 is divided by 3267?"
+}
+],
+"reward_model": {
+"ground_truth": "13"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder",
+"category": "numbers__div_remainder"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "-119394.908298 + -0.3"
+}
+],
+"reward_model": {
+"ground_truth": "-119395.208298"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub",
+"category": "arithmetic__add_or_sub"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the third root of 4923598 to the nearest integer?"
+}
+],
+"reward_model": {
+"ground_truth": "170"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__nearest_integer_root",
+"category": "arithmetic__nearest_integer_root"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "In base 8, what is -1314232 + 2?"
+}
+],
+"reward_model": {
+"ground_truth": "-1314230"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub_in_base",
+"category": "arithmetic__add_or_sub_in_base"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Evaluate ((13 + -10)*1)/(2775/74)."
+}
+],
+"reward_model": {
+"ground_truth": "2/25"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mixed",
+"category": "arithmetic__mixed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let a = 124.87719 + 0.13881. Let f = a - 125. Round f to 2 dps."
+}
+],
+"reward_model": {
+"ground_truth": "0.02"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number_composed",
+"category": "numbers__round_number_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let h be ((-59)/(-40))/(-2 + (-44)/(-16)). Let b = h + -27/40. Calculate the common denominator of -56/3 and b."
+}
+],
+"reward_model": {
+"ground_truth": "24"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm_composed",
+"category": "numbers__lcm_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let v be -3 + (33406/(-1) - (-1 + 2)). What is v rounded to the nearest 1000?"
+}
+],
+"reward_model": {
+"ground_truth": "-33000"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number_composed",
+"category": "numbers__round_number_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the highest common factor of 45804 and 20042?"
+}
+],
+"reward_model": {
+"ground_truth": "22"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd",
+"category": "numbers__gcd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the tens digit of (15 - (-476)/21)/(2/234)?"
+}
+],
+"reward_model": {
+"ground_truth": "0"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value_composed",
+"category": "numbers__place_value_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "-792.8 times -51"
+}
+],
+"reward_model": {
+"ground_truth": "40432.8"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul",
+"category": "arithmetic__mul"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate the remainder when 1558274 is divided by 1195."
+}
+],
+"reward_model": {
+"ground_truth": "1189"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder",
+"category": "numbers__div_remainder"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is -12112020211 (base 3) in base 16?"
+}
+],
+"reward_model": {
+"ground_truth": "-1a905"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__base_conversion",
+"category": "numbers__base_conversion"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Is 11328296 a multiple of 20?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor",
+"category": "numbers__is_factor"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let m = -47 + 67. Suppose 0 = -m*f + 22*f - 3418. Is f a composite number?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime_composed",
+"category": "numbers__is_prime_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let x be (-1 + 3 + -1)/1. Let n = -938307/44156 - 2/11039. What is the common denominator of n and ((-82)/(-5))/((-8)/x)?"
+}
+],
+"reward_model": {
+"ground_truth": "20"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm_composed",
+"category": "numbers__lcm_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Divide -65149 by 33."
+}
+],
+"reward_model": {
+"ground_truth": "-65149/33"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__div",
+"category": "arithmetic__div"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose 0 = 46*u + 34*u - 12960. Calculate the greatest common divisor of 6966 and u."
+}
+],
+"reward_model": {
+"ground_truth": "162"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd_composed",
+"category": "numbers__gcd_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate the remainder when 20745 is divided by 1683."
+}
+],
+"reward_model": {
+"ground_truth": "549"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder",
+"category": "numbers__div_remainder"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Round -0.22184546 to 1 decimal place."
+}
+],
+"reward_model": {
+"ground_truth": "-0.2"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number",
+"category": "numbers__round_number"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the highest common divisor of 682992 and 375224?"
+}
+],
+"reward_model": {
+"ground_truth": "4216"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd",
+"category": "numbers__gcd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate the greatest common factor of 380 and 7073548."
+}
+],
+"reward_model": {
+"ground_truth": "76"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd",
+"category": "numbers__gcd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let m be (-10 + -2 + 2)/((-50)/(-325)). What are the prime factors of (m - -2)*(-14)/6?"
+}
+],
+"reward_model": {
+"ground_truth": "3, 7"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors_composed",
+"category": "numbers__list_prime_factors_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate 2300/40*6/(-1*(-1)/(2/(-15)))."
+}
+],
+"reward_model": {
+"ground_truth": "-46"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul_div_multiple",
+"category": "arithmetic__mul_div_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is ((-91)/(-728)*6/11)/((-360)/320)?"
+}
+],
+"reward_model": {
+"ground_truth": "-2/33"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mixed",
+"category": "arithmetic__mixed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let f(m) = m**3 + 9*m**2 - 6*m - 19. Suppose -6*p = -3*p - 6. Suppose 6*v = 3*v - p*w - 33, v + 4*w + 21 = 0. Is f(v) a composite number?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime_composed",
+"category": "numbers__is_prime_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Round -241762.4 to the nearest 1000."
+}
+],
+"reward_model": {
+"ground_truth": "-242000"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number",
+"category": "numbers__round_number"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the highest common divisor of 6228 and 85716?"
+}
+],
+"reward_model": {
+"ground_truth": "36"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd",
+"category": "numbers__gcd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let a = 1179 + -8306/7. Calculate the common denominator of 2 - 136/32 - -10 and a."
+}
+],
+"reward_model": {
+"ground_truth": "28"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm_composed",
+"category": "numbers__lcm_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Simplify ((sqrt(1008)*-2*-3 + (sqrt(1008) - (3 + (sqrt(1008) - ((sqrt(1008) - (sqrt(1008) - (0 + sqrt(1008)))) + sqrt(1008))) - sqrt(1008))))*6 + 5)**2 + 1."
+}
+],
+"reward_model": {
+"ground_truth": "-16848*sqrt(7) + 2939498"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__simplify_surd",
+"category": "arithmetic__simplify_surd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Evaluate -74 + (48 - 26) - -17."
+}
+],
+"reward_model": {
+"ground_truth": "-35"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_sub_multiple",
+"category": "arithmetic__add_sub_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Round -0.13156083 to three decimal places."
+}
+],
+"reward_model": {
+"ground_truth": "-0.132"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number",
+"category": "numbers__round_number"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Simplify -1 + -1 + -1*((sqrt(19) + (sqrt(1216) - -1*sqrt(1216)))*-3 + (sqrt(2299) - (sqrt(2299) + 1 + sqrt(2299))**2)*2)."
+}
+],
+"reward_model": {
+"ground_truth": "117*sqrt(19) + 18392"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__simplify_surd",
+"category": "arithmetic__simplify_surd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose -5*x = 4*o - 249 - 214, -5*x = -2*o + 269. Suppose 0 = 75*m - 66*m - 1647. Calculate the highest common divisor of m and o."
+}
+],
+"reward_model": {
+"ground_truth": "61"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd_composed",
+"category": "numbers__gcd_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate the greatest common divisor of 1479260 and 2516."
+}
+],
+"reward_model": {
+"ground_truth": "148"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd",
+"category": "numbers__gcd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Is 192389014 a composite number?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime",
+"category": "numbers__is_prime"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate (-15*29/5655 - (-20)/(-78))/((-2)/(-276))."
+}
+],
+"reward_model": {
+"ground_truth": "-46"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mixed",
+"category": "arithmetic__mixed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "List the prime factors of 10143364."
+}
+],
+"reward_model": {
+"ground_truth": "2, 7, 11, 32933"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors",
+"category": "numbers__list_prime_factors"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Total of 228.83 and -678879."
+}
+],
+"reward_model": {
+"ground_truth": "-678650.17"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub",
+"category": "arithmetic__add_or_sub"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Evaluate 6 + -17 + 8 + 3 + -8 + 2 - -25."
+}
+],
+"reward_model": {
+"ground_truth": "19"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_sub_multiple",
+"category": "arithmetic__add_sub_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let p = 15163 + -7297. What are the prime factors of p?"
+}
+],
+"reward_model": {
+"ground_truth": "2, 3, 19, 23"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors_composed",
+"category": "numbers__list_prime_factors_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "1300237 divided by 2"
+}
+],
+"reward_model": {
+"ground_truth": "1300237/2"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__div",
+"category": "arithmetic__div"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Is 21198040 a multiple of 124?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor",
+"category": "numbers__is_factor"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the remainder when 308802 is divided by 519?"
+}
+],
+"reward_model": {
+"ground_truth": "516"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder",
+"category": "numbers__div_remainder"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the units digit of 49089172?"
+}
+],
+"reward_model": {
+"ground_truth": "2"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value",
+"category": "numbers__place_value"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let j(a) = a**3 - a**2 + 14. Let w = 46 - 46. Suppose -2*d + 3*b - 1 = 4*b, w = 2*d + 4*b + 4. Calculate the remainder when 26 is divided by j(d)."
+}
+],
+"reward_model": {
+"ground_truth": "12"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder_composed",
+"category": "numbers__div_remainder_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let x = 69.45 + -111. Round x to the nearest integer."
+}
+],
+"reward_model": {
+"ground_truth": "-42"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number_composed",
+"category": "numbers__round_number_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose -4*b - 12 = -5*u, -4*u = 2*b + b - 22. Let n be b/7 - 130/(-35). What is the units digit of 60 - 1 - (n + -1)?"
+}
+],
+"reward_model": {
+"ground_truth": "6"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value_composed",
+"category": "numbers__place_value_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is -6.13 + -53.787366?"
+}
+],
+"reward_model": {
+"ground_truth": "-59.917366"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub",
+"category": "arithmetic__add_or_sub"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose 12*u - 4*u - 1336 = 0. Let v = -157 + u. Calculate the highest common factor of 190 and v."
+}
+],
+"reward_model": {
+"ground_truth": "10"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd_composed",
+"category": "numbers__gcd_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose -22*y + 4*y + 3240 = 0. Let o = 317 - y. What is the hundreds digit of o?"
+}
+],
+"reward_model": {
+"ground_truth": "1"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value_composed",
+"category": "numbers__place_value_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Simplify -3 + (sqrt(160)/(sqrt(24)/sqrt(3)) + 0 - (sqrt(320) + -1)*5*-3)."
+}
+],
+"reward_model": {
+"ground_truth": "-18 + 122*sqrt(5)"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__simplify_surd",
+"category": "arithmetic__simplify_surd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Is 58 a factor of 3078234?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor",
+"category": "numbers__is_factor"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate the least common multiple of 18468 and 307800."
+}
+],
+"reward_model": {
+"ground_truth": "923400"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm",
+"category": "numbers__lcm"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Simplify (6*(1 + -1 + -2*sqrt(75) + -2*(sqrt(75) + sqrt(75) + (-1*sqrt(75) - sqrt(75)) + -5))*1)**2."
+}
+],
+"reward_model": {
+"ground_truth": "-7200*sqrt(3) + 14400"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__simplify_surd",
+"category": "arithmetic__simplify_surd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is ((-77728)/(-2100) - 37)/((-3)/(-30))?"
+}
+],
+"reward_model": {
+"ground_truth": "2/15"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mixed",
+"category": "arithmetic__mixed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let q = 979 - 977. Suppose -4*y + 15 = r, -3*y + 3*r - 15 + 45 = 0. Calculate the highest common factor of y and q."
+}
+],
+"reward_model": {
+"ground_truth": "1"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd_composed",
+"category": "numbers__gcd_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose -880 - 1325 = -40*n + 75. What is the remainder when n is divided by 19?"
+}
+],
+"reward_model": {
+"ground_truth": "0"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder_composed",
+"category": "numbers__div_remainder_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Round -10.428957 to the nearest integer."
+}
+],
+"reward_model": {
+"ground_truth": "-10"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number",
+"category": "numbers__round_number"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let m(g) = 4*g**2 - 19*g - 12. Let h(p) = 7*p**2 - 37*p - 24. Let a(r) = -3*h(r) + 5*m(r). Does 10 divide a(14)?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor_composed",
+"category": "numbers__is_factor_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Find the common denominator of 103/1348515 and 32/111."
+}
+],
+"reward_model": {
+"ground_truth": "49895055"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm",
+"category": "numbers__lcm"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the lowest common multiple of 546 and 1131060?"
+}
+],
+"reward_model": {
+"ground_truth": "14703780"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm",
+"category": "numbers__lcm"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Is 963656053 a prime number?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime",
+"category": "numbers__is_prime"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "In base 7, what is 5 + 11535622?"
+}
+],
+"reward_model": {
+"ground_truth": "11535630"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub_in_base",
+"category": "arithmetic__add_or_sub_in_base"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose 2*l - 454110 = -5*t, -141*l + 142*l + 181635 = 2*t. What is t rounded to the nearest 1000?"
+}
+],
+"reward_model": {
+"ground_truth": "91000"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number_composed",
+"category": "numbers__round_number_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "List the prime factors of 6214829."
+}
+],
+"reward_model": {
+"ground_truth": "139, 44711"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors",
+"category": "numbers__list_prime_factors"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Is 178404727 a prime number?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime",
+"category": "numbers__is_prime"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose 5*o - 9935 = -4*w, -2*w + 8*o + 4948 = 4*o. Does 20 divide w?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor_composed",
+"category": "numbers__is_factor_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the square root of 32227359 to the nearest integer?"
+}
+],
+"reward_model": {
+"ground_truth": "5677"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__nearest_integer_root",
+"category": "arithmetic__nearest_integer_root"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the hundreds digit of 54134438?"
+}
+],
+"reward_model": {
+"ground_truth": "4"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value",
+"category": "numbers__place_value"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let u(i) = -24*i + 1491. What are the prime factors of u(-42)?"
+}
+],
+"reward_model": {
+"ground_truth": "3, 7, 17"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors_composed",
+"category": "numbers__list_prime_factors_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is 535.04657 rounded to the nearest 10?"
+}
+],
+"reward_model": {
+"ground_truth": "540"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number",
+"category": "numbers__round_number"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose 5*k - 3*t = -69, -3*k + 4*t = k + 60. Let s(a) = a**3 + 15*a**2 - 3*a - 22. What is the tens digit of s(k)?"
+}
+],
+"reward_model": {
+"ground_truth": "4"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value_composed",
+"category": "numbers__place_value_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Does 9 divide 13018027?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor",
+"category": "numbers__is_factor"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let g(t) = 3*t**2 - 6*t + 12. Let a(i) = 2*i + 21. Let r be a(-7). Is 17 a factor of g(r)?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor_composed",
+"category": "numbers__is_factor_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate the least common multiple of 2549785 and 5523."
+}
+],
+"reward_model": {
+"ground_truth": "7649355"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm",
+"category": "numbers__lcm"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose -a + 2*t + 132 = -95, -4*t = -16. Let o = -125 - -505. Let d = o - a. What is the remainder when d is divided by 37?"
+}
+],
+"reward_model": {
+"ground_truth": "34"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder_composed",
+"category": "numbers__div_remainder_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let c = -4471 + 8687. Let p = c - 1263. Is p a prime number?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime_composed",
+"category": "numbers__is_prime_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate the greatest common divisor of 6142997 and 18914."
+}
+],
+"reward_model": {
+"ground_truth": "1351"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd",
+"category": "numbers__gcd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose -2649 = -2*f + 5*h, 7696 = 4*f - 2*h + 2406. List the prime factors of f."
+}
+],
+"reward_model": {
+"ground_truth": "2, 661"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors_composed",
+"category": "numbers__list_prime_factors_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is (17 - 0) + 3053 + -3109?"
+}
+],
+"reward_model": {
+"ground_truth": "-39"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_sub_multiple",
+"category": "arithmetic__add_sub_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the hundreds digit of 52999099?"
+}
+],
+"reward_model": {
+"ground_truth": "0"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value",
+"category": "numbers__place_value"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose 3*j - 38666 = 5*f, 5*j = 3*j - f + 25799. Suppose j - 4408 = 13*r. Is r a prime number?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime_composed",
+"category": "numbers__is_prime_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Simplify (3*((sqrt(13) + sqrt(39)/sqrt(3) + -5 + -4)*3 - (sqrt(143) + 5*-2*sqrt(143) + sqrt(143))/(1*sqrt(11)*-2)))**2."
+}
+],
+"reward_model": {
+"ground_truth": "-972*sqrt(13) + 7029"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__simplify_surd",
+"category": "arithmetic__simplify_surd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Is 355797679 a composite number?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime",
+"category": "numbers__is_prime"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "In base 2, what is -1011101 + 11101010110110111?"
+}
+],
+"reward_model": {
+"ground_truth": "11101010101011010"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub_in_base",
+"category": "arithmetic__add_or_sub_in_base"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let k = 3067/1848 - 171/56. Calculate the common denominator of (-46)/(-66) + (-8)/44 and k."
+}
+],
+"reward_model": {
+"ground_truth": "33"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm_composed",
+"category": "numbers__lcm_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What are the prime factors of 54346636?"
+}
+],
+"reward_model": {
+"ground_truth": "2, 37, 367207"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors",
+"category": "numbers__list_prime_factors"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "(-6)/((-13)/(78/(-5))*-6)*(-80)/18"
+}
+],
+"reward_model": {
+"ground_truth": "-16/3"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul_div_multiple",
+"category": "arithmetic__mul_div_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let f(b) = -166*b**3 + 11*b**2 - b - 3. Is 12 a factor of f(-2)?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor_composed",
+"category": "numbers__is_factor_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose 16 = 4*b - 4*h, 2*b - 3*h + 2*h = 8. Suppose -3*u + 4*w - 1034 = 145, 4*u = -b*w - 1572. Is -1 - (u - (-1 + 2)) - 2 a prime number?"
+}
+],
+"reward_model": {
+"ground_truth": "False"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime_composed",
+"category": "numbers__is_prime_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the remainder when 6617411 is divided by 1342?"
+}
+],
+"reward_model": {
+"ground_truth": "9"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder",
+"category": "numbers__div_remainder"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "List the prime factors of 34904401."
+}
+],
+"reward_model": {
+"ground_truth": "7, 199, 25057"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__list_prime_factors",
+"category": "numbers__list_prime_factors"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "(340/(-2890))/(4/((-272)/108))"
+}
+],
+"reward_model": {
+"ground_truth": "2/27"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul_div_multiple",
+"category": "arithmetic__mul_div_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is 92758216 to the power of 1/2, to the nearest integer?"
+}
+],
+"reward_model": {
+"ground_truth": "9631"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__nearest_integer_root",
+"category": "arithmetic__nearest_integer_root"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Suppose 201*o - 149*o = 7935 - 1747. What is the remainder when o is divided by 14?"
+}
+],
+"reward_model": {
+"ground_truth": "7"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder_composed",
+"category": "numbers__div_remainder_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the ten thousands digit of 56582182?"
+}
+],
+"reward_model": {
+"ground_truth": "8"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value",
+"category": "numbers__place_value"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate the remainder when 12099 is divided by 11959."
+}
+],
+"reward_model": {
+"ground_truth": "140"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder",
+"category": "numbers__div_remainder"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the millions digit of 95259091?"
+}
+],
+"reward_model": {
+"ground_truth": "5"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value",
+"category": "numbers__place_value"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let c = 275 - 123. Let y = c + -152.5. What is y rounded to 0 dps?"
+}
+],
+"reward_model": {
+"ground_truth": "-1"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number_composed",
+"category": "numbers__round_number_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate ((-141)/(-376))/((-75)/7400)."
+}
+],
+"reward_model": {
+"ground_truth": "-37"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mixed",
+"category": "arithmetic__mixed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the common denominator of -15/33544 and -44/79667?"
+}
+],
+"reward_model": {
+"ground_truth": "637336"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm",
+"category": "numbers__lcm"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Round 0.031751298 to five dps."
+}
+],
+"reward_model": {
+"ground_truth": "0.03175"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number",
+"category": "numbers__round_number"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the value of (376/(-12))/47*6?"
+}
+],
+"reward_model": {
+"ground_truth": "-4"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul_div_multiple",
+"category": "arithmetic__mul_div_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "-0.5 times 1797379"
+}
+],
+"reward_model": {
+"ground_truth": "-898689.5"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul",
+"category": "arithmetic__mul"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the highest common factor of 1988 and 6615780?"
+}
+],
+"reward_model": {
+"ground_truth": "284"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd",
+"category": "numbers__gcd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let r be (-9)/2*(-8)/(-6)*-2. Suppose -2*x + r = -3*x - 4*b, x - 5*b - 24 = 0. Suppose -x*a = -5*l - 21 - 226, 6 = -2*l. What is the units digit of a?"
+}
+],
+"reward_model": {
+"ground_truth": "8"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__place_value_composed",
+"category": "numbers__place_value_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the square root of 85593556 to the nearest integer?"
+}
+],
+"reward_model": {
+"ground_truth": "9252"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__nearest_integer_root",
+"category": "arithmetic__nearest_integer_root"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let n = 758 + -798. Let r be (-2 + 4)/((-2)/2141). Let s = r - -38569/18. Find the common denominator of s and n."
+}
+],
+"reward_model": {
+"ground_truth": "18"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm_composed",
+"category": "numbers__lcm_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Is 23269218 a multiple of 147?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_factor",
+"category": "numbers__is_factor"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate the remainder when 435658 is divided by 132."
+}
+],
+"reward_model": {
+"ground_truth": "58"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__div_remainder",
+"category": "numbers__div_remainder"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Let d(l) = -387*l + 5. Let r = -89 - -35. Let t = r + 50. Is d(t) prime?"
+}
+],
+"reward_model": {
+"ground_truth": "True"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__is_prime_composed",
+"category": "numbers__is_prime_composed"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the highest common factor of 5910 and 8237358?"
+}
+],
+"reward_model": {
+"ground_truth": "1182"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__gcd",
+"category": "numbers__gcd"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is -21.8 times 48112?"
+}
+],
+"reward_model": {
+"ground_truth": "-1048841.6"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul",
+"category": "arithmetic__mul"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "In base 13, what is 2b - -b67bb?"
+}
+],
+"reward_model": {
+"ground_truth": "b6819"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_or_sub_in_base",
+"category": "arithmetic__add_or_sub_in_base"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is 15080201 divided by 2?"
+}
+],
+"reward_model": {
+"ground_truth": "15080201/2"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__div",
+"category": "arithmetic__div"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "-19 + (-51 - (-14 - 15))"
+}
+],
+"reward_model": {
+"ground_truth": "-41"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__add_sub_multiple",
+"category": "arithmetic__add_sub_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "What is the lowest common multiple of 1035462 and 163494?"
+}
+],
+"reward_model": {
+"ground_truth": "3106386"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__lcm",
+"category": "numbers__lcm"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Calculate (-147)/(-63)*3/(-3)*9."
+}
+],
+"reward_model": {
+"ground_truth": "-21"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:arithmetic__mul_div_multiple",
+"category": "arithmetic__mul_div_multiple"
+},
+{
+"messages": [
+{
+"role": "system",
+"content": "You are a Mathematical Problem Solving Master. Your task is to solve mathematical problems accurately by integrating natural language reasoning with Python code"
+},
+{
+"role": "user",
+"content": "Round 0.00073765171 to four decimal places."
+}
+],
+"reward_model": {
+"ground_truth": "0.0007"
+},
+"extra_info": {
+"tools_kwargs": {
+"python_tool": {
+"create_kwargs": {
+"identity": {}
+}
+}
+},
+"need_tools_kwargs": true
+},
+"data_source": "dmmath:numbers__round_number",
+"category": "numbers__round_number"
+}
+]

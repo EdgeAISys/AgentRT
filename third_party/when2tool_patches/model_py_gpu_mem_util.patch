@@ -1,0 +1,26 @@
+diff --git a/src/model.py b/src/model.py
+index 074a3ae..0437c0d 100644
+--- a/src/model.py
++++ b/src/model.py
+@@ -209,12 +209,20 @@ class VLLMAgentBackend:
+         if top_k is not None:
+             self.generation_config.top_k = int(top_k)
+ 
+-        self.llm = LLM(
++        # Spark/unified-memory adaptation: vLLM's default gpu_memory_utilization
++        # (0.9) would reserve ~108 GB of the shared 120 GB pool on a DGX Spark and
++        # evict co-resident services. Bound it (and the batch) through env vars.
++        import os as _os
++        llm_kwargs = dict(
+             model=model_path,
+             tensor_parallel_size=tensor_parallel_size,
+             max_model_len=max_model_len,
+             dtype=dtype,
++            gpu_memory_utilization=float(_os.environ.get("W2T_GPU_MEM_UTIL", "0.9")),
+         )
++        if _os.environ.get("W2T_MAX_NUM_SEQS"):
++            llm_kwargs["max_num_seqs"] = int(_os.environ["W2T_MAX_NUM_SEQS"])
++        self.llm = LLM(**llm_kwargs)
+ 
+     def _sampling_params(self):
+         kw = {"n": 1, "max_tokens": self.max_new_tokens}

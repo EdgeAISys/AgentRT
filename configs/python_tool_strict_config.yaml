@@ -1,0 +1,18 @@
+tools:
+  - class_name: "tools.python_tool.PythonTool"
+    config:
+      type: "native"
+    tool_schema:
+      type: "function"
+      function:
+        name: "python_tool"
+        strict: true
+        description: "Execute Python code. Arguments must be a JSON object with a single required string field named code. The code must print every value that should be visible in stdout."
+        parameters:
+          type: "object"
+          additionalProperties: false
+          properties:
+            code:
+              type: "string"
+              description: "Valid Python code that includes print(...) for the final observed value. Do not use interactive input."
+          required: ["code"]

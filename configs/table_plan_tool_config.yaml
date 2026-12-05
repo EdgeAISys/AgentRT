@@ -1,0 +1,62 @@
+# Chain-of-Table-style typed planning baseline (Wang et al., ICLR 2024).
+#
+# The model plans one atomic, typed table operation per call and the runtime
+# executes it. Unlike agentrt-table-adapter the *model* constructs the plan;
+# unlike table-tool (a free-form JSON string) the arguments are a structured
+# schema, so vLLM can constrain decoding to it (tool_choice = this function).
+# The executor is the same typed sidecar (edgepte.runtime.table_adapter), so
+# the only difference from AgentRT's runtime-owned path is who builds the plan.
+tools:
+  - class_name: "tools.table_query_tool.TableQueryTool"
+    config:
+      type: "native"
+      stdout_max_chars: 512
+      stdout_max_lines: 20
+      truncation_mode: "head_tail"
+    tool_schema:
+      type: "function"
+      function:
+        name: "table_plan"
+        description: "Execute one atomic typed operation over the table attached to this task and return its result. Plan the operation that answers the question; chain further calls only if a single operation is not enough."
+        parameters:
+          type: "object"
+          properties:
+            operation:
+              type: "string"
+              enum: ["sum", "count", "weighted_average", "group_top", "group_spread", "topk_lookup", "restock_cost"]
+              description: "Atomic operation to run."
+            filters:
+              type: "array"
+              description: "Row filters applied before the operation (AND of all filters)."
+              items:
+                type: "object"
+                properties:
+                  field: {type: "string"}
+                  op: {type: "string", enum: ["==", "!=", ">", ">=", "<", "<="]}
+                  value: {type: ["string", "number"]}
+                required: ["field", "op", "value"]
+            metric:
+              type: "string"
+              description: "Column or derived metric (revenue, available, restock_cost) for sum / group_top / group_spread / topk_lookup."
+            group_by:
+              type: "string"
+              description: "Grouping column for group_top / group_spread."
+            numerator:
+              type: "string"
+              description: "Numerator metric for weighted_average."
+            denominator:
+              type: "string"
+              description: "Denominator metric for weighted_average."
+            round:
+              type: "integer"
+              description: "Decimal places for weighted_average (default 2)."
+            lookup:
+              type: "string"
+              description: "Column to return for topk_lookup."
+            k:
+              type: "integer"
+              description: "Rank to return for topk_lookup (1 = top)."
+            warehouse:
+              type: "string"
+              description: "Warehouse filter for restock_cost."
+          required: ["operation"]

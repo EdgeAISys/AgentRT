@@ -1,469 +1,302 @@
-# Tool-Integrated Reasoning Framework
+# AgentRT: code release
 
-A unified inference framework for large language models with tool-integrated reasoning, supporting high concurrency and custom tools.
+This repository holds the code of the paper "AgentRT: A Runtime Control Plane for Tool
+Exposure and Execution in LLM Agent Serving". It contains:
 
-This framework provides a clean, modular implementation for tool-using agent inference, including three built-in tools (Search, Visit, Python) and reward calculation capabilities.
+- the AgentRT runtime (`edgepte/`), including both frozen parsers and the admission gate;
+- the gate weights (`configs/edgepte_tool_gate_math500_n200.json`);
+- the evaluator and serving client it runs on (`evaluator/`, `core/`, `reward/`, `tools/`,
+  `utils/`, `schemas/`, `services/`);
+- the baseline arms and all system prompts (`scripts/build_policy_variants.py`,
+  `edgepte/baselines/`);
+- the workload generators and the paraphrase banks (`scripts/build_*.py`,
+  `scripts/paraphrase_bank*.py`) and the generated workloads (`data/`);
+- the run scripts and the GPU energy sampling (`scripts/run_policy_variants_5090.sh`,
+  `scripts/profile_hardware_5090.sh`, `scripts/summarize_hardware_profiles.py`);
+- the evaluation and analysis scripts (`scripts/analyze_*.py`, `scripts/make_*.py`,
+  `analysis/`);
+- the When2Tool integration (`third_party/when2tool_patches/`).
 
-## Features
+The per-request result logs are distributed separately (see "Result logs").
 
-- **Unified Framework**: Support for multiple tools in a single inference pipeline
-- **High Concurrency**: Efficient batch evaluation with configurable concurrency control
-- **Custom Tools**: Easy integration of custom tools through YAML configuration
-- **Multi-turn Conversations**: Support for complex multi-turn tool-using interactions
-- **Flexible Evaluation**: Configurable reward calculation and evaluation metrics
+Repository: https://github.com/EdgeAISys/AgentRT. Licence: MIT for the files written for
+AgentRT (`LICENSE`). `NOTICE.md` states which files this licence does not cover, and
+`UPSTREAM_FILES.txt` lists the files of the base framework.
 
-## Structure
+## Layout
+
+| Path | Content |
+|---|---|
+| `edgepte/policies/tool_synthesizer.py` | Exact-computation parser (frozen) |
+| `edgepte/runtime/file_log_adapter.py` | File/log parser (frozen) |
+| `edgepte/policies/tool_gate.py` | Admission gate (frozen) |
+| `edgepte/runtime/` | Trajectory budget, payload repair (linter), output guard |
+| `edgepte/baselines/` | Baseline helpers (router, self-debugging) |
+| `evaluator/`, `core/`, `reward/`, `tools/`, `utils/`, `schemas/`, `services/` | Base inference framework (see "Provenance") |
+| `configs/` | Gate weights and tool configurations |
+| `data/` | Workloads, paraphrase banks, census corpora |
+| `scripts/` | Workload builders, run scripts, energy sampling, analysis |
+| `analysis/` | Printers for the LaTeX rows of the tables, computed from the logs or the analysis JSON files |
+| `third_party/when2tool_patches/` | Patched files for the When2Tool benchmark |
+| `docker/` | Python sandbox image |
+| `tests/` | Unit tests |
+| `result_analysis/`, `examples/` | From the base framework |
+
+Some file and variable names still use `edgepte`, an earlier name of AgentRT.
+
+## Provenance of the base framework
+
+AgentRT is built on the inference framework at
+https://github.com/sqs-ustc/tool-reasoning-framework-PTE, commit `355ebc9`. That
+commit has 47 files and no licence file. Four of its files are modified here:
+
+- `evaluator/base_evaluator.py`
+- `reward/reward_calculator.py`
+- `tools/__init__.py`
+- `tools/python_tool.py`
+
+`README.md` is replaced by this file. The other 42 upstream files are unchanged. They are:
+`STRUCTURE.md`, the five files under `configs/` other than the gate and AgentRT configs
+(`example_tool_config.yaml`, `python_tool_config.yaml`,
+`search_visit_python_tool_config.yaml`, `search_visit_tool_config.yaml`,
+`search_visit_tool_config_nosummary.yaml`), `core/__init__.py`, `core/rollout_trace.py`,
+`data/aime24.json`, `data/aime25.json`, `data/math500.json`, `data/simpleqa.json`,
+`data/webinstruct.json`, `evaluator/__init__.py`, `evaluator/base_interaction.py`,
+`examples/example_usage.py`, `requirements.txt`, the five files under `result_analysis/`,
+`reward/__init__.py`, `reward/base_reward_calculator.py`, `schemas/__init__.py`,
+`schemas/tool_schemas.py`, `scripts/run_python_evaluation.sh`,
+`scripts/run_search_visit_evaluation.sh`, `scripts/run_search_visit_python_evaluation.sh`,
+`scripts/run_stress_test_nosummary.sh`, `services/__init__.py`,
+`services/fastapi_serper_jina.py`, `tools/base_tool.py`, `tools/search_tool.py`,
+`tools/search_tool_nosummary.py`, `tools/visit_tool.py`, `tools/visit_tool_nosummary.py`,
+`utils/__init__.py`, `utils/class_loader.py`, `utils/format_time.py`,
+`utils/run_evaluation.py`, `utils/tool_loader.py`. Every other file was written for
+AgentRT.
+
+## Frozen files
+
+Both parsers were frozen on 11 September 2026, before the held-out templates were written.
+The files below are byte-identical to the versions used in the runs of the paper. Three earlier
+experiments used the parsers as they were before the freeze: the Qwen2.5-1.5B run of the original
+submission, the file/log run with generator wording, and the sweep of 1, 4 and 8 concurrent
+requests. Supplementary Table S10 of the paper marks them.
+
+| File | SHA-256 |
+|---|---|
+| `edgepte/policies/tool_synthesizer.py` | `5bacdd11784425824a00ae153500703eb99d9b2eb084d0a5e1095cd41153132f` |
+| `edgepte/runtime/file_log_adapter.py` | `2454e261c98ba67ef6820c8bb4eca5a06bc5b63f5f90c41f6fc09b2ea26b8c4f` |
+| `edgepte/policies/tool_gate.py` | `205569f6b1d80bddd9d536909147eddd8eba0dc76d47eaa8344b02b11e295952` |
+| `configs/edgepte_tool_gate_math500_n200.json` | `72b893473b342e475a986033771308059d38f869137ac97ad3f65b6907dfb396` |
+
+Check with `shasum -a 256 <file>` (macOS) or `sha256sum <file>` (Linux).
+
+## Requirements
+
+Serving, as stated in the experimental setup of the paper:
+
+- one NVIDIA GB10 (DGX Spark) with 128 GB unified memory per board; two boards were used;
+- vLLM in the container `nvcr.io/nvidia/vllm:26.08-py3`, bfloat16, prefix caching,
+  chunked prefill and CUDA graphs on;
+- greedy decoding (temperature 0), 32 concurrent requests, 4,096-token context,
+  768-token per-turn generation cap, at most 5 assistant turns;
+- primary model Qwen2.5-7B-Instruct; other served models Llama-3.1-8B-Instruct, Qwen3-8B,
+  Mistral-7B-Instruct-v0.3, Qwen2.5-32B-Instruct, Qwen3.8-27B (2,048-token cap and
+  8,192-token context), Qwen2.5-1.5B-Instruct; Qwen3-4B-Instruct-2507 for When2Tool;
+- GPU power from `nvidia-smi`, sampled at 1 Hz over each variant run.
+
+The serving settings of every model are in `scripts/r1_chain_lib.sh` (`set_profile`).
+Model weights are expected under `~/models/<model name>`.
+
+### Analysis environment
+
+The analysis scripts were run with Python 3.12.13, numpy 2.5.2, pandas 3.0.5 and
+transformers 5.16.1 (tokenizers 0.23.2) from `requirements.txt`, plus packages that
+`requirements.txt` does not list: sympy 1.14.0 (`scripts/rescore_exact_match.py`,
+`scripts/verify_agentrt_*.py`) and scikit-learn (only `scripts/train_tool_utility_predictor.py`,
+which refits the gate weights). `scripts/verify_agentrt_math_full.py` uses math-verify if it
+is installed. The figures were made with matplotlib 3.9.4 under Python 3.9; matplotlib is
+listed in `requirements.txt`. Two scripts load the Qwen2.5-7B-Instruct tokenizer from
+`~/models/Qwen2.5-7B-Instruct` to count decoded tokens; transformers runs without PyTorch
+for this.
+
+## Result logs
+
+The per-request logs of every run reported in the paper are in
+`agentrt-r1-result-logs.tar.gz`, an asset of the release `r1`:
+https://github.com/EdgeAISys/AgentRT/releases/tag/r1
+
+Its SHA-256 is `429045da78146a84cee8ae6bb8fda790351e7d9fdb2a4c6b1e14721f3830f2fa`. Extract
+the archive at the repository root, so that the run directories are under `results/`:
 
 ```
-tool-reasoning-framework/
-├── tools/                    # Tool implementations
-│   ├── __init__.py
-│   ├── base_tool.py          # Base class for all tools
-│   ├── search_tool.py        # GoogleSearchTool - web search
-│   ├── visit_tool.py         # VisitTool - webpage visiting
-│   └── python_tool.py        # PythonTool - code execution
-├── reward/                   # Reward calculation
-│   ├── __init__.py
-│   ├── base_reward_calculator.py
-│   └── reward_calculator.py  # LLM-based semantic reward
-├── evaluator/                # Evaluation pipeline
-│   ├── __init__.py
-│   ├── base_evaluator.py     # Main evaluation orchestrator
-│   └── base_interaction.py   # Interaction management
-├── utils/                    # Utility functions
-│   ├── __init__.py
-│   ├── run_evaluation.py     # Command-line evaluation script
-│   ├── tool_loader.py        # Tool loading from YAML
-│   ├── class_loader.py       # Dynamic class loading
-│   └── format_time.py        # Time utilities
-├── schemas/                  # Schema definitions
-│   ├── __init__.py
-│   └── tool_schemas.py      # OpenAI function tool schemas
-├── core/                     # Core utilities
-│   ├── __init__.py
-│   └── rollout_trace.py     # Rollout tracing decorator
-├── configs/                  # Tool configurations
-│   ├── search_visit_tool_config.yaml
-│   ├── python_tool_config.yaml
-│   └── search_visit_python_tool_config.yaml
-├── scripts/                  # Evaluation scripts
-│   ├── run_search_visit_evaluation.sh
-│   ├── run_python_evaluation.sh
-│   └── run_search_visit_python_evaluation.sh
-├── examples/                 # Usage examples
-│   └── example_usage.py
-├── data/                     # Evaluation datasets
-│   ├── simpleqa.json
-│   ├── aime25.json
-│   ├── aime24.json
-│   ├── math500.json
-│   └── webinstruct.json
-├── result_analysis/          # Result analysis tools
-│   ├── calculate_pte.py     # PTE cost analysis
-│   ├── analyze_timing.py     # Timing correlation analysis
-│   └── README.md
-├── requirements.txt
-└── README.md
+results/smoke_<workload>_<variant>_n<N>_<prefix>-<variant>-n<N>_n<N>/<model>/eval_results_<timestamp>.jsonl
+results/policy_variants/<prefix>_<workload>_n<N>_combined.tsv
+results/policy_variants/<prefix>_hardware_energy_n<N>.csv
+results/census/, results/when2tool_e1_spark2/
+results/MANIFEST.csv, results/COVERAGE.md
 ```
 
-## Tools
+`results/MANIFEST.csv` lists every file with its size, its SHA-256 and the tables, figures and
+sections of the paper that use it. `results/COVERAGE.md` gives the same link per item of the
+paper. The archive also holds the runs that the analysis scripts read although the paper reports
+no number from them; the manifest marks them.
 
-### 1. Search Tool (GoogleSearchTool)
-Performs web searches using Google Search API (via Serper API).
+In the logs, the home-directory prefix of the board account in tool tracebacks was replaced
+by `/home/user`. Nothing else in the logs was changed.
 
-**Features:**
-- Supports single or multiple queries
-- Filters out HuggingFace datasets/spaces
-- Returns formatted search results with titles, links, and snippets
+`scripts/_run_paths.py` resolves each run from its prefix, variant and draw and stops if
+the match is not unique. All analysis scripts read `results/` and `data/` only and write
+to `analysis_output/` (set `AGENTRT_ANALYSIS_OUT` to change it).
 
-### 2. Visit Tool (VisitTool)
-Visits web pages and extracts relevant information based on user goals.
+## Recomputing the tables and figures
 
-**Features:**
-- Fetches webpage content via proxy
-- Uses LLM to extract relevant information
-- Blocks HuggingFace dataset/space URLs
-- Returns structured information (evidence, summary)
+Run the first three commands once, in this order. They write
+`analysis_output/main_tables.json`, `text_numbers.json` and `late_numbers.json`, which
+the other commands read.
 
-### 3. Python Tool (PythonTool)
-Executes Python code in a sandboxed environment.
-
-**Features:**
-- Executes Python code remotely via sandbox_fusion
-- Returns stdout and stderr
-- Supports timeout detection
-- Maintains execution history
-
-## Reward Calculation
-
-The reward calculator (`GoogleandPythonRewardCalculator`) uses LLM-based semantic matching to evaluate the correctness of model outputs against ground truth answers.
-
-**Features:**
-- Extracts answers from model output using `<ANSWER>` tags
-- Uses LLM to judge semantic correctness
-- Returns a score between 0 and 1
-
-## Installation
-
-```bash
-pip install -r requirements.txt
+```
+python scripts/make_r1_tables.py --wording held-out     # also writes the generator rows
+python scripts/make_r1_text_numbers.py
+python scripts/make_r1_late_numbers.py
 ```
 
-All dependencies including `sandbox_fusion` are included in `requirements.txt`.
+`make_r1_text_numbers.py` can also compare sentences of the manuscript with the recomputed
+values if the LaTeX source of the manuscript is given in `AGENTRT_MANUSCRIPT_TEX`. Without
+it the comparison is skipped; the tables do not need it.
 
-## Environment Variables
+The printers in `analysis/` read the JSON files above or the logs directly. Each computes at
+full precision and rounds once, half up, as the manuscript does.
 
-Set the following environment variables:
+"Prefixes" are the run prefixes the table reads. `r1-` runs use the generator wording,
+`r1p-` and `r1prep-` the held-out wording, `r1l-` the model-written wording, and
+`-s<draw>` is appended per draw. The selection rule for the Qwen2.5-7B mixed workload is
+in the docstring of `scripts/make_r1_tables.py`.
 
-```bash
-# OpenAI API (for LLM calls)
-export OPENAI_API_KEY="your-api-key"
-export OPENAI_BASE_URL="http://your-api-url/v1"
-export OPENAI_MODEL="gpt-oss"
+| Item | Command | Prefixes read |
+|---|---|---|
+| Table 1 (exposure quadrants) | `python analysis/render_tables.py --table quadrants` | held-out never-expose and ReAct runs of `make_r1_tables.py` (`r1p-7b`, `r1prep-7b`) |
+| Table 2 (primary workload) | `python scripts/make_r1_tables.py --wording held-out` (rows also in `analysis_output/rows_held-out_latex.txt`) | `r1p-7b`, `r1prep-7b`, `r1p-sjson-unforced`, `r1p-7b-direct`, `r1prep-notmpl`, `r1p-notmpl`, `r1p-pf`, `r1p-pf-sjson-unforced` |
+| Table 3 (attribution) | `python analysis/render_tables.py --table attribution` | as Tables 2 and 5, plus `r1-ablate-direct`, `r1p-ablate-direct` (variant `edgepte-learned-gate`) |
+| Table 4 (parser coverage) | `python analysis/render_tables.py --table coverage`; `python scripts/check_synth_paraphrase.py --bank llm`; `python scripts/check_filelog_paraphrase.py --bank generator\|dev\|heldout\|llm` | none (reads `data/` only) |
+| Table 5 (generator wording) | `python scripts/make_r1_tables.py --wording generator` | `r1-7b`, `r1rep-7b`, `r1-sjson-unforced`, `r1-7b-direct`, `r1-notmpl`, `r1-pf`, `r1-pf-sjson-unforced` |
+| Table 6 (external benchmarks) | `python scripts/make_external_table.py` (writes `analysis_output/tables_external.tex` and `external_e2e_summary.json`) | `ext-dmmath-7b*`, `ext-tabmwp-7b*` (incl. `-sjson-unforced`, `-direct`, `-filelog`) |
+| Table 7 (served models) | Qwen2.5-7B block: `python analysis/render_tables.py --table families7b`; the five other models: `python analysis/families_other_models.py` | `r1-7b*`, `r1-7b-relay`, `r1-7b-preexec`; for each of `llama31-8b`, `qwen3-8b`, `mistral-7b`, `qwen25-32b`, `qwen38-27b`: `<m>`, `<m>-sjson-unforced`, `<m>-direct`, `<m>-preexec`, `<m>-notmpl`; `r1-mistral-7b` (Self-Debugging rerun) |
+| Table 8 (admission headroom) | `python scripts/make_headroom_table.py` (four rows) and `python analysis/render_tables.py --table headroom` (Qwen2.5-7B, Mistral-7B-v0.3) | as Table 7 |
+| Table 9 (ablation of the execution constraints) | `python analysis/render_tables.py --table ablation` | `r1-ablate-direct`, `r1p-ablate-direct`, `r1-7b-direct`, `r1p-7b-direct` |
+| Figure 1 | Diagram, no data | none |
+| Figures 2, 3, 4 and S1 | `python scripts/make_main_figures.py --r1` (writes `analysis_output/figures/`) | as Tables 2 and 5; model-written `r1l-*`; cap sweep `maxtok-{256,512,768}-qwen25-7b`, `maxtok-{256,512,768}-direct` |
+| Table S1 (gate weights) | `configs/edgepte_tool_gate_math500_n200.json` (fitted by `scripts/train_tool_utility_predictor.py` on the labels of `scripts/build_tool_utility_labels.py`) | none |
+| Tables S2, S3 (coverage census) | `python scripts/make_census_table.py` prints the tables from `results/census/`. `python scripts/coverage_census.py ...` recomputes `results/census/`; the ShareGPT, OASST1 and ToolQA rows need the census files rebuilt first (see "Third-party data") | `results/census/{own,external}/summary.json` |
+| Table S4 (When2Tool) | `python scripts/analyze_when2tool_gate.py` (runs: `scripts/run_e1_when2tool.sh`) | `results/when2tool_e1_spark2/` |
+| Table S5 (cost by route) | `python analysis/route_costs_table.py` | `r1p-7b-direct`, draws 1 to 5 |
+| Table S6 (constraint sweep) | `python analysis/constraints_table.py` | `r1-notmpl`, `r1-notmpl-tr128`, `r1-notmpl-tr2048`, `r1-notmpl-troff`, `r1-notmpl-b2`, `r1-notmpl-b3`, `r1-notmpl-b5`, draws 1 to 3 |
+| Table S7 (repeat runs) | `python analysis/render_tables.py --table repeat` | first and repeat runs of `make_r1_tables.py` (`r1-*` vs `r1rep-*`, `r1p-*` vs `r1prep-*`) |
+| Table S8 (load sweep) and the September sweep of 1, 4 and 8 concurrent requests | `python analysis/load_table.py` | `r1load-c{16,32,64,128}`, `r1load-c<c>-sjson-unforced`, `r1load-c<c>-direct` (draw 1, `scripts/chain_r1_spark2.sh`); `serving-gb10-7b-c{1,4,8}` |
+| Table S9 (DeepMind Mathematics, computation modules) | `python analysis/dmmathc_table.py` | `r1x-dmmathc-7b`, `r1x-dmmathc-7b-sjson-unforced`, `r1x-dmmathc-7b-pf-sjson-unforced`, `r1x-dmmathc-7b-direct` |
+| Table S10 (configuration) | `python analysis/config_table.py` (date, requests, parser version and generation cap from the logs; context window and answer path from the experiment design) | all |
+| Tables S11, S12 (exact match) | `python scripts/rescore_exact_match.py`, then `python analysis/exact_tables.py` | all runs of Tables 2, 5, 6, 7 |
+| Table S13 (precision and recall of exposure) | `python scripts/rescore_exact_match.py`, then `python analysis/gatepr_table.py` | as Tables 2 and 5; `ext-dmmath-7b*`, `ext-tabmwp-7b*`, `r1x-dmmathc-7b*` |
 
-# Search Tool Service
-export SERPER_SERVICE_URL="http://your-search-service-url/serper"  # Your search service URL (FastAPI/Flask)
+### Known gaps
 
-# Visit Tool Service
-export JINA_SERVICE_URL="http://your-jina-service-url/jina"  # Your Jina service URL (FastAPI/Flask)
-export VISIT_SUMMARY_API_KEY="your-api-key"  # API key for summary extraction model
-export VISIT_SUMMARY_API_URL="http://your-api-url/v1"  # API URL for summary extraction
-export VISIT_SUMMARY_MODEL="gpt-oss"  # Model name for summary extraction
+- Table S10: the date and the generation cap of the When2Tool run are not recorded in its
+  logs, and no log records the context window; `config_table.py` prints "not in logs" there.
+- Tables S2, S3: the census can be printed from `results/census/`; recomputing the ShareGPT,
+  OASST1 and ToolQA rows needs the rebuild described under "Third-party data".
+- Table 8: `scripts/make_headroom_table.py` also prints rows for Qwen2.5-7B and
+  Mistral-7B-v0.3 from the runs of the original submission. The paper uses the rows of
+  `analysis/render_tables.py --table headroom` for these two models.
+- Tables 2 and 5: the row files of `scripts/make_r1_tables.py` also list the two arms of the
+  matched-instruction control. The paper reports this control in the text of Section 3.1 with
+  the generator wording; with the held-out wording only two draws exist.
 
-# Python Tool Service
-export PYTHON_SERVICE_URL="http://your-python-service-url"  # Your Python execution service URL (FastAPI/Flask)
+## Rerunning an experiment
 
-# Stress Test Tools (No Summary)
-export SEARCH_SERVICE_URL="http://your-search-service-url/serper_nosummary"  # Search service (no summary)
-export JINA_SERVICE_URL="http://your-jina-service-url/jina_nosummary"  # Jina service (no summary)
+1. Start vLLM on the board: `source scripts/spark_env.sh` and
+   `bash scripts/start_vllm_spark.sh` (or `set_profile <name>` from
+   `scripts/r1_chain_lib.sh`).
+2. Run one arm on one workload:
+
+   ```
+   PTE_DATASET=data/e2p_mixed_n200_r0p30_s1.json PTE_SAMPLE_N=200 \
+   PTE_RESULT_PREFIX=r1p-7b-direct-s1 PTE_VARIANTS=edgepte-learned-runtime-soft-truncate \
+   AGENTRT_TEMPLATE_PREEXEC=1 AGENTRT_PREEXEC_DIRECT_ANSWER=1 EDGEPTE_PROFILE_PER_VARIANT=1 \
+   bash scripts/run_policy_variants_5090.sh
+   ```
+
+   `run_policy_variants_5090.sh` renders the prompts of the arm with
+   `scripts/build_policy_variants.py`, runs the evaluator, and samples GPU power with
+   `scripts/profile_hardware_5090.sh`. `scripts/summarize_hardware_profiles.py` turns the
+   power samples into the energy CSV. The `_5090` suffix is historical; the same scripts
+   run on GB10.
+3. The full relay chains of the paper are `scripts/chain_r1_spark1.sh` and
+   `scripts/chain_r1_spark2.sh`, with top-ups in `scripts/chain_r1_topup_spark*.sh`. They
+   list every prefix, variant and environment switch. Earlier runs that the paper still
+   uses are started by `scripts/run_external_e2e_spark.sh`,
+   `scripts/run_family_replication_spark.sh`, `scripts/run_preexec_variants_spark.sh`,
+   `scripts/run_c2_rescue*.sh`, `scripts/run_maxtok_sweep.sh`,
+   `scripts/run_maxtok_direct_spark2.sh` and `scripts/run_1p5b_generality.sh`.
+
+Environment switches of the arms:
+
+| Arm | Variant | Switches |
+|---|---|---|
+| AgentRT | `edgepte-learned-runtime-soft-truncate` | `AGENTRT_TEMPLATE_PREEXEC=1 AGENTRT_PREEXEC_DIRECT_ANSWER=1` |
+| AgentRT without the runtime-owned route | same | `AGENTRT_TEMPLATE_SYNTH=0` |
+| AgentRT without execution constraints | `edgepte-learned-gate` | as AgentRT |
+| Frozen parser, then a baseline | baseline variant | `AGENTRT_PARSER_FRONT=1` |
+| Schema-constrained, unforced | `strict-json` | `AGENTRT_BASELINE_TOOL_CHOICE=auto` |
+
+Workloads are rebuilt with `scripts/build_mixed_workload.py` (generator wording),
+`scripts/build_paraphrased_workload.py` (held-out and model-written wording) and
+`scripts/build_external_workloads.py` (external corpora; raw files under
+`AGENTRT_EXTERNAL_RAW`). The rebuilt files should be byte-identical to those in `data/`.
+
+## Tests
+
+```
+python -m unittest discover -s tests -t .
 ```
 
-## Setting Up Tool Services
-
-Before running evaluations, you need to set up the tool services. We provide a FastAPI service for Search and Visit tools, and you can use SandboxFusion for Python execution.
-
-### 1. Search & Visit Service (FastAPI)
-
-We provide a ready-to-use FastAPI service for Search (Serper) and Visit (Jina) tools:
-
-```bash
-# Set your API keys
-export SERPER_API_KEY="your-serper-api-key"  # Get from https://serper.dev
-export JINA_API_KEY="your-jina-api-key"     # Get from https://jina.ai
-
-# Run the service (default port 5003)
-python services/fastapi_serper_jina.py
-
-# Or with custom port and workers
-export SERVICE_PORT=5003
-export SERVICE_WORKERS=4
-uvicorn services.fastapi_serper_jina:app --host 0.0.0.0 --port 5003 --workers 4
-```
-
-The service provides two endpoints:
-- `POST /serper`: Google Search via Serper API
-- `GET/POST /jina`: Webpage content extraction via Jina API
-
-**Health Check**: `GET /health` to verify the service is running.
-
-### 2. Python Execution Service (SandboxFusion)
-
-For Python code execution, we recommend using [SandboxFusion](https://github.com/bytedance/SandboxFusion) by ByteDance.
-
-**Quick Start with Docker** (recommended):
-
-```bash
-# Clone SandboxFusion
-git clone https://github.com/bytedance/SandboxFusion.git
-cd SandboxFusion
-
-# Build and run with Docker
-docker build -f ./scripts/Dockerfile.base -t code_sandbox:base .
-sed -i '1s/.*/FROM code_sandbox:base/' ./scripts/Dockerfile.server
-docker build -f ./scripts/Dockerfile.server -t code_sandbox:server .
-docker run -d --rm --privileged -p 8080:8080 code_sandbox:server make run-online
-```
-
-**Manual Installation**:
-
-```bash
-# Follow the installation guide at:
-# https://github.com/bytedance/SandboxFusion#installation
-```
-
-The service will be available at `http://localhost:8080` by default.
-
-### 3. Configure Service URLs
-
-After starting the services, update the environment variables in the evaluation scripts or set them globally:
-
-```bash
-# Search & Visit service (FastAPI)
-export SERPER_SERVICE_URL="http://localhost:5003/serper"
-export JINA_SERVICE_URL="http://localhost:5003/jina"
-
-# Python service (SandboxFusion)
-export PYTHON_SERVICE_URL="http://localhost:8080"
-```
-
-**Note**: The evaluation scripts use `localhost` by default. Modify the scripts if your services are running on different hosts or ports.
-
-## Quick Start
-
-### Using Evaluation Scripts
-
-All evaluation scripts are located in the `scripts/` directory. Each script automatically configures the required tool service URLs. Simply navigate to the repository root and run the desired script.
-
-#### 1. Search + Visit Evaluation
-
-Evaluates using Search and Visit tools on SimpleQA dataset:
-
-```bash
-cd tool-reasoning-framework
-bash scripts/run_search_visit_evaluation.sh
-```
-
-**Dataset**: `data/simpleqa.json`  
-**Output**: `./results/simpleqa_<model_name>/`  
-**Tools Used**: GoogleSearchTool, VisitTool (with summary extraction)
-
-#### 2. Python Tool Evaluation
-
-Evaluates using Python tool on AIME and Math500 datasets:
-
-```bash
-cd tool-reasoning-framework
-bash scripts/run_python_evaluation.sh
-```
-
-**Datasets**:
-- `data/aime25.json`
-- `data/aime24.json`
-- `data/math500.json`
-
-**Output**: `./results/<dataset_name>_<model_name>/` for each dataset  
-**Tools Used**: PythonTool
-
-#### 3. Search + Visit + Python Evaluation
-
-Evaluates using all three tools on WebInstruct dataset:
-
-```bash
-cd tool-reasoning-framework
-bash scripts/run_search_visit_python_evaluation.sh
-```
-
-**Dataset**: `data/webinstruct.json`  
-**Output**: `./results/webinstruct_<model_name>/`  
-**Tools Used**: GoogleSearchTool, VisitTool (with summary extraction), PythonTool
-
-#### 4. Stress Test (No Summary)
-
-High-concurrency stress testing with Search + Visit tools (no summary extraction):
-
-```bash
-cd tool-reasoning-framework
-bash scripts/run_stress_test_nosummary.sh
-```
-
-**Features:**
-- No summary extraction for faster processing
-- High concurrency support (up to 256 concurrent requests)
-- Timing logs included in results
-- Optimized for performance testing
-
-**Output**: `./results/<dataset_name>_<model_name>_timing_log/`  
-**Tools Used**: ESSearchToolNoSummary, VisitToolNoSummary
-
-### Customizing Scripts
-
-Edit the scripts in `scripts/` directory to customize:
-- API configuration (API_KEY, API_URL, API_MODEL)
-- Dataset paths
-- Output directories
-- Maximum turns and concurrency
-- Resume from previous results
-
-### Using Command-Line Interface
-
-You can also use the command-line interface directly:
-
-```bash
-python -m utils.run_evaluation \
-    --dataset-path /path/to/dataset.json \
-    --output-dir ./results \
-    --api-key "your-api-key" \
-    --api-url "http://your-api-url/v1" \
-    --api-model "gpt-oss" \
-    --reward-calculator-class "reward.reward_calculator.GoogleandPythonRewardCalculator" \
-    --tool-config ./configs/search_visit_tool_config.yaml \
-    --max-assistant-turns 10 \
-    --max-user-turns 99999 \
-    --max-concurrent 10 \
-    --verbose
-```
-
-### Programmatic Usage
-
-```python
-import asyncio
-from evaluator.base_evaluator import BaseEvaluator
-from reward.reward_calculator import GoogleandPythonRewardCalculator
-
-async def main():
-    reward_calculator = GoogleandPythonRewardCalculator()
-    
-    evaluator = BaseEvaluator(
-        api_key="your-api-key",
-        reward_calculator=reward_calculator,
-        api_url="http://your-api-url/v1",
-        api_model="gpt-oss",
-        max_assistant_turns=10,
-        max_user_turns=10,
-    )
-    
-    input_data = {
-        "messages": [{"role": "user", "content": "What is the capital of France?"}],
-        "reward_model": {"ground_truth": "Paris"},
-        "extra_info": {
-            "tools_kwargs": {
-                "google_search_tool": {"create_kwargs": {}}
-            }
-        }
-    }
-    
-    results = await evaluator.run_evaluation(
-        dataset=[input_data],
-        yaml_tool_path="configs/search_visit_tool_config.yaml",
-        output_dir="./results",
-        max_concurrent=1
-    )
-    
-    print(f"Score: {results[0]['score']}")
-
-asyncio.run(main())
-```
-
-## Tool Configuration
-
-Tools are configured via YAML files. See examples in `configs/`:
-
-```yaml
-tools:
-  - class_name: "tools.search_tool.GoogleSearchTool"
-    config:
-      type: "native"
-    tool_schema:
-      type: "function"
-      function:
-        name: "google_search_tool"
-        description: "Performs web searches..."
-        parameters:
-          type: "object"
-          properties:
-            query:
-              type: "array"
-              items:
-                type: "string"
-          required: ["query"]
-```
-
-## Result Analysis
-
-After running evaluations, you can analyze the results using scripts in `result_analysis/`:
-
-### PTE Cost Analysis
-
-Calculate PTE (Prefill-Token-Equivalent) cost metrics:
-
-```bash
-python result_analysis/calculate_pte.py \
-    --jsonl-path ./results/dataset_model/eval_results.jsonl \
-    --tokenizer-path /path/to/tokenizer \
-    --gamma 0.00329 \
-    --model-name "ModelName" \
-    --output-csv output.csv
-```
-
-### Timing Analysis
-
-Analyze timing correlations (requires timing logs from stress test):
-
-```bash
-cd tool-reasoning-framework
-python result_analysis/analyze_timing.py \
-    --input-file ./results/dataset_model_timing_log/model/eval_results.jsonl \
-    --tokenizer-path /path/to/tokenizer \
-    --gamma 0.000718 \
-    --output-image latency_correlation.png
-```
-
-**Example: Analyzing sample timing data**
-
-We provide a sample timing data file for testing:
-
-```bash
-cd tool-reasoning-framework
-python result_analysis/analyze_timing.py \
-    --input-file ./result_analysis/example_timing_data.jsonl \
-    --tokenizer-path /path/to/tokenizer \
-    --gamma 0.000718 \
-    --output-image ./result_analysis/example_latency_correlation.png \
-    --max-lines 100
-```
-
-This will generate correlation analysis plots showing the relationship between per-step latency, tokens, and PTE metrics.
-
-See `result_analysis/README.md` for detailed usage.
-
-## Key Components
-
-### BaseEvaluator
-The main evaluation class that orchestrates the inference pipeline:
-- Manages tool execution
-- Handles multi-turn conversations
-- Calculates rewards
-- Supports batch evaluation with concurrency control
-- Supports resume from previous results
-
-### BaseTool
-Base class for all tools. Each tool must implement:
-- `create()`: Create a tool instance
-- `execute()`: Execute the tool with given parameters
-- `calc_reward()`: Calculate tool-specific reward
-- `release()`: Release tool instance
-
-### BaseRewardCalculator
-Base class for reward calculation. Must implement:
-- `extract_output()`: Extract answer from model output
-- `_verify_correction()`: Verify correctness against ground truth
-
-## Output Format
-
-Evaluation results are saved in JSONL format with the following structure:
-
-```json
-{
-  "input": {...},
-  "messages": [...],
-  "extracted_output": "...",
-  "ground_truth": "...",
-  "score": 1.0,
-  "reached_max_turns": false,
-  "turn_record": {...},
-  "success": true,
-  "time_stats": {
-    "summary": {
-      "total_llm_inference_seconds": 10.5,
-      "total_tool_execution_seconds": 5.2,
-      "total_wall_time_seconds": 15.7
-    },
-    "timeline": [...]
-  },
-  "evaluation_config": {...}
-}
-```
-
-## License
-
-See LICENSE file for details.
+## Third-party data
+
+The facts below were checked on the source pages on 2026-12-04. Where a paper is named, it
+is the paper the manuscript cites for the dataset.
+
+- **MATH and MATH-500.** MATH (`hendrycks/math`) and the MATH-500 subset
+  (`openai/prm800k`) are released under the MIT licence. `data/math500.json` came with the
+  base framework. The 140 tool-negative requests of every `data/e2*_mixed_*.json` are
+  MATH-500 problems.
+- **DeepMind Mathematics v1.0** (`google-deepmind/mathematics_dataset`, Apache-2.0;
+  Saxton et al., 2019). Files: `data/ext_dmmath_*.json`, `data/ext_dmmathc_*.json`,
+  `data/external/dmmath_census_s*.json`.
+- **TabMWP** (`lupantech/PromptPG`; Lu et al., 2023). The data is released under
+  CC BY-NC-SA 4.0. The files with TabMWP content (`data/ext_tabmwp_*.json`,
+  `data/external/tabmwp_census.json`, and the TabMWP run logs) are redistributed under the
+  same licence, for non-commercial use, with attribution to the TabMWP authors.
+- **WikiTableQuestions** (`ppasupat/WikiTableQuestions`, CC BY-SA 4.0; Pasupat and Liang,
+  2015). The derived census file `data/external/wtq_census.json` is redistributed under the
+  same licence.
+- **When2Tool** (`Trustworthy-ML-Lab/when2tool`; Sun et al., 2026). The dataset card
+  `cesun/When2Tool` on Hugging Face states MIT. No When2Tool data is in this repository,
+  only the patches in `third_party/when2tool_patches/`. The run logs contain the task text.
+- **ShareGPT, OASST1 and ToolQA** (Zheng et al., 2023; Köpf et al., 2023; Zhuang et al.,
+  2023) are not redistributed. `scripts/build_external_workloads.py` recreates the census
+  samples from the public raw files, which it reads from `AGENTRT_EXTERNAL_RAW` (default
+  `~/agentrt_external_raw`):
+
+  ```
+  python scripts/build_external_workloads.py sharegpt --traffic-n 20000 --seed 1   # sharegpt_v3.json, first human turns -> data/external/sharegpt_census_n20000_s1.json
+  python scripts/build_external_workloads.py oasst1 --seed 1                       # oasst1_ready_messages.jsonl.gz, all 10,364 root prompts -> data/external/oasst1_census_n10364_s1.json
+  python scripts/build_external_workloads.py toolqa --rows 30 --seed 1             # ToolQA questions (easy, hard) and external-corpus tables -> data/external/toolqa_census_plain.json, toolqa_census_artifact_s1.json
+  ```
+
+  The ShareGPT, OASST1 and ToolQA rows of Table S2 need this rebuild before
+  `scripts/coverage_census.py` can recompute them.
+- **AIME 2024, AIME 2025, SimpleQA and WebInstruct** came with the base framework
+  (`data/aime24.json`, `data/aime25.json`, `data/simpleqa.json`, `data/webinstruct.json`).
+  AIME 2024, SimpleQA and WebInstruct are corpora of the coverage census (Table S2).
+  `data/aime25.json` is not used by any result of the paper.
+
+The synthetic exact-computation requests, the TableQA, file/log and API workloads, and
+the paraphrase banks were written for this work.

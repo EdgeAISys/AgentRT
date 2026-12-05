@@ -1,0 +1,4 @@
+FROM nvcr.io/nvidia/vllm:26.08-py3
+# When2Tool extras on top of the NVIDIA vLLM image (torch/vllm/transformers already present).
+# Build on the Spark:  docker build --network host -t agentrt/when2tool:latest -f Dockerfile.when2tool .
+RUN pip install --no-cache-dir datasets scikit-learn matplotlib

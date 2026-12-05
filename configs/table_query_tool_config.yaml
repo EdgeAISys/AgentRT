@@ -1,0 +1,20 @@
+tools:
+  - class_name: "tools.table_query_tool.TableQueryTool"
+    config:
+      type: "native"
+      stdout_max_chars: 512
+      stdout_max_lines: 20
+      truncation_mode: "head_tail"
+    tool_schema:
+      type: "function"
+      function:
+        name: "table_query_tool"
+        description: "Typed table-query sidecar. Execute a bounded JSON query over the table attached to this task. Use this instead of writing arbitrary Python for table QA."
+        parameters:
+          type: "object"
+          properties:
+            query_json:
+              type: "string"
+              description: "A JSON object string with operation, filters, metric/group fields. Supported operations include sum, count, weighted_average, group_top, group_spread, topk_lookup, and restock_cost."
+          required: ["query_json"]
+
