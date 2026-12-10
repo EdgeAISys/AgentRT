@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Print the rows of the five other served models in main Table 7 (tab:families).
+"""Print the rows of the five other served models in Supplementary Table S15 (tab:families).
 
 Every cell is computed here from the per-request result files and the energy files of the
 September runs (draws 1 to 3), plus the December Self-Debugging rerun of Mistral-7B-v0.3.

@@ -73,7 +73,7 @@ def models(J):
     out = []
     for mdl, label in FAM:
         f0, f1 = R0["families"][mdl]["rows"], R1["families"][mdl]["rows"]
-        if mdl == "mistral-7b":     # the baseline row of Table 7 is the December Self-Debugging rerun
+        if mdl == "mistral-7b":     # the baseline row of Table S15 is the December Self-Debugging rerun
             b0, b1, bname = R0["late"]["M2"][mdl]["december"]["solved"], R1["late"]["M2"][mdl]["december"]["solved"], "Self-Debugging"
         else:
             base = R0["families"][mdl]["strongest_exposing"]

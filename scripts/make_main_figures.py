@@ -224,10 +224,17 @@ def scatter_policies(ax, rows, xk, yk, offsets):
         o = offsets[r["label"]]
         dx, dy, ha = o[:3]
         lead = len(o) > 3 and o[3]
+        # r1 layout: a white box behind each label, so that the ablation arrow and the dotted
+        # reference line pass behind a label; a leader line ends at the near edge of its label.
+        r1 = LAYOUT == "r1"
+        ap = dict(arrowstyle="-", lw=0.4, color=N2, shrinkA=0.5, shrinkB=3.0) if lead else None
+        if lead and r1:
+            ap["relpos"] = {"left": (0.0, 0.5), "right": (1.0, 0.5)}.get(ha, (0.5, 0.5))
         ax.annotate(r["label"], (r[xk], r[yk]), xytext=(dx, dy), textcoords="offset points",
                     fontsize=5.9, ha=ha, va="center", zorder=4, color=INK if ours else N3,
                     fontweight="bold" if full else "normal",
-                    arrowprops=dict(arrowstyle="-", lw=0.4, color=N2, shrinkA=0.5, shrinkB=3.0) if lead else None)
+                    bbox=dict(boxstyle="square,pad=0.1", facecolor="white", edgecolor="none") if r1 else None,
+                    arrowprops=ap)
 
 
 def check_overlaps(fig, ax, name):
@@ -371,12 +378,12 @@ OFF_RESULTS = {
                   "Schema, forced": (5, 0, "left"), "PruneTIR": (-5, -5, "right"),
                   "Schema, unforced": (5, 3, "left"), "AgentRT": (7, 0, "left"), "no route": (-7, -3, "right")},
     "r1": {"Never expose": (-5, 0, "right"), "Always expose": (0, 7, "center"), "ReAct": (5, -8, "center"),
-           "Few-shot": (8, 23, "left", True), "Self-Debugging": (-5, 3, "right"),
+           "Few-shot": (16, 27, "left", True), "Self-Debugging": (-5, 3, "right"),
            "Self-routing": (6, 9, "left", True),
            "Schema, forced": (5, 0, "left"), "PruneTIR": (-6, -1, "right"),
-           "Schema, unforced": (5, 4, "left"), "AgentRT": (-8, 0, "right"), "no route": (-6, -5, "right"),
+           "Schema, unforced": (5, 4, "left"), "AgentRT": (0, 10.5, "center"), "no route": (-6, -5, "right"),
            "Parser + never": (6, -2, "left"), "Parser + unforced": (6, 2, "left"),
-           "Parser + ReAct": (2, -8, "left"), "Parser + Self-Debugging": (0, 13, "center", True)},
+           "Parser + ReAct": (2, -8, "left"), "Parser + Self-Debugging": (14, 12, "left", True)},
 }
 
 

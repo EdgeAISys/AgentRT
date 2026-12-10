@@ -125,7 +125,7 @@ The per-request logs of every run reported in the paper are in
 `agentrt-r1-result-logs.tar.gz`, an asset of the release `r1`:
 https://github.com/EdgeAISys/AgentRT/releases/tag/r1
 
-Its SHA-256 is `429045da78146a84cee8ae6bb8fda790351e7d9fdb2a4c6b1e14721f3830f2fa`. Extract
+Its SHA-256 is `12d9adeea1aedb9737f9fdc235aba965e3a95ba5f0b9d22c7a5a3250639347a7`. Extract
 the archive at the repository root, so that the run directories are under `results/`:
 
 ```
@@ -176,15 +176,13 @@ in the docstring of `scripts/make_r1_tables.py`.
 |---|---|---|
 | Table 1 (exposure quadrants) | `python analysis/render_tables.py --table quadrants` | held-out never-expose and ReAct runs of `make_r1_tables.py` (`r1p-7b`, `r1prep-7b`) |
 | Table 2 (primary workload) | `python scripts/make_r1_tables.py --wording held-out` (rows also in `analysis_output/rows_held-out_latex.txt`) | `r1p-7b`, `r1prep-7b`, `r1p-sjson-unforced`, `r1p-7b-direct`, `r1prep-notmpl`, `r1p-notmpl`, `r1p-pf`, `r1p-pf-sjson-unforced` |
-| Table 3 (attribution) | `python analysis/render_tables.py --table attribution` | as Tables 2 and 5, plus `r1-ablate-direct`, `r1p-ablate-direct` (variant `edgepte-learned-gate`) |
+| Table 3 (attribution) | `python analysis/render_tables.py --table attribution` | as Tables 2 and S14, plus `r1-ablate-direct`, `r1p-ablate-direct` (variant `edgepte-learned-gate`) |
 | Table 4 (parser coverage) | `python analysis/render_tables.py --table coverage`; `python scripts/check_synth_paraphrase.py --bank llm`; `python scripts/check_filelog_paraphrase.py --bank generator\|dev\|heldout\|llm` | none (reads `data/` only) |
-| Table 5 (generator wording) | `python scripts/make_r1_tables.py --wording generator` | `r1-7b`, `r1rep-7b`, `r1-sjson-unforced`, `r1-7b-direct`, `r1-notmpl`, `r1-pf`, `r1-pf-sjson-unforced` |
-| Table 6 (external benchmarks) | `python scripts/make_external_table.py` (writes `analysis_output/tables_external.tex` and `external_e2e_summary.json`) | `ext-dmmath-7b*`, `ext-tabmwp-7b*` (incl. `-sjson-unforced`, `-direct`, `-filelog`) |
-| Table 7 (served models) | Qwen2.5-7B block: `python analysis/render_tables.py --table families7b`; the five other models: `python analysis/families_other_models.py` | `r1-7b*`, `r1-7b-relay`, `r1-7b-preexec`; for each of `llama31-8b`, `qwen3-8b`, `mistral-7b`, `qwen25-32b`, `qwen38-27b`: `<m>`, `<m>-sjson-unforced`, `<m>-direct`, `<m>-preexec`, `<m>-notmpl`; `r1-mistral-7b` (Self-Debugging rerun) |
-| Table 8 (admission headroom) | `python scripts/make_headroom_table.py` (four rows) and `python analysis/render_tables.py --table headroom` (Qwen2.5-7B, Mistral-7B-v0.3) | as Table 7 |
-| Table 9 (ablation of the execution constraints) | `python analysis/render_tables.py --table ablation` | `r1-ablate-direct`, `r1p-ablate-direct`, `r1-7b-direct`, `r1p-7b-direct` |
+| Table 5 (external benchmarks) | `python scripts/make_external_table.py` (writes `analysis_output/tables_external.tex` and `external_e2e_summary.json`) | `ext-dmmath-7b*`, `ext-tabmwp-7b*` (incl. `-sjson-unforced`, `-direct`, `-filelog`) |
+| Table 6 (admission headroom) | `python scripts/make_headroom_table.py` (four rows) and `python analysis/render_tables.py --table headroom` (Qwen2.5-7B, Mistral-7B-v0.3) | as Table S15 |
+| Table 7 (ablation of the execution constraints) | `python analysis/render_tables.py --table ablation` | `r1-ablate-direct`, `r1p-ablate-direct`, `r1-7b-direct`, `r1p-7b-direct` |
 | Figure 1 | Diagram, no data | none |
-| Figures 2, 3, 4 and S1 | `python scripts/make_main_figures.py --r1` (writes `analysis_output/figures/`) | as Tables 2 and 5; model-written `r1l-*`; cap sweep `maxtok-{256,512,768}-qwen25-7b`, `maxtok-{256,512,768}-direct` |
+| Figures 2, 3, 4 and S1 | `python scripts/make_main_figures.py --r1` (writes `analysis_output/figures/`) | as Tables 2 and S14; model-written `r1l-*`; cap sweep `maxtok-{256,512,768}-qwen25-7b`, `maxtok-{256,512,768}-direct` |
 | Table S1 (gate weights) | `configs/edgepte_tool_gate_math500_n200.json` (fitted by `scripts/train_tool_utility_predictor.py` on the labels of `scripts/build_tool_utility_labels.py`) | none |
 | Tables S2, S3 (coverage census) | `python scripts/make_census_table.py` prints the tables from `results/census/`. `python scripts/coverage_census.py ...` recomputes `results/census/`; the ShareGPT, OASST1 and ToolQA rows need the census files rebuilt first (see "Third-party data") | `results/census/{own,external}/summary.json` |
 | Table S4 (When2Tool) | `python scripts/analyze_when2tool_gate.py` (runs: `scripts/run_e1_when2tool.sh`) | `results/when2tool_e1_spark2/` |
@@ -194,8 +192,10 @@ in the docstring of `scripts/make_r1_tables.py`.
 | Table S8 (load sweep) and the September sweep of 1, 4 and 8 concurrent requests | `python analysis/load_table.py` | `r1load-c{16,32,64,128}`, `r1load-c<c>-sjson-unforced`, `r1load-c<c>-direct` (draw 1, `scripts/chain_r1_spark2.sh`); `serving-gb10-7b-c{1,4,8}` |
 | Table S9 (DeepMind Mathematics, computation modules) | `python analysis/dmmathc_table.py` | `r1x-dmmathc-7b`, `r1x-dmmathc-7b-sjson-unforced`, `r1x-dmmathc-7b-pf-sjson-unforced`, `r1x-dmmathc-7b-direct` |
 | Table S10 (configuration) | `python analysis/config_table.py` (date, requests, parser version and generation cap from the logs; context window and answer path from the experiment design) | all |
-| Tables S11, S12 (exact match) | `python scripts/rescore_exact_match.py`, then `python analysis/exact_tables.py` | all runs of Tables 2, 5, 6, 7 |
-| Table S13 (precision and recall of exposure) | `python scripts/rescore_exact_match.py`, then `python analysis/gatepr_table.py` | as Tables 2 and 5; `ext-dmmath-7b*`, `ext-tabmwp-7b*`, `r1x-dmmathc-7b*` |
+| Tables S11, S12 (exact match) | `python scripts/rescore_exact_match.py`, then `python analysis/exact_tables.py` | all runs of Tables 2, 5, S14 and S15 |
+| Table S13 (precision and recall of exposure) | `python scripts/rescore_exact_match.py`, then `python analysis/gatepr_table.py` | as Tables 2 and S14; `ext-dmmath-7b*`, `ext-tabmwp-7b*`, `r1x-dmmathc-7b*` |
+| Table S14 (generator wording) | `python scripts/make_r1_tables.py --wording generator` | `r1-7b`, `r1rep-7b`, `r1-sjson-unforced`, `r1-7b-direct`, `r1-notmpl`, `r1-pf`, `r1-pf-sjson-unforced` |
+| Table S15 (served models) | Qwen2.5-7B block: `python analysis/render_tables.py --table families7b`; the five other models: `python analysis/families_other_models.py` | `r1-7b*`, `r1-7b-relay`, `r1-7b-preexec`; for each of `llama31-8b`, `qwen3-8b`, `mistral-7b`, `qwen25-32b`, `qwen38-27b`: `<m>`, `<m>-sjson-unforced`, `<m>-direct`, `<m>-preexec`, `<m>-notmpl`; `r1-mistral-7b` (Self-Debugging rerun) |
 
 ### Known gaps
 
@@ -203,10 +203,10 @@ in the docstring of `scripts/make_r1_tables.py`.
   logs, and no log records the context window; `config_table.py` prints "not in logs" there.
 - Tables S2, S3: the census can be printed from `results/census/`; recomputing the ShareGPT,
   OASST1 and ToolQA rows needs the rebuild described under "Third-party data".
-- Table 8: `scripts/make_headroom_table.py` also prints rows for Qwen2.5-7B and
+- Table 6: `scripts/make_headroom_table.py` also prints rows for Qwen2.5-7B and
   Mistral-7B-v0.3 from the runs of the original submission. The paper uses the rows of
   `analysis/render_tables.py --table headroom` for these two models.
-- Tables 2 and 5: the row files of `scripts/make_r1_tables.py` also list the two arms of the
+- Tables 2 and S14: the row files of `scripts/make_r1_tables.py` also list the two arms of the
   matched-instruction control. The paper reports this control in the text of Section 3.1 with
   the generator wording; with the held-out wording only two draws exist.
 

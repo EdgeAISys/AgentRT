@@ -13,9 +13,9 @@ Sources
   quadrants    (main Table 1)  text_numbers.json  held-out / quad_react / per_draw / <draw> / table
   attribution  (main Table 3)  text_numbers.json  <wording> / res / attribution
   coverage     (main Table 4)  text_numbers.json  coverage / 3   (exact-computation block, first three columns)
-  families7b   (main Table 7)  late_numbers.json  M5 / rows, T3 / rows, M2 / mistral-7b / december
-  headroom     (main Table 8)  late_numbers.json  M5 / headroom, M2 / mistral-7b / headroom_recomputed
-  ablation     (main Table 9)  late_numbers.json  T2 / <wording> / rows
+  families7b   (Table S15)     late_numbers.json  M5 / rows, T3 / rows, M2 / mistral-7b / december
+  headroom     (main Table 6)  late_numbers.json  M5 / headroom, M2 / mistral-7b / headroom_recomputed
+  ablation     (main Table 7)  late_numbers.json  T2 / <wording> / rows
   repeat       (Suppl. S7)     text_numbers.json  <wording> / res / repeat
 """
 from __future__ import annotations
@@ -109,7 +109,7 @@ def coverage():
     return out
 
 
-# ------------------------------------------------------------------ Table 7 (Qwen2.5-7B block and the Mistral Self-Debugging row)
+# ------------------------------------------------------------------ Table S15 (Qwen2.5-7B block and the Mistral Self-Debugging row)
 def cells(r):
     return " & ".join([pm(r["acc"]), pm(r["j_per_solved"], "0.1"), pm(r["neg"]), pm(r["pos"])])
 
@@ -130,7 +130,7 @@ def families7b():
     return out
 
 
-# ------------------------------------------------------------------ Table 8 (Qwen2.5-7B and Mistral rows)
+# ------------------------------------------------------------------ Table 6 (Qwen2.5-7B and Mistral rows)
 def headroom_row(model, label, acc, h):
     k = [d["K"] / d["n"] for d in h["per_draw"]]
     jr = h["j_per_request"]
@@ -146,7 +146,7 @@ def headroom():
             headroom_row("Mistral-7B-v0.3", "Self-Debugging", md["december"]["acc"][0], md["headroom_recomputed"]["row_with_strongest"])]
 
 
-# ------------------------------------------------------------------ Table 9
+# ------------------------------------------------------------------ Table 7
 def ablation():
     T2 = load("late_numbers.json")["T2"]
     arms = [("gate_only", "Admission + runtime route only"), ("runtime", r"\quad + trajectory budget and payload repair"),
