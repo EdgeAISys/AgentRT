@@ -742,9 +742,11 @@ def figure_inputs(noroute_s123="E3"):
                                         "never": [variant["never"], e5("never")],
                                         "exposing": {k: [variant[k], e5(k)] for k in EXPOSING if k in E5_PREFIX}},
         },
-        # fig_capsweep (supplement): the September generation-cap sweep, draw 1 of e2_mixed, unchanged.
-        "cap_sweep": {"caps": [256, 512, 768], "baseline_prefix": "maxtok-{cap}-qwen25-7b",
-                      "baselines": ["no-tool", "self-debug"], "ours_prefix": "maxtok-{cap}-direct", "ours": OURS,
+        # fig_capsweep (supplement): the generation-cap sweep, draw 1 of e2_mixed. It reads the rerun of
+        # 2026-12-11 (all three policies in one batch, Self-Debugging with the corrected few-shot prompt;
+        # scripts/chain_r1_capstack_spark1.sh). The September runs were maxtok-{cap}-qwen25-7b and maxtok-{cap}-direct.
+        "cap_sweep": {"caps": [256, 512, 768], "baseline_prefix": "r1-capsweep-c{cap}-s1",
+                      "baselines": ["no-tool", "self-debug"], "ours_prefix": "r1-capsweep-direct-c{cap}-s1", "ours": OURS,
                       "stem": "e2_mixed", "draw": "1"},
         "layout": "r1",
         "note": "December selection from make_r1_tables.december_plan (held-out wording primary). "

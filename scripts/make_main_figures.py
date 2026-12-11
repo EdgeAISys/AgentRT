@@ -15,7 +15,7 @@
                     (c) accuracy under three wordings of the synthetic requests
                     --r1: (a) accuracy and (b) J per solved task under the three wordings for AgentRT,
                     never-expose, unforced schema and any baseline reaching it (mean, 95% t half-width)
-  fig_capsweep.pdf  --r1 only (supplement): the September cap sweep, former fig_analysis (a)(b)
+  fig_capsweep.pdf  --r1 only (supplement): the cap sweep, former fig_analysis (a)(b); under --r1 the rerun of 2026-12-11
 
 Visual system (after github.com/ChenLiu-1996/figures4papers): Times labels, top and right
 spines removed, no grid, frameless legends, one restrained palette (AgentRT in blue, the
@@ -91,7 +91,7 @@ WORDING = {"Generator\nwording": ("e2_mixed", {"AgentRT": (OURS, OURS_PREFIX), "
 CEILING_GROUPS = None   # December: one group per wording, each with its own never/arms/ours/noroute
 WORDING_LABELS = {}     # legend labels of the wording panel, overriding the September ones
 WORDING_ARMS = None     # December fig_analysis: per wording, AgentRT, never-expose and the exposing baselines
-# Generation-cap sweep (September, draw 1 of e2_mixed); the December config repeats the same runs.
+# Generation-cap sweep (September, draw 1 of e2_mixed); the December config points at the rerun of 2026-12-11.
 CAP_SWEEP = {"caps": [256, 512, 768], "baseline_prefix": "maxtok-{cap}-qwen25-7b", "baselines": ["no-tool", "self-debug"],
              "ours_prefix": "maxtok-{cap}-direct", "ours": OURS}
 LAYOUT = "september"    # label placement; "r1" for the December data
@@ -567,7 +567,7 @@ def sweep_panels(a, b, sweep, xmax=1010):
 
 
 def fig_capsweep(path):
-    """Supplement: the former panels (a)(b) of figure 4, September cap sweep, unchanged in content."""
+    """Supplement: the former panels (a)(b) of figure 4, the cap sweep named by CAP_SWEEP."""
     fig, (a, b) = plt.subplots(1, 2, figsize=(5.5, 1.55))
     sweep = cap_sweep()
     sweep_panels(a, b, sweep, xmax=960)

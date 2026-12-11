@@ -121,12 +121,24 @@ for this.
 
 ## Result logs
 
-The per-request logs of every run reported in the paper are in
-`agentrt-r1-result-logs.tar.gz`, an asset of the release `r1`:
+The per-request logs of every run reported in the paper are in two assets of the release `r1`:
 https://github.com/EdgeAISys/AgentRT/releases/tag/r1
 
-Its SHA-256 is `12d9adeea1aedb9737f9fdc235aba965e3a95ba5f0b9d22c7a5a3250639347a7`. Extract
-the archive at the repository root, so that the run directories are under `results/`:
+- `agentrt-r1-result-logs.tar.gz` holds all runs except the rerun of 11 December 2026. Its
+  SHA-256 is `12d9adeea1aedb9737f9fdc235aba965e3a95ba5f0b9d22c7a5a3250639347a7`.
+- `agentrt-r1-rerun-20261211-logs.tar.gz` holds the rerun of 11 December 2026 of the
+  generation-cap sweep (Supplementary Section S11 and Figure S1) and of the stacking experiment
+  (Section 5.6). Its SHA-256 is `84970200be79dcfcd1ccd1faf04e9d37a79a30d4b5618065fa76ca44016b6a0c`.
+
+Extract the first archive and then the second at the repository root. The second archive only
+adds files.
+
+```
+tar -xzf agentrt-r1-result-logs.tar.gz
+tar -xzf agentrt-r1-rerun-20261211-logs.tar.gz
+```
+
+The run directories are then under `results/`:
 
 ```
 results/smoke_<workload>_<variant>_n<N>_<prefix>-<variant>-n<N>_n<N>/<model>/eval_results_<timestamp>.jsonl
@@ -134,12 +146,19 @@ results/policy_variants/<prefix>_<workload>_n<N>_combined.tsv
 results/policy_variants/<prefix>_hardware_energy_n<N>.csv
 results/census/, results/when2tool_e1_spark2/
 results/MANIFEST.csv, results/COVERAGE.md
+results/MANIFEST_rerun_20261211.csv, results/COVERAGE_rerun_20261211.md
 ```
 
 `results/MANIFEST.csv` lists every file with its size, its SHA-256 and the tables, figures and
 sections of the paper that use it. `results/COVERAGE.md` gives the same link per item of the
 paper. The archive also holds the runs that the analysis scripts read although the paper reports
-no number from them; the manifest marks them.
+no number from them; the manifest marks them. `results/MANIFEST_rerun_20261211.csv` and
+`results/COVERAGE_rerun_20261211.md` do the same for the second archive.
+
+The September runs of the generation-cap sweep (`maxtok-*`) and of the stacking experiment
+(`compose-direct-selfdebug-s1`) are still in the first archive, and its manifest still names
+Figure S1, Section S11 and Section 5.6 for them. The paper now reports the rerun of
+11 December 2026, in which Self-Debugging uses the corrected few-shot prompt.
 
 In the logs, the home-directory prefix of the board account in tool tracebacks was replaced
 by `/home/user`. Nothing else in the logs was changed.
@@ -181,8 +200,9 @@ in the docstring of `scripts/make_r1_tables.py`.
 | Table 5 (external benchmarks) | `python scripts/make_external_table.py` (writes `analysis_output/tables_external.tex` and `external_e2e_summary.json`) | `ext-dmmath-7b*`, `ext-tabmwp-7b*` (incl. `-sjson-unforced`, `-direct`, `-filelog`) |
 | Table 6 (admission headroom) | `python scripts/make_headroom_table.py` (four rows) and `python analysis/render_tables.py --table headroom` (Qwen2.5-7B, Mistral-7B-v0.3) | as Table S15 |
 | Table 7 (ablation of the execution constraints) | `python analysis/render_tables.py --table ablation` | `r1-ablate-direct`, `r1p-ablate-direct`, `r1-7b-direct`, `r1p-7b-direct` |
+| Section 5.6 (repair stacked on AgentRT) | No printer. The accuracies are in the column `accuracy` of `results/policy_variants/<prefix>_e2_mixed_n200_r0p30_s1_n200_combined.tsv` | `r1-stack-direct-selfdebug-s1` (combination), `r1-capsweep-direct-c768-s1` (AgentRT alone), `r1-capsweep-c768-s1` with variant `self-debug` (repair alone); second archive |
 | Figure 1 | Diagram, no data | none |
-| Figures 2, 3, 4 and S1 | `python scripts/make_main_figures.py --r1` (writes `analysis_output/figures/`) | as Tables 2 and S14; model-written `r1l-*`; cap sweep `maxtok-{256,512,768}-qwen25-7b`, `maxtok-{256,512,768}-direct` |
+| Figures 2, 3, 4 and S1 | `python scripts/make_main_figures.py --r1` (writes `analysis_output/figures/`) | as Tables 2 and S14; model-written `r1l-*`; cap sweep `r1-capsweep-c{256,512,768}-s1`, `r1-capsweep-direct-c{256,512,768}-s1` (second archive) |
 | Table S1 (gate weights) | `configs/edgepte_tool_gate_math500_n200.json` (fitted by `scripts/train_tool_utility_predictor.py` on the labels of `scripts/build_tool_utility_labels.py`) | none |
 | Tables S2, S3 (coverage census) | `python scripts/make_census_table.py` prints the tables from `results/census/`. `python scripts/coverage_census.py ...` recomputes `results/census/`; the ShareGPT, OASST1 and ToolQA rows need the census files rebuilt first (see "Third-party data") | `results/census/{own,external}/summary.json` |
 | Table S4 (When2Tool) | `python scripts/analyze_when2tool_gate.py` (runs: `scripts/run_e1_when2tool.sh`) | `results/when2tool_e1_spark2/` |
@@ -209,6 +229,12 @@ in the docstring of `scripts/make_r1_tables.py`.
 - Tables 2 and S14: the row files of `scripts/make_r1_tables.py` also list the two arms of the
   matched-instruction control. The paper reports this control in the text of Section 3.1 with
   the generator wording; with the held-out wording only two draws exist.
+- Section 5.6: no script prints the stacking sentence or its exact McNemar test, which pairs the
+  requests of `r1-stack-direct-selfdebug-s1` and `r1-capsweep-direct-c768-s1`.
+- `scripts/rescore_exact_match.py` also scores the September runs of the generation-cap sweep and
+  of the stacking experiment (group `misc` of its report). They are in the first archive. The
+  sample of accepted answers in Supplementary Section S15 is drawn from all runs this script reads,
+  these included, so the script still reads them.
 
 ## Rerunning an experiment
 
@@ -231,11 +257,15 @@ in the docstring of `scripts/make_r1_tables.py`.
    run on GB10.
 3. The full relay chains of the paper are `scripts/chain_r1_spark1.sh` and
    `scripts/chain_r1_spark2.sh`, with top-ups in `scripts/chain_r1_topup_spark*.sh`. They
-   list every prefix, variant and environment switch. Earlier runs that the paper still
-   uses are started by `scripts/run_external_e2e_spark.sh`,
+   list every prefix, variant and environment switch. `scripts/chain_r1_capstack_spark1.sh`
+   reran the generation-cap sweep and the stacking experiment on 11 December 2026.
+   `scripts/check_r1_capstack_builds.py` checks its prompts before launch, and
+   `scripts/r1_capstack_smoke_check.py` checks its smoke runs. Earlier runs that the paper
+   still uses are started by `scripts/run_external_e2e_spark.sh`,
    `scripts/run_family_replication_spark.sh`, `scripts/run_preexec_variants_spark.sh`,
-   `scripts/run_c2_rescue*.sh`, `scripts/run_maxtok_sweep.sh`,
-   `scripts/run_maxtok_direct_spark2.sh` and `scripts/run_1p5b_generality.sh`.
+   `scripts/run_c2_rescue*.sh` and `scripts/run_1p5b_generality.sh`. The September runs of the
+   two rerun experiments came from `scripts/run_maxtok_sweep.sh`,
+   `scripts/run_maxtok_direct_spark2.sh` and `scripts/run_compose_direct_spark2.sh`.
 
 Environment switches of the arms:
 
